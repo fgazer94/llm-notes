@@ -1,0 +1,2154 @@
+[
+  {
+    "id": "cover",
+    "ym": "1956",
+    "sub": "Overview",
+    "type": "cover",
+    "titleEn": "AI / LLM Concept Timeline",
+    "titleZh": "人工智能 · 大语言模型 · 概念年表",
+    "zh": "1956—2026 · 附录 D ◆ 里程碑 · 纵览概念出现的时间、背景与解决的问题。",
+    "en": "Twenty-four milestones from symbolic AI to Hermes Agent.",
+    "bg": "",
+    "problem": "",
+    "source": "",
+    "img": "",
+    "notes": "<p>欢迎。用<strong>一条时间河</strong>串起 AI/LLM 概念——看<strong>为什么在那个年代出现</strong>。</p><p>左侧滚轮、右侧按 epoch 滚动；本版 <strong>24 个 ◆</strong>（附录 D），约 90 分钟。</p><p>下一格：<strong>1956</strong> Dartmouth。</p>"
+  },
+  {
+    "id": "1956",
+    "ym": "1956.08",
+    "sub": "AI 学科",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Artificial Intelligence",
+    "headlineZh": "人工智能 · 学科命名",
+    "typeLabelEn": "Academic · Field naming",
+    "scenarioEn": "A summer workshop coins a field name—and bets that reasoning can be formalized like logic.",
+    "scenarioZh": "Dartmouth 夏季研讨会为领域命名，并押注推理可用逻辑形式化。",
+    "en": "Symbolic AI is born: explicit rules and logic, not learning from data—yet.",
+    "zh": "符号主义 AI 诞生：显式规则与逻辑，尚未从数据中大规模学习。",
+    "bgEn": "Post-war compute grew; mathematicians and cognitive scientists asked whether machines could reason.",
+    "bg": "二战后算力提升；探索「机器能否思考」。",
+    "problemEn": "Researchers needed a shared agenda to formalize human reasoning and implement it on computers.",
+    "problem": "将人类推理形式化并用计算机实现。",
+    "peopleEn": "McCarthy, Minsky, Shannon · Dartmouth",
+    "source": "Dartmouth Summer Research Project on AI (1956)",
+    "relatedTags": [
+      "Symbolic AI"
+    ],
+    "subs": [
+      {
+        "en": "Symbolic AI — rules not weights",
+        "zh": "符号主义 · 规则而非权重"
+      }
+    ],
+    "chainOut": "→ ◆ 1976 Expert System",
+    "img": "ppt/reference-assets/curated/static/ref/dartmouth-1956-ai-founders.png",
+    "imgCap": "1956 Dartmouth Conference — AI founding figures",
+    "notes": "<p><strong>~2–3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\">Headline concept: <strong>Artificial Intelligence</strong> as a field.</span><br><span class=\"notes-zh\">主概念：<strong>人工智能</strong> 学科命名。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">Summer workshop—formalize reasoning.</span><br><span class=\"notes-zh\">Dartmouth 研讨会定调。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Symbolic rules, not ML yet.</span><br><span class=\"notes-zh\">符号规则，尚未 ML。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">Post-war compute enabled the bet.</span><br><span class=\"notes-zh\">算力使探索成为可能。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Formalize reasoning on machines.</span><br><span class=\"notes-zh\">形式化推理上机。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">Dartmouth founders collage—McCarthy, Minsky, Shannon, and peers.</span><br><span class=\"notes-zh\">1956 Dartmouth 与会先驱合影拼图；可点击放大。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">Symbolic AI pillar.</span><br><span class=\"notes-zh\">符号主义。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ Expert System.</span><br><span class=\"notes-zh\">→ 专家系统。</span></p>"
+  },
+  {
+    "id": "1976",
+    "ym": "1976.00",
+    "sub": "Expert System",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Expert System",
+    "headlineZh": "专家系统",
+    "typeLabelEn": "Academic · Engineering pattern",
+    "scenarioEn": "Like encoding an ID attending's antibiotic checklist in software—stakeholders can ask why this drug, not only trust a black-box score.",
+    "scenarioZh": "像把感染科主任医师「血流感染该用什么抗生素」的 checklist 写进程序——业务方能问「为什么开这个药」，而不是只信黑盒分数。",
+    "en": "Codify expert therapy as IF-THEN rules—every decision auditable until the rule base explodes (AI winter).",
+    "zh": "把感染科专家用药细则写成 IF-THEN 规则——每条可逐条核对；规则库膨胀 → AI 冬天。",
+    "bgEn": "Symbolic AI teams froze expert know-how as explicit IF-THEN rules, maintaining the knowledge base separately from the inference engine.",
+    "bg": "符号 AI 把领域专家经验固化为显式 IF-THEN 规则（知识库与推理机分离）",
+    "problemEn": "Clinicians needed narrow-domain therapy advice—e.g. bacteremia antibiotics—where every recommendation could be traced and replayed, not hidden in a black-box score.",
+    "problem": "窄域医学诊断：可解释、可回放（对比神经网络黑盒）",
+    "nameSecondary": "MYCIN",
+    "peopleEn": "Shortliffe et al. · Stanford",
+    "source": "Computer-based medical consultations: MYCIN (1976)",
+    "relatedTags": [
+      "Symbolic AI",
+      "IF-THEN · Rule engine"
+    ],
+    "subs": [
+      {
+        "en": "Knowledge Base — store vs infer",
+        "zh": "知识库与推理机分离"
+      },
+      {
+        "en": "Certainty Factor — incomplete evidence",
+        "zh": "置信因子"
+      },
+      {
+        "en": "Rule explosion — unmaintainable",
+        "zh": "规则爆炸 · AI 冬天"
+      }
+    ],
+    "chainUp": "Symbolic AI (◆ 1956)",
+    "chainOut": "★ 1980s XCON · ★ BRM/DMN · LLMs + rules (coexist)",
+    "abbrevTags": [
+      "ES — Expert System",
+      "MYCIN — Stanford bacteremia consultation"
+    ],
+    "img": "ppt/reference-assets/curated/static/ref/expert-system-what-is.jpeg",
+    "imgCap": "What Is an Expert System · System Design Handbook",
+    "notes": "<p><strong>本页 · 约 2–3 分钟</strong> · 观众屏是英文；你可口语中文，手指着屏幕上对应块。</p><p><strong>① Title</strong><br><span class=\"notes-en\">Expert System is the <em>pattern</em>; <strong>MYCIN</strong> is the Stanford bacteremia case—not the headline concept.</span><br><span class=\"notes-zh\">主概念是<strong>专家系统</strong>；<strong>MYCIN</strong> 是斯坦福血流感染用药咨询，作次要专名带过即可。</span></p><p><strong>② Scenario</strong>（指副标题）<br><span class=\"notes-en\">Like an infectious-disease attending's antibiotic checklist in software—stakeholders ask <em>why this drug</em>, not only a black-box score.</span><br><span class=\"notes-zh\">像把感染科主任「血流感染用什么抗生素」的 checklist 写进程序——要能问「为什么开这个药」，不能只信黑盒分数。</span></p><p><strong>③ Thesis</strong>（指绿框 callout）<br><span class=\"notes-en\">Codify therapy as IF-THEN rules—every decision auditable until the rule base explodes (AI winter).</span><br><span class=\"notes-zh\">专家用药细则写成 IF-THEN，每条可逐条核对；规则库一膨胀就难维护，是 80 年代 <strong>AI 冬天</strong> 的重要背景。</span></p><p><strong>④ Background</strong><br><span class=\"notes-en\">Symbolic AI froze know-how as explicit IF-THEN rules, with the knowledge base maintained separately from the inference engine.</span><br><span class=\"notes-zh\">符号 AI 把领域经验固化成显式规则，<strong>知识库</strong>和<strong>推理机</strong>分开——「记什么」和「怎么推」拆开维护。</span></p><p><strong>⑤ Target gap · before</strong><br><span class=\"notes-en\">Clinicians needed narrow-domain therapy advice—e.g. bacteremia antibiotics—where every recommendation could be traced and replayed, not hidden in a black-box score.</span><br><span class=\"notes-zh\">窄域医学决策要<strong>可解释、可回放</strong>——对比后面神经网络「分数很高但说不清为什么」。</span></p><p><strong>⑥ Figure</strong>（指右图 · 可点击放大）<br><span class=\"notes-en\">Human expert → explicit rules + domain knowledge → explainable decisions. Don't read every label.</span><br><span class=\"notes-zh\">专家 → 显式规则与领域知识 → 可解释、可审计的决策；别逐字念图。</span></p><p><strong>⑦ Pillars</strong>（三格各一句）<br><span class=\"notes-en\">KB vs inference · Certainty Factor · Rule explosion.</span><br><span class=\"notes-zh\">知识库/推理机分离 · 置信因子 · 规则爆炸。</span></p><p><strong>⑧ Footer</strong><br><span class=\"notes-en\">↑ Symbolic AI (1956) · → BRM/DMN & LLMs coexist today (XCON/BRM slides trimmed).</span><br><span class=\"notes-zh\">↑ 1956 符号 AI · → 规则引擎与 LLM <strong>并存</strong>（商业 ES / 规则引擎页已从 Deck 精简）。</span></p>"
+  },
+  {
+    "id": "knowledge-graph",
+    "ym": "1995.00",
+    "sub": "Knowledge Graph",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Knowledge Graph",
+    "headlineZh": "知识图谱",
+    "typeLabelEn": "Engineering pattern · Semantic network",
+    "scenarioEn": "Map real-world entities and how they relate—customers, agencies, events—not only documents in a vector index.",
+    "scenarioZh": "把客户、机构、事件等实体及其关系写进图——不是只把文档切块做 embedding。",
+    "en": "Nodes, edges, and labels in a graph database—Subject · Predicate · Object (RDF triples)—power queryable structure for search and AI.",
+    "zh": "节点、边、标签构成图数据库中的 RDF 三元组——可查询、可遍历，支撑搜索与 AI  grounding。",
+    "bgEn": "Semantic-web roots; Google Knowledge Graph (2012) popularized the term. Wikidata holds 120M+ multilingual entries.",
+    "bg": "语义网渊源；2012 Google 知识图谱普及概念；Wikidata 等开放图谱",
+    "problemEn": "Keyword search and flat documents could not reliably disambiguate entities or traverse explicit business relations.",
+    "problem": "关键词与扁平文档难以消歧实体、沿业务关系确定性遍历",
+    "peopleEn": "Google · Berners-Lee · Wikimedia (Wikidata)",
+    "source": "IBM What Is a Knowledge Graph? · Google KG (2012)",
+    "relatedTags": [
+      "Nodes · Edges · Labels",
+      "RDF triples",
+      "Google KG 2012"
+    ],
+    "subs": [
+      {
+        "en": "Nodes · Edges · Labels — S·P·O triples",
+        "zh": "三要素 · RDF 三元组"
+      },
+      {
+        "en": "Schemas · Identities · Context",
+        "zh": "模式 · 身份 · 上下文消歧"
+      },
+      {
+        "en": "vs RAG — traverse relations, not only chunks",
+        "zh": "与向量 RAG 互补"
+      }
+    ],
+    "chainUp": "Semantic Web · Expert System KB",
+    "chainOut": "→ OWL · GraphRAG · Wikidata",
+    "img": "ppt/reference-assets/curated/static/ref/knowledge-graph-illustration.png",
+    "imgCap": "Knowledge graph · entities and labeled relations (Zilliz)",
+    "notes": "<p><strong>本页 · 约 2–3 分钟</strong> · 观众屏是英文；你可口语中文，手指着屏幕上对应块。</p><p><strong>① Title</strong><br><span class=\"notes-en\"><strong>Knowledge Graph</strong> — structured entities and relations, not only document embeddings.</span><br><span class=\"notes-zh\">主概念：<strong>知识图谱</strong>——显式实体与关系，不是只把文档切块做向量。</span></p><p><strong>② Scenario</strong>（指副标题）<br><span class=\"notes-en\">Map who relates to whom—IBM as client, Ogilvy as agency, <em>customer</em> on the edge—like a living org chart for machines.</span><br><span class=\"notes-zh\">像把「IBM 是客户、Ogilvy 是代理、二者是客户关系」写进图——机器能<strong>沿边遍历</strong>，不是只搜相似段落。</span></p><p><strong>③ Thesis</strong>（指绿框 callout）<br><span class=\"notes-en\"><strong>Nodes · edges · labels</strong> in a graph DB; <strong>Subject · Predicate · Object</strong> (RDF triples). At scale: search, QA, and AI grounding.</span><br><span class=\"notes-zh\"><strong>节点 · 边 · 标签</strong>；RDF 三元组（主语·谓语·宾语）。规模化后是搜索、问答与 AI 的<strong>结构化底座</strong>。</span></p><p><strong>④ Background</strong><br><span class=\"notes-en\">Semantic Web (Berners-Lee) → Google <strong>Knowledge Graph (2012)</strong> popularized the term in Search. Wikidata: 120M+ entries, 300 languages.</span><br><span class=\"notes-zh\">语义网渊源 → <strong>2012</strong> Google 搜索知识图谱让概念出圈；Wikidata 等开放图谱上亿条目。</span></p><p><strong>⑤ Target gap · before</strong><br><span class=\"notes-en\">Disambiguate homonyms (Apple vs apple); traverse relations deterministically. <strong>Schemas · identities · context</strong> + NLP semantic enrichment—not vector similarity alone.</span><br><span class=\"notes-zh\">要消歧（Apple 公司 vs 苹果）、要可遍历关系；靠 schema/身份/上下文 + NLP enrichment——不能只有向量 Top-K。</span></p><p><strong>⑥ Figure</strong>（指右图 · 可点击放大）<br><span class=\"notes-en\">Entity–relation illustration—nodes linked by labeled edges. Don't read every label.</span><br><span class=\"notes-zh\">实体–关系示意图；点节点与边即可，别逐字念。</span></p><p><strong>⑦ Pillars</strong>（三格各一句）<br><span class=\"notes-en\">Nodes/edges/labels · Schemas &amp; context · vs RAG (complement).</span><br><span class=\"notes-zh\">三要素 · Schema/消歧 · 与 RAG 互补。</span></p><p><strong>⑧ Footer</strong><br><span class=\"notes-en\">→ OWL (2004) · Palantir (2003) · GraphRAG · <a href=\"https://www.ibm.com/think/topics/knowledge-graph\">IBM KG primer</a>.</span><br><span class=\"notes-zh\">→ OWL 标准 · Palantir · GraphRAG · 参考 IBM 科普文。</span></p>"
+  },
+  {
+    "id": "2000s-ontology",
+    "ym": "2004.02",
+    "sub": "OWL",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "OWL Web Ontology Language",
+    "headlineZh": "Web 本体语言",
+    "typeLabelEn": "W3C standard · Engineering pattern",
+    "scenarioEn": "CRM, ERP, and BI each define 'Customer' differently—OWL classes, properties, and constraints align meaning before automation.",
+    "scenarioZh": "CRM / ERP / BI 三套「客户」——用 OWL 的类、属性、约束对齐语义，再谈报表与 Agent 写回。",
+    "en": "OWL formalizes domain concepts as typed, inferable graphs—not philosophy class, but the 2004 W3C standard for shared enterprise semantics.",
+    "zh": "OWL 用类、属性、约束形式化领域概念——本页标 2004-02 工程标准节点，非哲学本体论史。",
+    "bgEn": "Semantic Web → OWL 1.0 (2004-02) and OWL 2 (2009): multiple syntaxes map to ontology structure and RDF graphs with direct semantics.",
+    "bg": "语义网 → OWL 1.0（2004-02）/ OWL 2（2009）；多种语法 · 结构 ↔ RDF 图",
+    "problemEn": "Teams needed cross-system type consistency and constraints—not only similar document chunks via embeddings.",
+    "problem": "跨系统类型与约束一致 vs 仅文档向量检索",
+    "peopleEn": "W3C OWL WG · Berners-Lee",
+    "source": "OWL 2 Web Ontology Language overview (W3C) · OWL 1.0 (2004-02)",
+    "relatedTags": [
+      "RDF",
+      "TBox vs ABox"
+    ],
+    "subs": [
+      {
+        "en": "Syntaxes → Structure ↔ RDF graph",
+        "zh": "多语法 · 结构映射"
+      },
+      {
+        "en": "vs KG — types & constraints vs instances",
+        "zh": "对比 KG：类型 vs 实例"
+      },
+      {
+        "en": "vs RAG — structured objects not chunks",
+        "zh": "与 RAG 分工"
+      }
+    ],
+    "chainUp": "Knowledge Graph · Semantic Web",
+    "chainOut": "→ Palantir · GraphRAG",
+    "img": "ppt/reference-assets/curated/protocols/owl2-structure-w3c.png",
+    "imgCap": "OWL 2 structure · W3C (syntaxes, ontology core, semantics)",
+    "notes": "<p><strong>本页 · 约 2–3 分钟</strong> · EN on screen; bilingual cues below.</p><p><strong>① Title</strong><br><span class=\"notes-en\"><strong>OWL Web Ontology Language</strong> — W3C standard (not philosophical ontology history).</span><br><span class=\"notes-zh\">主概念：<strong>OWL</strong>——W3C Web 本体语言；<strong>2004-02</strong> 是工程标准节点，哲学本体论另论。</span></p><p><strong>② Scenario</strong><br><span class=\"notes-en\">Three systems, three Customers—align <em>classes and constraints</em> before agents write back.</span><br><span class=\"notes-zh\">CRM / ERP / BI 三套「客户」——先对齐<strong>类与约束</strong>。</span></p><p><strong>③ Thesis</strong><br><span class=\"notes-en\">Typed, inferable semantics—TBox (schema) complements KG instances (ABox).</span><br><span class=\"notes-zh\">可推理的类型层（TBox） complement KG 实例层（ABox）。</span></p><p><strong>④ Background</strong><br><span class=\"notes-en\">OWL 1.0 <strong>2004-02</strong>; OWL 2 adds syntaxes + semantics diagram on screen.</span><br><span class=\"notes-zh\">2004-02 OWL 1.0；右图 OWL 2 结构：语法 ↔ 本体结构 ↔ RDF 图 ↔ 语义。</span></p><p><strong>⑤ Target gap · before</strong><br><span class=\"notes-en\">Semantic drift blocks automation; vectors alone won't fix CRM/ERP ID mismatch.</span><br><span class=\"notes-zh\">口径漂移 → 自动化不可信；单靠 RAG 解决不了 ID 对齐。</span></p><p><strong>⑥ Figure</strong><br><span class=\"notes-en\">W3C OWL 2 structure diagram—syntax documents, ontology core, semantics. Click to enlarge.</span><br><span class=\"notes-zh\">W3C OWL 2 结构图；指语法层与语义层，别逐字念。</span></p><p><strong>⑦ Pillars</strong><br><span class=\"notes-en\">Structure mapping · vs KG · vs RAG.</span><br><span class=\"notes-zh\">结构映射 · 对比 KG · 对比 RAG。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ Palantir (2003) productizes ontology layer · GraphRAG.</span><br><span class=\"notes-zh\">→ Palantir 产品化语义层 · GraphRAG。</span></p>"
+  },
+  {
+    "id": "recommendation",
+    "ym": "2005.00",
+    "sub": "Recommendation",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "contentStatus": "curated",
+    "tier": "ref",
+    "headlineEn": "Recommendation",
+    "headlineZh": "推荐系统",
+    "typeLabelEn": "Engineering pattern / Product",
+    "scenarioEn": "Feeds shifted from “who you follow” to a decision engine that learns from watch time, skips, and CTR—ranking thousands of candidates per refresh.",
+    "scenarioZh": "信息流从「关注谁」转向「系统从你每次停留、跳过、点击里学什么」——每次刷新都在上千候选里排序决策。",
+    "en": "Recommendation is not a sidebar feature—it is the product: score, personalize, learn, and adapt from every signal.",
+    "zh": "推荐不是附属功能，而是产品本体：对海量候选打分、个性化、从每条行为信号持续学习并更新策略。",
+    "bgEn": "E-commerce, ads, and short-video platforms industrialized matrix factorization and CTR stacks—then interest graphs overtook pure follow graphs.",
+    "bg": "电商、广告、短视频平台；矩阵分解与工业级 CTR 栈成熟后，兴趣图逐步取代纯关注图。",
+    "problemEn": "Businesses needed per-user relevance at scale—not one catalog for everyone, and not only edges from a social graph.",
+    "problem": "规模化个性化排序与点击率预估；不能靠「关注关系」 alone 决定看见什么。",
+    "nameSecondary": "CTR · Decision engine",
+    "peopleEn": "Amazon, Netflix, Alibaba, ByteDance",
+    "relatedTags": [
+      "Ranking",
+      "CTR",
+      "Interest graph"
+    ],
+    "subs": [
+      {
+        "en": "Signals — watch time, rewatches, likes, skips, scroll velocity",
+        "zh": "行为信号：停留、复看、点赞、跳过、滑动速度"
+      },
+      {
+        "en": "Engine — rank · personalize · learn · adapt",
+        "zh": "引擎四步：排序 · 个性化 · 学习 · 自适应"
+      }
+    ],
+    "chainOut": "→ CUDA / ImageNet · later LLM feeds reuse the same loop",
+    "source": "Matrix Factorization for Recommendation (Koren et al., 2009); industrial CTR; decision-engine product pattern (teaching fig.)",
+    "img": "ppt/reference-assets/curated/static/ref/recommendation-decision-engine.png",
+    "imgCap": "Follow graph vs interest graph · signals → decision engine (rank, personalize, learn, adapt) · teaching reference",
+    "notes": "<p><strong>~2–3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>Recommendation</strong> — CTR and ranking as a product surface.</span><br><span class=\"notes-zh\">主概念：<strong>推荐系统</strong>；副标题 CTR / 决策引擎。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">Contrast left (social graph: who you follow) vs right (interest graph: what the system learns). Point at the phone in the center: the <em>engine</em> decides.</span><br><span class=\"notes-zh\">左关注图 vs 右兴趣图；中间手机 = 决策引擎，不是「又一个视频 App」。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">The app shows videos; the engine decides reality—same loop later appears in LLM product feeds.</span><br><span class=\"notes-zh\">界面是视频，背后是排序+个性化+学习；后来 LLM 信息流同一套逻辑。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">Matrix factorization era (Koren 2009) → industrial CTR at Amazon/Netflix/ads.</span><br><span class=\"notes-zh\">矩阵分解 → 工业 CTR；电商/广告/短视频。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Per-user relevance at scale; cannot rely on follow edges alone.</span><br><span class=\"notes-zh\">规模化个性化；不能只靠关注关系。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">Walk the bottom row: Ranking · Personalization · Learning · Adaptation. Signals on the left feed the engine. Click to enlarge.</span><br><span class=\"notes-zh\">指底部四块：排序/个性化/学习/自适应；左侧行为信号汇入引擎；可点击放大。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">Signals · Engine loop (on-screen subs).</span><br><span class=\"notes-zh\">支柱：信号与引擎四步。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ GPU/data scale (CUDA, ImageNet); same decision loop in modern feeds.</span><br><span class=\"notes-zh\">→ 算力与数据规模；现代 Feed 仍同一决策环。</span></p>"
+  },
+  {
+    "id": "palantir",
+    "ym": "2003.05",
+    "sub": "Palantir",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Palantir",
+    "headlineZh": "Ontology · AIP",
+    "typeLabelEn": "Product platform · Enterprise AI",
+    "scenarioEn": "Founded May 2003—Palantir weaves data, logic, actions, and security into an Ontology layer that Agents and apps share.",
+    "scenarioZh": "2003 年 5 月成立——以 Ontology 为中枢，把数据、逻辑、动作、权限织成企业数字孪生。",
+    "en": "Palantir operationalizes enterprise ontology—Foundry/Gotham plus AIP Agents bound to governed objects, not raw RAG chunks.",
+    "zh": "Palantir 把 Ontology 产品化——Foundry/Gotham + AIP Agent 绑定治理对象，非裸文档 RAG。",
+    "bgEn": "2003-05 founding → Gotham (gov) → Foundry (commercial) → Ontology System → AIP LLM agents on typed objects.",
+    "bg": "2003-05 成立 → Gotham → Foundry → Ontology System → AIP",
+    "problemEn": "Enterprise data stayed siloed in documents and dashboards—agents could not safely read/write governed business objects.",
+    "problem": "企业数据困在文档与报表里——Agent 无法在有权限/工作流约束下操作业务对象",
+    "peopleEn": "Palantir Technologies",
+    "source": "Palantir Foundry Architecture · Ontology System (palantir.com/docs)",
+    "relatedTags": [
+      "Foundry",
+      "AIP",
+      "Ontology System"
+    ],
+    "subs": [
+      {
+        "en": "Data · Logic · Action · Security",
+        "zh": "数据 · 逻辑 · 动作 · 安全"
+      },
+      {
+        "en": "AIP Agent — ontology-bound permissions",
+        "zh": "AIP Agent 绑定 Ontology"
+      },
+      {
+        "en": "vs MCP / Dify — platform semantics vs protocol vs PoC",
+        "zh": "对比 MCP / Dify"
+      }
+    ],
+    "chainUp": "OWL · Knowledge Graph",
+    "chainOut": "→ GraphRAG · enterprise agents",
+    "img": "ppt/reference-assets/curated/enterprise/palantir-ontology-system.png",
+    "imgCap": "Ontology System · overview (Foundry)",
+    "img2": "ppt/reference-assets/curated/enterprise/palantir-ontology-system-zoom.png",
+    "img2Cap": "Data · Logic · Action · Security · Agents",
+    "notes": "<p><strong>本页 · 约 2–3 分钟</strong> · EN on screen; bilingual cues below.</p><p><strong>① Title</strong><br><span class=\"notes-en\"><strong>Palantir</strong> — founded <strong>May 2003</strong>; Ontology + AIP are today's AI keywords.</span><br><span class=\"notes-zh\">主概念：<strong>Palantir</strong>——<strong>2003 年 5 月</strong>成立；Ontology / AIP 是 AI 时代重要关键词。</span></p><p><strong>② Scenario</strong><br><span class=\"notes-en\">Ontology sits between data/logic foundations and Analytics, Automations, Products, <strong>Agents</strong>.</span><br><span class=\"notes-zh\">Ontology 在数据/逻辑之上，支撑分析、自动化、产品、<strong>Agent</strong>。</span></p><p><strong>③ Thesis</strong><br><span class=\"notes-en\">Governed Object / Link / Action—not document RAG alone.</span><br><span class=\"notes-zh\">有治理的对象 / 链接 / 动作——不是只做文档 RAG。</span></p><p><strong>④ Background</strong><br><span class=\"notes-en\">Gotham → Foundry → Ontology System → AIP.</span><br><span class=\"notes-zh\">Gotham → Foundry → Ontology System → AIP 路线。</span></p><p><strong>⑤ Target gap · before</strong><br><span class=\"notes-en\">Data lived in siloed docs and dashboards—agents could not write CRM/OA with permissions.</span><br><span class=\"notes-zh\">数据困在烟囱文档与报表——Agent 无法带权限写 CRM/OA。</span></p><p><strong>⑥ Figure</strong><br><span class=\"notes-en\">Two Palantir diagrams—<strong>overview</strong> (top) and <strong>Data·Logic·Action·Security</strong> zoom (bottom); each clickable.</span><br><span class=\"notes-zh\">两张官方架构图：<strong>总览</strong>（上）与 <strong>Data·Logic·Action·Security</strong> 详图（下）；均可点击放大。</span></p><p><strong>⑦ Pillars</strong><br><span class=\"notes-en\">Ontology layer · AIP agents · vs MCP/Dify.</span><br><span class=\"notes-zh\">语义层 · AIP · 对比 MCP/Dify。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ GraphRAG · enterprise agent write path.</span><br><span class=\"notes-zh\">→ GraphRAG · 企业 Agent 写库路径。</span></p>"
+  },
+  {
+    "id": "cuda",
+    "ym": "2007.06",
+    "sub": "CUDA",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "CUDA",
+    "headlineZh": "GPU 通用计算",
+    "typeLabelEn": "Platform · Compute infrastructure",
+    "scenarioEn": "NVIDIA opens GPUs to general-purpose code—parallel kernels replace CPU-only deep net training.",
+    "scenarioZh": "NVIDIA 让 GPU 跑通用代码——并行 kernel 取代「只能 CPU 训深度网络」的瓶颈。",
+    "en": "CUDA turned graphics chips into programmable parallel computers—the compute leg of the 2012 deep learning triad.",
+    "zh": "CUDA 把显卡变成可编程并行计算机——2012 深度学习转折的「算力」一腿。",
+    "bgEn": "NVIDIA (1993) · CUDA unveiled Nov 2006 with GeForce 8800 · CUDA 1.0 released Jun 2007 · Ian Buck / John Nickolls",
+    "bg": "NVIDIA（1993）· 2006-11 公开 CUDA · 2007-06 CUDA 1.0",
+    "problemEn": "Deep nets need billions of ops; CPUs are sequential—GPGPU needed a stable C/C++ API, not shader hacks.",
+    "problem": "深层网络算力需求 · CPU 顺序执行 · 缺统一 GPU 编程接口",
+    "nameSecondary": "NVIDIA",
+    "peopleEn": "NVIDIA · Ian Buck · John Nickolls",
+    "source": "NVIDIA CUDA Zone · CUDA 1.0 (June 2007)",
+    "relatedTags": [
+      "GPGPU",
+      "GPU training",
+      "NVIDIA"
+    ],
+    "subs": [
+      {
+        "en": "Host CPU → CUDA runtime → GPU kernels",
+        "zh": "Host · CUDA · Device 并行"
+      },
+      {
+        "en": "NVIDIA — 1993 founding → AI compute platform",
+        "zh": "NVIDIA 公司 · AI 算力平台"
+      },
+      {
+        "en": "AlexNet 2012 — trained on 2× GPU via CUDA",
+        "zh": "AlexNet 双 GPU 训练"
+      }
+    ],
+    "chainUp": "GPU hardware · GPGPU research",
+    "chainOut": "→ ImageNet (2009) · Deep Learning / AlexNet (2012)",
+    "img": "ppt/reference-assets/curated/static/ref/nvidia-logo.svg",
+    "imgCap": "NVIDIA — founded 1993; CUDA platform since 2007",
+    "img2": "ppt/reference-assets/curated/static/ref/cuda-nvidia-ai-revolution.webp",
+    "img2Cap": "CUDA software stack — GPGPU bridge and AI compute platform",
+    "notes": "<p><strong>本页 · 约 2–3 分钟</strong> · EN on screen; bilingual cues below.</p><p><strong>① Title</strong><br><span class=\"notes-en\"><strong>CUDA</strong> — NVIDIA's API that made GPU training of deep nets <em>practical</em>.</span><br><span class=\"notes-zh\">主概念：<strong>CUDA</strong>——NVIDIA 的 GPU 通用计算平台，让深度网络 GPU 训练变得可行。</span></p><p><strong>② Scenario</strong><br><span class=\"notes-en\">Before CUDA, GPUs rendered pixels; researchers hacked shaders for GPGPU. CUDA gave a <strong>C/C++ programming model</strong>.</span><br><span class=\"notes-zh\">CUDA 之前 GPU 主要做图形；研究者靠 shader 变通做 GPGPU。CUDA 提供<strong>标准 C/C++ 编程模型</strong>。</span></p><p><strong>③ Thesis</strong><br><span class=\"notes-en\">Deep learning triad: <strong>data</strong> (ImageNet) + <strong>compute</strong> (CUDA/GPU) + <strong>model</strong> (CNN). This slide is the compute leg.</span><br><span class=\"notes-zh\">深度学习三角：<strong>数据</strong>（ImageNet）+ <strong>算力</strong>（CUDA/GPU）+ <strong>模型</strong>（CNN）。本页讲算力。</span></p><p><strong>④ Background · NVIDIA</strong><br><span class=\"notes-en\"><strong>NVIDIA</strong> founded 1993 (Jensen Huang et al.). CUDA announced Nov 2006 with GeForce 8800; <strong>CUDA 1.0 — June 2007</strong>. Ian Buck (Brook → CUDA), John Nickolls led architecture.</span><br><span class=\"notes-zh\"><strong>NVIDIA</strong> 1993 年成立（黄仁勋等）。2006-11 随 GeForce 8800 发布 CUDA；<strong>2007 年 6 月 CUDA 1.0</strong> 正式版。Ian Buck（Brook 语言 → CUDA）、John Nickolls 主导架构；后成为 AI 算力基础设施龙头。</span></p><p><strong>⑤ Target gap · before</strong><br><span class=\"notes-en\">AlexNet's 60M params were impractical on CPU; even 2012 GPUs had ~3GB—needed CUDA + multi-GPU tricks.</span><br><span class=\"notes-zh\">AlexNet 6000 万参数 CPU 训不动；2012 年 GPU 显存约 3GB——靠 CUDA + 双 GPU 分片才可行。</span></p><p><strong>⑥ Figure</strong><br><span class=\"notes-en\">Top: <strong>NVIDIA</strong> logo. Bottom: infographic—Python/C++/Rust → CUDA stack → GPU; GPGPU bridge—each clickable.</span><br><span class=\"notes-zh\">上：<strong>NVIDIA</strong> logo；下：CUDA 信息图（多语言 → 软件栈 → GPU）；均可点击放大。</span></p><p><strong>⑦ Pillars</strong><br><span class=\"notes-en\">GPGPU API · NVIDIA platform · enables AlexNet.</span><br><span class=\"notes-zh\">GPGPU 接口 · NVIDIA 平台 · 支撑 AlexNet。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ Next: <strong>ImageNet (2009)</strong> data · then <strong>AlexNet (2012)</strong>.</span><br><span class=\"notes-zh\">→ 下一页 <strong>ImageNet（2009）</strong> 数据 · 再 <strong>AlexNet（2012）</strong>。</span></p>"
+  },
+  {
+    "id": "imagenet",
+    "ym": "2009.00",
+    "sub": "ImageNet",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "ImageNet",
+    "headlineZh": "大规模视觉数据集",
+    "typeLabelEn": "Academic · Dataset & benchmark",
+    "scenarioEn": "Fei-Fei Li bets on data over models—12M WordNet-labeled images and a global contest that finally made deep learning trainable.",
+    "scenarioZh": "李飞飞押注「数据大于模型」——1200 万 WordNet 层级标注图 + 全球竞赛，为深度学习备好燃料。",
+    "en": "ImageNet paired WordNet's ontology with crowdsourced labels—without it, AlexNet's 2012 breakthrough could not happen.",
+    "zh": "ImageNet 把 WordNet 本体与众包标注结合——没有它，2012 AlexNet 的突破无从谈起。",
+    "bgEn": "2007 Li + WordNet co-creator Felbaum → Mechanical Turk labels → 2009 paper: ~12M images, 22K categories; ILSVRC (2010+) became CV's main benchmark.",
+    "bg": "2007 李飞飞 + WordNet · Mechanical Turk 众包 → 2009 论文 · ILSVRC 竞赛",
+    "problemEn": "CV researchers chased better models while datasets stayed tiny—algorithms were incomparable and 'more data' seemed absurd.",
+    "problem": "数据太小、算法不可比；「更多数据」一度不被相信",
+    "nameSecondary": "ILSVRC",
+    "peopleEn": "Fei-Fei Li · Christiane Felbaum (WordNet) · Stanford",
+    "source": "ImageNet: A Large-Scale Hierarchical Image Database (2009) · Pinecone ImageNet primer",
+    "relatedTags": [
+      "WordNet",
+      "ILSVRC",
+      "Mechanical Turk"
+    ],
+    "subs": [
+      {
+        "en": "WordNet hierarchy — mammal → dog → Siberian husky",
+        "zh": "WordNet 层级 · 细粒度类别"
+      },
+      {
+        "en": "Mechanical Turk — 12M labels in ~2 years",
+        "zh": "众包标注 · 1200 万张"
+      },
+      {
+        "en": "ILSVRC — 1K-class benchmark → AlexNet 2012",
+        "zh": "ILSVRC 竞赛 → 2012 深度学习转折"
+      }
+    ],
+    "chainUp": "CUDA (2007) · WordNet · Expert System KB",
+    "chainOut": "→ Deep Learning / AlexNet (2012)",
+    "img": "ppt/reference-assets/curated/static/ref/imagenet-wordnet-hierarchy.png",
+    "imgCap": "ImageNet categories roll up WordNet — e.g. mammal → canine → Siberian husky",
+    "img2": "ppt/reference-assets/curated/static/ref/fei-fei-li-portrait.jpg",
+    "img2Cap": "Fei-Fei Li — Stanford HAI co-director; ImageNet lead",
+    "notes": "<p><strong>本页 · 约 2–3 分钟</strong> · EN on screen; bilingual cues below.</p><p><strong>① Title</strong><br><span class=\"notes-en\"><strong>ImageNet</strong> — the dataset that made deep learning <em>practical</em>, not just theoretical.</span><br><span class=\"notes-zh\">主概念：<strong>ImageNet</strong>——让深度学习从「想法」变成「可训练」的数据底座。</span></p><p><strong>② Scenario</strong><br><span class=\"notes-en\">2006 CV was model-obsessed; Li argued <strong>bigger, diverse data</strong> was the missing piece.</span><br><span class=\"notes-zh\">2006 年视觉圈拼模型；李飞飞认为缺的是<strong>反映真实世界多样性的大规模数据</strong>。</span></p><p><strong>③ Thesis</strong><br><span class=\"notes-en\">WordNet ontology + crowdsourced labels → shared benchmark. <strong>No ImageNet, no AlexNet.</strong></span><br><span class=\"notes-zh\">WordNet 本体 + 众包标注 → 统一 benchmark。<strong>没有 ImageNet 就没有 AlexNet。</strong></span></p><p><strong>④ Background · Fei-Fei Li</strong><br><span class=\"notes-en\">Caltech Ph.D. → UIUC professor; met WordNet's Felbaum (2007). Team built ImageNet with <strong>Amazon Mechanical Turk</strong>—~12M images, 22K categories in ~2 years. Initially dismissed as too large.</span><br><span class=\"notes-zh\"><strong>李飞飞</strong>：Caltech 博士 → UIUC 教授；2007 遇 WordNet 共同开发者 Felbaum。用 <strong>Mechanical Turk</strong> 众包约 <strong>1200 万</strong>张、<strong>2.2 万</strong>类——发布时常被嫌「太大」。Stanford 教授、HAI 联合主任；ImageNet 项目负责人。</span></p><p><strong>⑤ Target gap · before</strong><br><span class=\"notes-en\">Models trained on 12-class sets; 22K categories seemed absurd—until ILSVRC (2010) proved scale helps.</span><br><span class=\"notes-zh\">当时模型连 12 类都吃力；2.2 万类像天方夜谭——直到 ILSVRC 竞赛证明「数据规模」有效。</span></p><p><strong>⑥ Figure</strong><br><span class=\"notes-en\">Top: WordNet roll-up (husky / trimaran examples). Bottom: <strong>Fei-Fei Li</strong> portrait—click either to enlarge.</span><br><span class=\"notes-zh\">上图：WordNet 层级（犬种 / 帆船等）；下图：<strong>李飞飞</strong>——点图放大，别逐字念 caption。</span></p><p><strong>⑦ Pillars</strong><br><span class=\"notes-en\">Hierarchy · Crowd labels · ILSVRC benchmark.</span><br><span class=\"notes-zh\">层级本体 · 众包标注 · ILSVRC 竞赛。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ Next slide: <strong>Deep Learning / AlexNet (Sep 2012)</strong> · <a href=\"https://www.pinecone.io/learn/series/image-search/imagenet/\">Pinecone primer</a>.</span><br><span class=\"notes-zh\">→ 下一页 <strong>Deep Learning / AlexNet（2012-09）</strong> · 参考 Pinecone  ImageNet 系列文。</span></p>"
+  },
+  {
+    "id": "2012",
+    "ym": "2012.09",
+    "sub": "AlexNet",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Deep Learning",
+    "headlineZh": "深度学习复兴",
+    "typeLabelEn": "Academic · Paradigm shift",
+    "scenarioEn": "A vision contest becomes the moment hand-crafted features lose—GPUs train deep CNNs on ImageNet.",
+    "scenarioZh": "ImageNet 竞赛成为转折点：GPU 训练深层 CNN，手工特征时代结束。",
+    "en": "Deep CNNs on ImageNet ended the hand-feature era—and made GPU scale a competitive moat.",
+    "zh": "GPU 训练深层 CNN 在 ImageNet 突破，终结手工特征时代。",
+    "bgEn": "Large labeled ImageNet and affordable GPU training finally made deep convolutional nets practical.",
+    "bg": "ImageNet 大规模标注数据 + GPU 算力",
+    "problemEn": "Vision pipelines hit a ceiling with hand-designed features that could not keep improving with data.",
+    "problem": "手工特征在视觉任务上触及天花板",
+    "nameSecondary": "AlexNet",
+    "peopleEn": "Krizhevsky, Sutskever, Hinton",
+    "source": "ImageNet Classification with Deep CNNs (2012)",
+    "relatedTags": [
+      "CNN",
+      "GPU training",
+      "ImageNet"
+    ],
+    "subs": [
+      {
+        "en": "CNN — spatial hierarchies",
+        "zh": "卷积神经网络"
+      },
+      {
+        "en": "GPU training — compute race",
+        "zh": "GPU 训练"
+      }
+    ],
+    "chainUp": "ImageNet (2009) · CUDA (2007)",
+    "chainOut": "→ Word2Vec · modern CV stack",
+    "img": "ppt/reference-assets/curated/static/ref/ml-vs-deep-learning.jpeg",
+    "imgCap": "Traditional ML: hand-crafted features + classifier · Deep learning: end-to-end neural net",
+    "img2": "ppt/reference-assets/curated/static/ref/cnn-architecture-convolution-pooling.png",
+    "img2Cap": "CNN: convolution + pooling → fully connected classification",
+    "notes": "<p><strong>本页 · 约 2–3 分钟</strong> · EN on screen; bilingual cues below.</p><p><strong>① Title</strong><br><span class=\"notes-en\"><strong>Deep Learning</strong> — Sep 30, 2012: AlexNet wins ILSVRC by <strong>9.8 pts</strong>; first widely acknowledged DL success.</span><br><span class=\"notes-zh\">主概念：<strong>深度学习</strong>——<strong>2012-09-30</strong> AlexNet 在 ILSVRC 领先 <strong>9.8</strong> 个百分点；深度学习首次被世界认真看待。</span></p><p><strong>② Scenario</strong><br><span class=\"notes-en\">Synergy: ImageNet data + CUDA GPUs + deep CNN—three pieces at once.</span><br><span class=\"notes-zh\">ImageNet 数据 + CUDA GPU + 深层 CNN——三要素同时到位。</span></p><p><strong>③ Thesis</strong><br><span class=\"notes-en\">End <strong>hand-crafted features</strong>; the network learns edges → shapes → concepts (see figures).</span><br><span class=\"notes-zh\">终结<strong>手工特征</strong>；网络自己学边缘 → 形状 → 概念（指配图）。</span></p><p><strong>④ Background</strong><br><span class=\"notes-en\">AlexNet: 8 layers, 60M params, 2× GPU, ReLU. Krizhevsky, Sutskever, Hinton (Toronto).</span><br><span class=\"notes-zh\">AlexNet：8 层、6000 万参数、双 GPU、ReLU；作者 Krizhevsky / Sutskever / Hinton。</span></p><p><strong>⑤ Target gap · before</strong><br><span class=\"notes-en\">Top figure: human defines features + decision tree. Bottom: CNN conv/pool stack → FC layers → class output—this is why ImageNet scale finally mattered.</span><br><span class=\"notes-zh\">上图：人设计特征 + 分类器；下图：卷积+池化 → 全连接 → 分类输出——所以 ImageNet 的大规模才终于有用。</span></p><p><strong>⑥ Figure</strong><br><span class=\"notes-en\">Two diagrams—<strong>ML vs DL</strong> (top) and <strong>CNN architecture</strong> (bottom); each clickable. Tie back to previous slide's ImageNet + Li.</span><br><span class=\"notes-zh\">两张图：<strong>ML vs DL 对比</strong>（上）与 <strong>CNN 结构</strong>（下）；均可点击放大；回扣上一页 ImageNet / 李飞飞。</span></p><p><strong>⑦ Pillars</strong><br><span class=\"notes-en\">CNN hierarchies · GPU training · ImageNet benchmark.</span><br><span class=\"notes-zh\">CNN 层级 · GPU 训练 · ImageNet benchmark。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ Word2Vec (2013) · modern CV/NLP representation learning.</span><br><span class=\"notes-zh\">→ Word2Vec · 现代表示学习。</span></p>"
+  },
+  {
+    "id": "2013",
+    "ym": "2013.01",
+    "sub": "Word2Vec",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Word Embeddings",
+    "headlineZh": "词向量",
+    "typeLabelEn": "Academic · Representation",
+    "scenarioEn": "Words become vectors—'king − man + woman ≈ queen' makes semantic similarity measurable.",
+    "scenarioZh": "词变成向量——语义相似度可计算，为 RAG 检索奠定直觉。",
+    "en": "Dense word vectors capture analogy and similarity—the intuition behind embedding retrieval in RAG.",
+    "zh": "稠密词向量表达类比与相似度——RAG 中 Embedding 检索的直觉基础。",
+    "bgEn": "NLP needed continuous representations richer than one-hot bags of words.",
+    "bg": "NLP 需要可计算的语义表示",
+    "problemEn": "One-hot vectors could not express that 'dog' is closer to 'puppy' than to 'airplane'.",
+    "problem": "one-hot 无法表达词语关系",
+    "nameSecondary": "Word2Vec",
+    "peopleEn": "Mikolov et al. · Google",
+    "source": "Efficient Estimation of Word Representations (2013)",
+    "relatedTags": [
+      "Embedding",
+      "Dense vectors"
+    ],
+    "subs": [
+      {
+        "en": "Skip-gram / CBOW — training views",
+        "zh": "Skip-gram / CBOW"
+      }
+    ],
+    "chainOut": "→ RNN/LSTM · Seq2Seq",
+    "img": "ppt/reference-assets/curated/static/ref/word-embeddings-evolution-medium.png",
+    "imgCap": "Evolution of word embeddings · one-hot → Word2Vec → contextual (Medium / lmpo)",
+    "img2": "ppt/reference-assets/curated/llm-universe/C3-1-embedding.png",
+    "img2Cap": "Embedding space · llm-universe",
+    "notes": "<p><strong>本页 · 约 2–3 分钟</strong> · EN on screen; bilingual cues below.</p><p><strong>① Title</strong><br><span class=\"notes-en\"><strong>Word Embeddings</strong> · Word2Vec (2013).</span><br><span class=\"notes-zh\">主概念：<strong>词向量</strong> · Word2Vec（2013）。</span></p><p><strong>② Scenario</strong><br><span class=\"notes-en\">'king − man + woman ≈ queen' — semantics become geometry in vector space.</span><br><span class=\"notes-zh\">「国王 − 男人 + 女人 ≈ 女王」——语义变成向量空间里的几何关系。</span></p><p><strong>③ Thesis</strong><br><span class=\"notes-en\">Dense vectors capture analogy and similarity—the intuition behind RAG embedding retrieval.</span><br><span class=\"notes-zh\">稠密向量表达类比与相似度——RAG Embedding 检索的直觉基础。</span></p><p><strong>④ Background</strong><br><span class=\"notes-en\">Mikolov et al., Google · Skip-gram / CBOW · evolution from one-hot to Word2Vec (see top figure).</span><br><span class=\"notes-zh\">Mikolov 等 · Google · Skip-gram / CBOW；上图 one-hot → Word2Vec 演进。</span></p><p><strong>⑤ Target gap · before</strong><br><span class=\"notes-en\">One-hot cannot express that 'dog' is closer to 'puppy' than 'airplane'.</span><br><span class=\"notes-zh\">one-hot 无法表达「狗」比「飞机」更接近「小狗」。</span></p><p><strong>⑥ Figure</strong><br><span class=\"notes-en\">Top: embedding evolution timeline. Bottom: embedding space diagram—each clickable.</span><br><span class=\"notes-zh\">上：词向量演进时间线；下：embedding 空间示意；均可点击放大。</span></p><p><strong>⑦ Pillars</strong><br><span class=\"notes-en\">Skip-gram / CBOW · vs one-hot · foundation for RAG.</span><br><span class=\"notes-zh\">Skip-gram / CBOW · 对比 one-hot · RAG 地基。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ RNN/LSTM · Seq2Seq · contextual embeddings (BERT).</span><br><span class=\"notes-zh\">→ RNN/LSTM · Seq2Seq · contextual embedding（BERT）。</span></p>"
+  },
+  {
+    "id": "rnn",
+    "ym": "2013.06",
+    "sub": "RNN / LSTM",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "RNN / LSTM",
+    "headlineZh": "循环神经网络",
+    "typeLabelEn": "Academic · Sequence architecture",
+    "scenarioEn": "Read words left to right—each step updates a hidden state so 'I grew up in France…' still informs 'French' ten tokens later.",
+    "scenarioZh": "从左到右读词——每步更新 hidden state，「我在法国长大…」十词之后仍能影响「French」。",
+    "en": "Recurrent nets remember prior tokens via hidden state—LSTM gates fix vanishing gradients; the seq2seq era before Transformers.",
+    "zh": "RNN 用 hidden state 记住前文——LSTM 门控缓解梯度消失；Transformer 之前的序列建模主线。",
+    "bgEn": "Word2Vec supplies vectors; RNN/LSTM (Hochreiter & Schmidhuber, 1997) processes them step-by-step for LM, MT, and speech.",
+    "bg": "Word2Vec 之后 · 需时序模型读序列",
+    "problemEn": "NLP needed models that read sequences step-by-step and carry context—static word vectors alone could not model sentence order.",
+    "problem": "序列任务需按序读入并记住前文——仅靠词向量不够",
+    "nameSecondary": "Long Short-Term Memory",
+    "peopleEn": "Elman (RNN) · Hochreiter & Schmidhuber (LSTM)",
+    "source": "Long Short-Term Memory (1997) · Colah primer",
+    "relatedTags": [
+      "Hidden state",
+      "LSTM",
+      "Seq modeling"
+    ],
+    "subs": [
+      {
+        "en": "Hidden state h_t — memory of prior tokens",
+        "zh": "Hidden state · 前文记忆"
+      },
+      {
+        "en": "LSTM gates — forget / input / output",
+        "zh": "LSTM 三门 · 梯度通路"
+      },
+      {
+        "en": "Limit — sequential train → Transformer",
+        "zh": "局限 · 难并行 → Transformer"
+      }
+    ],
+    "chainUp": "Word2Vec (2013) · dense token vectors",
+    "chainOut": "→ Seq2Seq (2014) · Attention · Transformer",
+    "img": "ppt/reference-assets/curated/static/ref/rnn-unrolled-colah.png",
+    "imgCap": "Unrolled RNN — same weights A at each step; h_t passes memory forward · Colah",
+    "img2": "ppt/reference-assets/curated/static/ref/lstm-chain-colah.png",
+    "img2Cap": "LSTM chain — cell state + gates for long-range dependencies · Colah",
+    "notes": "<p><strong>本页 · 约 2–3 分钟</strong> · EN on screen; bilingual cues below.</p><p><strong>① Title</strong><br><span class=\"notes-en\"><strong>RNN / LSTM</strong> — recurrent sequence modeling before self-attention (LSTM: Hochreiter & Schmidhuber, 1997).</span><br><span class=\"notes-zh\">主概念：<strong>RNN / LSTM</strong>——Self-Attention 之前的序列建模主干（LSTM：1997）。</span></p><p><strong>② Scenario</strong><br><span class=\"notes-en\">Language model reads one token at a time; hidden state carries context—'France' must still matter when predicting 'French' (<a href=\"https://colah.github.io/posts/2015-08-Understanding-LSTMs/\">Colah</a>).</span><br><span class=\"notes-zh\">语言模型逐 token 读入；hidden state 携带上下文——预测「French」时仍须记得「France」（见 Colah 文）。</span></p><p><strong>③ Thesis</strong><br><span class=\"notes-en\">RNN loops + LSTM gates = practical seq backbone for 2010s NLP—until parallel self-attention replaced step-by-step recurrence.</span><br><span class=\"notes-zh\">RNN 循环 + LSTM 门控 = 2010s NLP 实用主干——直到可并行的 Self-Attention 接棒。</span></p><p><strong>④ Background</strong><br><span class=\"notes-en\">Builds on Word2Vec embeddings · powers early LM/MT/speech · Sutskever Seq2Seq uses LSTM encoder–decoder next slide.</span><br><span class=\"notes-zh\">承接 Word2Vec · 早期 LM/MT/语音 · 下一页 Seq2Seq 即 LSTM 编解码器。</span></p><p><strong>⑤ Target gap · before</strong><br><span class=\"notes-en\">After Word2Vec, NLP still lacked step-by-step sequence models—sentence order could not live in static vectors alone.</span><br><span class=\"notes-zh\">Word2Vec 之后仍缺逐步读序列的模型——句子顺序无法只靠静态词向量表达。</span></p><p><strong>⑥ Figure</strong><br><span class=\"notes-en\">Top: unrolled RNN chain (x_t → h_t). Bottom: LSTM repeating module + cell state—each clickable.</span><br><span class=\"notes-zh\">上：展开 RNN 链（x_t → h_t）；下：LSTM 单元链 + cell state；均可点击放大。</span></p><p><strong>⑦ Pillars</strong><br><span class=\"notes-en\">Hidden state · LSTM gates · vs parallel Transformer.</span><br><span class=\"notes-zh\">Hidden state · LSTM 门 · 对比并行 Transformer。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ Seq2Seq (2014) · Bahdanau Attention · Transformer (2017).</span><br><span class=\"notes-zh\">→ Seq2Seq · Attention · Transformer（2017）。</span></p>"
+  },
+  {
+    "id": "sequence-to-sequence",
+    "ym": "2014.00",
+    "sub": "Seq2Seq",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Sequence-to-Sequence",
+    "headlineZh": "编码器-解码器",
+    "typeLabelEn": "Academic · Architecture",
+    "scenarioEn": "Encoder reads an email; a thought vector bridges to decoder—'Are you free tomorrow?' → 'Yes, what's up?'",
+    "scenarioZh": "编码器读入邮件，thought vector 桥接解码器——「明天有空吗？」→「有，什么事？」",
+    "en": "One encoder–decoder architecture for translation, summarization, and dialogue—seq2seq before Transformers.",
+    "zh": "同一套编码器-解码器架构覆盖翻译、摘要、对话——Transformer 之前的序列建模主线。",
+    "bgEn": "Sutskever et al., Google (2014) · RNN encoder compresses input; RNN decoder generates output token by token.",
+    "bg": "Sutskever 等 · Google · 2014",
+    "problemEn": "Variable-length input → variable-length output needed one end-to-end framework, not hand-built pipelines.",
+    "problem": "变长输入 → 变长输出 · 需端到端可学习对齐",
+    "nameSecondary": "Encoder-Decoder",
+    "peopleEn": "Sutskever et al. · Google",
+    "source": "Sequence to Sequence Learning with Neural Networks (2014)",
+    "relatedTags": [
+      "Encoder",
+      "Decoder",
+      "Thought vector"
+    ],
+    "subs": [
+      {
+        "en": "Thought vector — fixed-length context",
+        "zh": "Thought vector · 上下文向量"
+      },
+      {
+        "en": "Attention (2015) — direct Transformer precursor",
+        "zh": "2015 Attention · Transformer 前驱"
+      }
+    ],
+    "chainUp": "RNN/LSTM (2013) · Word2Vec embeddings",
+    "chainOut": "→ Attention · Transformer",
+    "img": "ppt/reference-assets/curated/static/ref/seq2seq-encoder-decoder-medium.webp",
+    "imgCap": "Seq2Seq — encoder RNN · thought vector · decoder RNN (email reply example)",
+    "notes": "<p><strong>本页 · 约 2–3 分钟</strong> · EN on screen; bilingual cues below.</p><p><strong>① Title</strong><br><span class=\"notes-en\"><strong>Sequence-to-Sequence</strong> — encoder–decoder for variable-length transduction (2014).</span><br><span class=\"notes-zh\">主概念：<strong>Seq2Seq</strong>——变长序列到序列的编码器-解码器架构（2014）。</span></p><p><strong>② Scenario</strong><br><span class=\"notes-en\">Incoming email → encoder → <strong>thought vector</strong> → decoder → reply. Same pattern for MT and summarization.</span><br><span class=\"notes-zh\">来信 → 编码器 → <strong>thought vector</strong> → 解码器 → 回复；机器翻译/摘要同构。</span></p><p><strong>③ Thesis</strong><br><span class=\"notes-en\">One architecture replaces task-specific pipelines—foundation until self-attention (Transformer) took over.</span><br><span class=\"notes-zh\">一套架构替代任务专用管线——直到 Self-Attention（Transformer）接棒。</span></p><p><strong>④ Background</strong><br><span class=\"notes-en\">Sutskever et al., Google · ICLR 2015 / arXiv 2014 · LSTM encoder–decoder.</span><br><span class=\"notes-zh\">Sutskever 等 · Google · LSTM 编码器-解码器。</span></p><p><strong>⑤ Target gap · before</strong><br><span class=\"notes-en\">Bottleneck: single thought vector must hold entire input—2015 <strong>Attention</strong> fixes alignment.</span><br><span class=\"notes-zh\">瓶颈：单个 thought vector 要装下整句输入——2015 <strong>Attention</strong> 改进对齐。</span></p><p><strong>⑥ Figure</strong><br><span class=\"notes-en\">Walk left→right: ENCODER (green) · thought vector · DECODER (blue) · &lt;START&gt;…&lt;END&gt;—click to enlarge.</span><br><span class=\"notes-zh\">指图从左到右：ENCODER · thought vector · DECODER · 自回归生成；点击放大。</span></p><p><strong>⑦ Pillars</strong><br><span class=\"notes-en\">Encoder · Decoder · → Attention / Transformer.</span><br><span class=\"notes-zh\">编码器 · 解码器 · → Attention / Transformer。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ Bahdanau Attention (2015) · Transformer (2017).</span><br><span class=\"notes-zh\">→ Attention（2015）· Transformer（2017）。</span></p>"
+  },
+  {
+    "id": "gan",
+    "ym": "2014.00",
+    "sub": "GAN",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "GAN",
+    "headlineZh": "生成对抗网络",
+    "typeLabelEn": "Academic · Generative model",
+    "scenarioEn": "A forger and a detective train together—generator vs discriminator until fakes fool the judge.",
+    "scenarioZh": "造假者 vs 鉴定者对抗训练——生成器与判别器博弈，直到假样本以假乱真。",
+    "en": "GANs made high-fidelity image generation trainable—before diffusion dominated the generative stack.",
+    "zh": "GAN 让高保真图像生成可训练——扩散模型流行前的生成式主线。",
+    "bgEn": "Goodfellow et al. (2014) · two nets in zero-sum game: G synthesizes, D classifies real vs fake.",
+    "bg": "Goodfellow 等 · 2014 · 生成器 + 判别器零和博弈",
+    "problemEn": "Hand-designed generative pipelines could not learn complex data distributions from samples alone.",
+    "problem": "生成逼真样本（图像等）· 需从数据学习分布",
+    "peopleEn": "Ian Goodfellow et al.",
+    "source": "Generative Adversarial Networks (2014)",
+    "relatedTags": [
+      "Generator",
+      "Discriminator",
+      "Adversarial training"
+    ],
+    "subs": [
+      {
+        "en": "Generator — learns to synthesize samples",
+        "zh": "生成器 · 合成样本"
+      },
+      {
+        "en": "Discriminator — real vs fake classifier",
+        "zh": "判别器 · 真伪分类"
+      }
+    ],
+    "chainOut": "→ Diffusion Models · Stable Diffusion",
+    "img": "ppt/reference-assets/curated/static/ref/GAN.png",
+    "imgCap": "GAN training — generator vs discriminator (counterfeit analogy)",
+    "notes": "<p><strong>本页 · 约 2–3 分钟</strong> · EN on screen; bilingual cues below.</p><p><strong>① Title</strong><br><span class=\"notes-en\"><strong>GAN</strong> — Generative Adversarial Networks (Goodfellow, 2014).</span><br><span class=\"notes-zh\">主概念：<strong>GAN</strong>——生成对抗网络（Goodfellow，2014）。</span></p><p><strong>② Scenario</strong><br><span class=\"notes-en\">Counterfeit analogy: <strong>Generator</strong> = forger, <strong>Discriminator</strong> = detective—each improves by competing.</span><br><span class=\"notes-zh\">假钞类比：<strong>生成器</strong> = 造假者，<strong>判别器</strong> = 鉴定者——互相博弈、共同变强。</span></p><p><strong>③ Thesis</strong><br><span class=\"notes-en\">Adversarial training learns data distributions without explicit density modeling—unlocked photorealistic synthesis.</span><br><span class=\"notes-zh\">对抗训练无需显式建模概率密度，也能学数据分布——开启高保真合成。</span></p><p><strong>④ Background</strong><br><span class=\"notes-en\">Ian Goodfellow et al., NeurIPS 2014 · min-max game: G fools D, D catches fakes.</span><br><span class=\"notes-zh\">Goodfellow 等 · NeurIPS 2014 · 极小极大博弈：G 骗过 D，D 识破假货。</span></p><p><strong>⑤ Target gap · before</strong><br><span class=\"notes-en\">Early G scribbles → later G fools D (see three rows in figure)—training can be unstable but influential.</span><br><span class=\"notes-zh\">图三行：涂鸦假钞 → 更像真钞 → 判别器也标 REAL；训练不稳定但影响深远。</span></p><p><strong>⑥ Figure</strong><br><span class=\"notes-en\">Walk top→bottom: Generated · Discriminator FAKE/REAL · Real bill—click to enlarge.</span><br><span class=\"notes-zh\">指图自上而下三阶段：生成样本 · 判别器 FAKE/REAL · 真样本；点击放大。</span></p><p><strong>⑦ Pillars</strong><br><span class=\"notes-en\">Generator · Discriminator · → Diffusion era.</span><br><span class=\"notes-zh\">生成器 · 判别器 · → 扩散模型时代。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ DDPM · Stable Diffusion · modern T2I.</span><br><span class=\"notes-zh\">→ 扩散模型 · Stable Diffusion · 文生图。</span></p>"
+  },
+  {
+    "id": "diffusion-models",
+    "ym": "2020.06",
+    "sub": "Diffusion Models",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Diffusion Models",
+    "headlineZh": "扩散模型",
+    "typeLabelEn": "Academic · Generative model",
+    "scenarioEn": "Add noise forward, learn to denoise backward—more stable training than many GAN setups.",
+    "scenarioZh": "前向加噪、反向去噪——比 GAN 对抗训练更稳定的高质量生成路线。",
+    "en": "Diffusion models learn iterative denoising for high-quality synthesis—the generative backbone before Latent Diffusion and Stable Diffusion.",
+    "zh": "扩散模型逐步去噪生成高质量样本——Latent Diffusion / Stable Diffusion 的生成主干。",
+    "bgEn": "GAN mode collapse and training instability pushed researchers toward score-based and diffusion paths (Ho et al., DDPM 2020).",
+    "bg": "GAN 训练不稳 · 模式崩塌",
+    "problemEn": "Teams wanted reliable generative training with strong sample quality without adversarial min-max games.",
+    "problem": "需稳定、高质量的生成训练",
+    "nameSecondary": "DDPM",
+    "peopleEn": "Sohl-Dickstein · Ho & Salimans",
+    "source": "Denoising Diffusion Probabilistic Models (2020)",
+    "relatedTags": [
+      "Forward diffusion",
+      "Reverse diffusion"
+    ],
+    "subs": [
+      {
+        "en": "Forward diffusion — gradually add noise",
+        "zh": "前向扩散 · 逐步加噪"
+      },
+      {
+        "en": "Reverse diffusion — learn to denoise",
+        "zh": "反向扩散 · 逐步去噪"
+      },
+      {
+        "en": "→ Latent Diffusion · Stable Diffusion",
+        "zh": "→ 潜扩散 · Stable Diffusion"
+      }
+    ],
+    "chainUp": "GAN (2014) · VAE latent space",
+    "chainOut": "→ CLIP conditioning · Stable Diffusion (2022)",
+    "img": "ppt/reference-assets/curated/static/ref/diffusion-model-geeksforgeeks.webp",
+    "imgCap": "Forward diffusion → noisy image · reverse diffusion → generated image · GeeksforGeeks",
+    "notes": "<p><strong>本页 · 约 2–3 分钟</strong> · EN on screen; bilingual cues below.</p><p><strong>① Title</strong><br><span class=\"notes-en\"><strong>Diffusion Models</strong> — DDPM (Ho & Salimans, 2020).</span><br><span class=\"notes-zh\">主概念：<strong>扩散模型</strong>——DDPM（Ho & Salimans，2020）。</span></p><p><strong>② Scenario</strong><br><span class=\"notes-en\">Training image → forward noise steps → model learns reverse denoising → new sample (<a href=\"https://www.geeksforgeeks.org/deep-learning/diffusion-models-deep-learning/\">GeeksforGeeks</a>).</span><br><span class=\"notes-zh\">训练图 → 前向加噪 → 模型学反向去噪 → 生成新样本（见 GeeksforGeeks 图）。</span></p><p><strong>③ Thesis</strong><br><span class=\"notes-en\">Iterative denoising replaces GAN adversarial games—stable path to high-fidelity synthesis.</span><br><span class=\"notes-zh\">逐步去噪取代 GAN 对抗博弈——更稳定的高保真生成路线。</span></p><p><strong>④ Background</strong><br><span class=\"notes-en\">Sohl-Dickstein lineage · Ho DDPM (NeurIPS 2020) · builds on VAE latent ideas.</span><br><span class=\"notes-zh\">Sohl-Dickstein 一脉 · Ho DDPM（NeurIPS 2020）· 承接 VAE 潜空间思想。</span></p><p><strong>⑤ Target gap · before</strong><br><span class=\"notes-en\">GANs train well sometimes but collapse or oscillate—teams wanted predictable generative quality.</span><br><span class=\"notes-zh\">GAN 时好时坏、易模式崩塌——需要更可预期的生成质量。</span></p><p><strong>⑥ Figure</strong><br><span class=\"notes-en\">Top row: data → diffusion model → output. Bottom: forward noise chain + reverse denoising—click to enlarge.</span><br><span class=\"notes-zh\">上行：数据 → 扩散模型 → 输出；下行：前向加噪链 + 反向去噪；点击放大。</span></p><p><strong>⑦ Pillars</strong><br><span class=\"notes-en\">Forward · Reverse · → LDM / SD.</span><br><span class=\"notes-zh\">前向 · 反向 · → 潜扩散 / SD。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ CLIP (2021) · Stable Diffusion (2022).</span><br><span class=\"notes-zh\">→ CLIP · Stable Diffusion（2022）。</span></p>"
+  },
+  {
+    "id": "2015",
+    "ym": "2015.00",
+    "sub": "Distillation",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Knowledge Distillation",
+    "headlineZh": "知识蒸馏",
+    "typeLabelEn": "Academic · Compression",
+    "scenarioEn": "A large teacher model soft-labels data so a smaller student inherits capability without full pre-training cost.",
+    "scenarioZh": "大模型当老师、小模型当学生——把能力压进更小架构。",
+    "en": "Distillation compresses a teacher's softened outputs into a student—capacity transfer, not just smaller weights.",
+    "zh": "蒸馏让小模型模仿大模型输出分布——压缩能力，不是简单缩小参数。",
+    "bgEn": "Deploying frontier-sized models everywhere was too slow and expensive for edge and on-prem.",
+    "bg": "部署大模型成本高",
+    "problemEn": "Teams needed smaller models that still behaved like strong teachers on the same tasks.",
+    "problem": "边缘/内网需要小模型保留大模型能力",
+    "peopleEn": "Hinton et al.",
+    "source": "Distilling the Knowledge in a Neural Network (2015)",
+    "relatedTags": [
+      "Teacher–Student",
+      "Compression"
+    ],
+    "subs": [
+      {
+        "en": "Teacher logits — soft targets",
+        "zh": "软标签"
+      },
+      {
+        "en": "Student — cheaper inference",
+        "zh": "学生模型推理更省"
+      }
+    ],
+    "chainOut": "→ 2025 R1-Distill · edge LLMs",
+    "img": "ppt/reference-assets/curated/static/ref/knowledge-distillation-teacher-student.webp",
+    "imgCap": "Knowledge distillation — teacher soft labels + hard labels train student",
+    "notes": "<p><strong>本页 · 约 2–3 分钟</strong> · EN on screen; bilingual cues below.</p><p><strong>① Title</strong><br><span class=\"notes-en\"><strong>Knowledge Distillation</strong> — Hinton et al. (2015).</span><br><span class=\"notes-zh\">主概念：<strong>知识蒸馏</strong>——Hinton 等，2015。</span></p><p><strong>② Scenario</strong><br><span class=\"notes-en\">Same training images feed a <strong>pre-trained Teacher</strong> (deep) and a smaller <strong>Student</strong> (to be trained).</span><br><span class=\"notes-zh\">同一批训练图同时喂给<strong>已预训练 Teacher</strong>（深）与<strong>待训练 Student</strong>（浅）。</span></p><p><strong>③ Thesis</strong><br><span class=\"notes-en\">Student learns from <strong>soft labels</strong> (teacher logits) + <strong>hard labels</strong> (ground truth)—capacity transfer, not just fewer weights.</span><br><span class=\"notes-zh\">Student 同时学 <strong>软标签</strong>（Teacher 概率分布）与 <strong>硬标签</strong>（真值）——迁移能力，不是简单缩小参数。</span></p><p><strong>④ Background</strong><br><span class=\"notes-en\">Deploying frontier models on edge/on-prem was too slow and expensive—distillation became the compression pattern.</span><br><span class=\"notes-zh\">前沿大模型全量部署太贵太慢——蒸馏成为压缩范式。</span></p><p><strong>⑤ Target gap · before</strong><br><span class=\"notes-en\">Teams needed smaller models that still behaved like strong teachers—soft targets carry class similarity (e.g. dog vs cat vs car).</span><br><span class=\"notes-zh\">需要小模型仍像 Teacher 一样行为——软标签含类间相似信息（狗/猫/车等概率）。</span></p><p><strong>⑥ Figure</strong><br><span class=\"notes-en\">Top: Teacher → soft label predictions. Bottom: Student ← distilled knowledge + hard labels—click to enlarge.</span><br><span class=\"notes-zh\">上图 Teacher → 软标签；下图 Student ← 蒸馏知识 + 硬标签；点击放大。</span></p><p><strong>⑦ Pillars</strong><br><span class=\"notes-en\">Soft targets · Teacher–Student · edge LLMs.</span><br><span class=\"notes-zh\">软标签 · 师生 · 边缘小模型。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ R1-Distill (2025) · LoRA · on-device LLMs.</span><br><span class=\"notes-zh\">→ R1-Distill · LoRA · 端侧 LLM。</span></p>"
+  },
+  {
+    "id": "alphago",
+    "ym": "2016.03",
+    "sub": "AlphaGo",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "AlphaGo",
+    "headlineZh": "AlphaGo 战胜李世石",
+    "typeLabelEn": "Product / Academic · RL + DL",
+    "scenarioEn": "March 2016 Seoul—DeepMind's AlphaGo beats Lee Se-dol 4–1; Go was AI's 'holy grail' after chess.",
+    "scenarioZh": "2016 年 3 月首尔——DeepMind AlphaGo 4:1 击败李世石；围棋是象棋之后的 AI 圣杯。",
+    "en": "Deep networks + MCTS self-play mastered Go—RL and DL together shifted public expectations of AI.",
+    "zh": "深度网络 + MCTS 自对弈攻克围棋——强化学习与深度学习合体，改写公众对 AI 的预期。",
+    "bgEn": "DeepMind (Google) · Silver et al. · trained on expert games + millions of self-play rounds · [BBC 2016-03-12](https://www.bbc.com/news/technology-35785875)",
+    "bg": "DeepMind / Google · Silver 等 · 2016-03 人机大战",
+    "problemEn": "Go's search space exceeds chess—brute force failed; the field needed learning + planning evidence.",
+    "problem": "围棋搜索空间极大 · 需学习 + 规划而非纯搜索",
+    "nameSecondary": "Lee Se-dol",
+    "peopleEn": "DeepMind · Demis Hassabis · Lee Se-dol",
+    "source": "Mastering the game of Go with deep neural networks and tree search (2016)",
+    "relatedTags": [
+      "MCTS",
+      "Self-play",
+      "DeepMind"
+    ],
+    "subs": [
+      {
+        "en": "MCTS + policy/value networks",
+        "zh": "MCTS + 策略/价值网络"
+      },
+      {
+        "en": "4–1 vs Lee Se-dol (Mar 2016)",
+        "zh": "2016-03 4:1 李世石"
+      }
+    ],
+    "chainUp": "Deep Learning · CNN",
+    "chainOut": "→ Transformer era · public AI expectations",
+    "img": "ppt/reference-assets/curated/static/ref/alphago-lee-sedol-medium.webp",
+    "imgCap": "AlphaGo vs Lee Se-dol — robot and human at the Go board",
+    "notes": "<p><strong>本页 · 约 2–3 分钟</strong> · EN on screen; bilingual cues below.</p><p><strong>① Title</strong><br><span class=\"notes-en\"><strong>AlphaGo</strong> — Mar 2016: first AI to beat a top Go pro in a match series.</span><br><span class=\"notes-zh\">主概念：<strong>AlphaGo</strong>——2016 年 3 月，首次在正式系列赛中击败顶尖职业棋手。</span></p><p><strong>② Scenario</strong><br><span class=\"notes-en\">Seoul, five games, Lee Se-dol vs DeepMind AlphaGo—won 4–1; global media moment (<a href=\"https://www.bbc.com/news/technology-35785875\">BBC</a>).</span><br><span class=\"notes-zh\">首尔五番棋，李世石 vs AlphaGo，4:1；全球媒体报道（<a href=\"https://www.bbc.com/news/technology-35785875\">BBC</a>）。</span></p><p><strong>③ Thesis</strong><br><span class=\"notes-en\"><strong>RL + deep learning</strong> beat handcrafted search—policy/value nets + MCTS + self-play.</span><br><span class=\"notes-zh\"><strong>强化学习 + 深度学习</strong> 战胜纯搜索——策略/价值网络 + MCTS + 自对弈。</span></p><p><strong>④ Background</strong><br><span class=\"notes-en\">DeepMind · trained on 30M expert moves, then self-play millions of times (Hassabis, BBC).</span><br><span class=\"notes-zh\">DeepMind · 先学 3000 万局职业棋谱，再自对弈数百万局（Hassabis · BBC 采访）。</span></p><p><strong>⑤ Target gap · before</strong><br><span class=\"notes-en\">Go positions outnumber atoms in the universe—Deep Blue-style brute force could not scale.</span><br><span class=\"notes-zh\">围棋局面数超过宇宙原子数——Deep Blue 式暴力搜索无法扩展。</span></p><p><strong>⑥ Figure</strong><br><span class=\"notes-en\">Illustration: robot vs human at Go board—AlphaGo table; click to enlarge.</span><br><span class=\"notes-zh\">插画：机器人 vs 人类对弈 · AlphaGo 棋桌；点击放大。</span></p><p><strong>⑦ Pillars</strong><br><span class=\"notes-en\">MCTS · Self-play · Public AI milestone.</span><br><span class=\"notes-zh\">MCTS · 自对弈 · 公众 AI 里程碑。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ Transformer · modern LLM wave.</span><br><span class=\"notes-zh\">→ Transformer · 现代 LLM 浪潮。</span></p>"
+  },
+  {
+    "id": "digital-twin",
+    "ym": "2017.06",
+    "sub": "Digital Twin",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Digital Twin",
+    "headlineZh": "数字孪生",
+    "typeLabelEn": "Engineering pattern · Industrial IoT",
+    "scenarioEn": "Mirror physical assets in software—test changes on the twin before touching the real jet engine or production line.",
+    "scenarioZh": "在数字空间维护设备/产线/设施的可操作镜像——IoT 与仿真支撑监控、预测与闭环控制。",
+    "en": "A sensor-fed digital model stays synchronized with its physical counterpart—simulate, monitor, and optimize without risky live experiments.",
+    "zh": "传感驱动的数字模型与物理实体同步——先仿真再动真设备，支撑监控、预测与闭环控制。",
+    "bgEn": "NASA twin concepts (2010s) → Gartner Top 10 Strategic Technology Trends (2017) · industrial IoT at scale.",
+    "bg": "NASA 孪生体概念 · Gartner 2017 十大战略技术 · 工业 IoT 规模化",
+    "problemEn": "Physical plants are costly to change on the fly—operators need replayable, sensor-driven models before production tweaks.",
+    "problem": "物理系统难在投产前验证变更 · 需传感驱动、可回放模型",
+    "source": "Gartner Top 10 Strategic Technology Trends (2017) · OpenText · PTC",
+    "relatedTags": [
+      "IoT",
+      "Simulation",
+      "Industrial"
+    ],
+    "subs": [
+      {
+        "en": "Physical asset ↔ virtual model sync",
+        "zh": "物理实体 ↔ 数字模型同步"
+      },
+      {
+        "en": "vs document RAG — operational objects, not text chunks",
+        "zh": "对比文档 RAG · 运维对象"
+      }
+    ],
+    "chainUp": "IoT · Ontology (Palantir industrial)",
+    "chainOut": "→ Predictive maintenance · smart factories",
+    "img": "ppt/reference-assets/curated/static/ref/digital-twin-ptc.jpg",
+    "imgCap": "Physical jet engine vs digital wireframe twin · PTC",
+    "img2": "ppt/reference-assets/curated/static/ref/digital-twin-opentext.png",
+    "img2Cap": "What is a digital twin · OpenText",
+    "notes": "<p><strong>本页 · 约 2–3 分钟</strong> · EN on screen; bilingual cues below.</p><p><strong>① Title</strong><br><span class=\"notes-en\"><strong>Digital Twin</strong> — Gartner 2017 strategic trend; industrial IoT mainstream label.</span><br><span class=\"notes-zh\">主概念：<strong>数字孪生</strong>——Gartner 2017 十大战略技术；工业 IoT 规模化标签。</span></p><p><strong>② Scenario</strong><br><span class=\"notes-en\">Asset on the factory floor has a live software mirror—monitor, simulate, predict failures.</span><br><span class=\"notes-zh\">车间设备在软件里有「活镜像」——监控、仿真、预测故障。</span></p><p><strong>③ Thesis</strong><br><span class=\"notes-en\">Test operational changes on the twin <em>before</em> touching physical equipment—closed loop with sensors.</span><br><span class=\"notes-zh\">先在孪生体上试变更，再动真设备——传感数据闭环。</span></p><p><strong>④ Background</strong><br><span class=\"notes-en\">NASA-era twin ideas · Gartner 2017 · PTC/OpenText industrial narratives (see figures).</span><br><span class=\"notes-zh\">NASA 早期孪生概念 · Gartner 2017 · PTC/OpenText 工业叙事（指配图）。</span></p><p><strong>⑤ Target gap · before</strong><br><span class=\"notes-en\">Production changes are expensive/risky without a replayable model fed by real sensor streams.</span><br><span class=\"notes-zh\">没有可回放、传感驱动的模型，产线变更又贵又险。</span></p><p><strong>⑥ Figure</strong><br><span class=\"notes-en\">Top: physical vs wireframe engine (PTC). Bottom: OpenText digital twin overview—each clickable.</span><br><span class=\"notes-zh\">上：实体 vs 线框数字模型（PTC）；下：OpenText 概念图；均可点击放大。</span></p><p><strong>⑦ Pillars</strong><br><span class=\"notes-en\">IoT sync · Simulation · vs doc-only RAG.</span><br><span class=\"notes-zh\">IoT 同步 · 仿真 · 对比纯文档 RAG。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ Palantir Ontology · enterprise operational twins.</span><br><span class=\"notes-zh\">→ Palantir Ontology · 企业运维孪生。</span></p>"
+  },
+  {
+    "id": "data-fabric",
+    "ym": "2019.02",
+    "sub": "Data Fabric",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "tier": "ref",
+    "headlineEn": "Data Fabric",
+    "headlineZh": "数据编织",
+    "typeLabelEn": "Engineering pattern · Gartner metadata fabric",
+    "scenarioEn": "Active metadata weaves ERP, CRM, lakes, and SaaS in place—logical unified access without wholesale data migration.",
+    "scenarioZh": "主动元数据织就 ERP/CRM/湖仓/SaaS 统一访问层——逻辑统一、数据原地不动；非 NetApp 存储织物。",
+    "en": "Gartner's metadata-driven data fabric—active metadata, governance, logical access in place; not the legacy NetApp storage 'fabric'.",
+    "zh": "Gartner 元数据驱动 Data Fabric——主动元数据、全域治理、逻辑统一访问；与 NetApp 存储层同名异义。",
+    "bgEn": "Gartner Trend #6 (Feb 2019 Top 10 D&A) · Peak on 2019 Hype Cycle · Trend #3 foundation (Mar 2021)—not 2017 Innovation Insight, not 2021 #1.",
+    "bg": "Gartner 2019-02 Trend #6 · 2019 Hype Peak · 2021 Trend #3",
+    "problemEn": "Siloed stores and passive metadata meant endless ETL projects—teams needed active metadata-assisted integration.",
+    "problem": "被动元数据 + 烟囱集成 · 需主动元数据自动化",
+    "nameSecondary": "Active metadata fabric",
+    "source": "Gartner Top 10 D&A Trends 2019 (#6) · Hype Cycle for Data Management 2019 · Top 10 Trends 2021 (#3)",
+    "relatedTags": [
+      "Active metadata",
+      "2019 Trend #6",
+      "≠ NetApp fabric"
+    ],
+    "subs": [
+      {
+        "en": "2019-02 — Gartner Top 10 D&A Trend #6",
+        "zh": "2019-02 · Gartner 十大趋势第 6"
+      },
+      {
+        "en": "2019-07 — Hype Cycle Peak · active metadata",
+        "zh": "2019-07 · Hype Cycle 峰值"
+      },
+      {
+        "en": "2021-03 — Trend #3 Foundation (not #1)",
+        "zh": "2021-03 · 趋势第 3（非 TOP1）"
+      }
+    ],
+    "chainUp": "Knowledge Graph · OWL · Palantir Ontology",
+    "chainOut": "→ Enterprise RAG · GraphRAG · data mesh",
+    "img": "ppt/reference-assets/curated/static/ref/data-fabric-architecture.png",
+    "imgCap": "Conceptual fabric — sources → catalog → knowledge graph → delivery · governance ring",
+    "img2": "ppt/reference-assets/curated/static/ref/data-fabric-informatica-idmc.png",
+    "img2Cap": "Informatica IDMC reference — layers 1–5 · CLAIRE · MDM · semantic layer · marketplace",
+    "notes": "<p><strong>本页 · 约 2–3 分钟</strong> · EN on screen; bilingual cues below.</p><p><strong>① Title</strong><br><span class=\"notes-en\"><strong>Data Fabric</strong> — <em>Gartner</em> metadata-driven design (≠ NetApp storage fabric).</span><br><span class=\"notes-zh\">主概念：<strong>Data Fabric</strong>——<em>Gartner</em> 元数据驱动范式（≠ NetApp 存储织物）。</span></p><p><strong>② Scenario</strong><br><span class=\"notes-en\">Data stays in ERP/CRM/lake/SaaS—catalog + KG + governance provide logical unified access (<a href=\"https://www.gartner.com/en/data-analytics/topics/data-fabric\">Gartner</a>).</span><br><span class=\"notes-zh\">数据留在原系统——目录 + 知识图谱 + 治理提供逻辑统一访问。</span></p><p><strong>③ Thesis</strong><br><span class=\"notes-en\"><strong>Active metadata</strong> converts passive lineage into automated integration/governance—data does not move first.</span><br><span class=\"notes-zh\"><strong>主动元数据</strong>把被动血缘变成自动化集成/治理——不必先搬数据。</span></p><p><strong>④ Background · Gartner timeline (verified)</strong><br><span class=\"notes-en\"><strong>2019-02</strong> Top 10 D&A <strong>#6</strong> · <strong>2019-07</strong> Hype Cycle Peak · <strong>~2020</strong> Emerging Tech report · <strong>2021-03</strong> Top 10 <strong>#3</strong> (AI was #1). <em>Not</em> 2017 Innovation Insight (unverified title/year).</span><br><span class=\"notes-zh\"><strong>2019-02</strong> 十大趋势 <strong>第 6</strong> · <strong>2019-07</strong> Hype 峰值 · <strong>~2020</strong> Emerging Tech 报告 · <strong>2021-03</strong> 十大趋势 <strong>第 3</strong>（TOP1 是 AI）。<em>非</em> 2017 Innovation Insight（公开文献难核对）。</span></p><p><strong>⑤ Target gap · before</strong><br><span class=\"notes-en\">Homonym trap: NetApp hybrid-storage “fabric” (2000s–2017) ≠ Gartner active-metadata fabric—don’t mix timelines on one slide.</span><br><span class=\"notes-zh\">同名陷阱：NetApp 混合云存储「织物」(2000s–2017) ≠ Gartner 主动元数据织物——勿混时间线。</span></p><p><strong>⑥ Figure</strong><br><span class=\"notes-en\">Top: conceptual ring. Bottom: Informatica IDMC vendor stack (layers 1–5, CLAIRE)—illustrative, not Gartner normative.</span><br><span class=\"notes-zh\">上：概念同心圆；下：Informatica 厂商栈（1–5 层、CLAIRE）——示意，非 Gartner 规范图。</span></p><p><strong>⑦ Pillars</strong><br><span class=\"notes-en\">Active metadata · Catalog/KG · vs doc RAG · vs NetApp fabric.</span><br><span class=\"notes-zh\">主动元数据 · 目录/KG · 对比 RAG · 对比 NetApp。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ 2023 RAG industrialization · GraphRAG · data mesh.</span><br><span class=\"notes-zh\">→ RAG 产业化 · GraphRAG · data mesh。</span></p>"
+  },
+  {
+    "id": "2017",
+    "ym": "2017.06",
+    "sub": "Transformer",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Transformer",
+    "headlineZh": "Transformer",
+    "typeLabelEn": "Academic · Architecture",
+    "scenarioEn": "RNN/CNN struggled to parallelize and capture long range—self-attention became the backbone of modern LLMs.",
+    "scenarioZh": "RNN/CNN 难并行、长程依赖吃力——Self-Attention 成为现代 LLM 骨架。",
+    "en": "Self-attention replaced RNNs—parallel training and long-range dependencies; backbone of modern LLMs, ViT, and diffusion Transformers.",
+    "zh": "Self-Attention 取代 RNN，实现并行训练与长程依赖。",
+    "bgEn": "RNNs and CNNs trained sequence models step-by-step and struggled to link tokens far apart in a sentence.",
+    "bg": "RNN/CNN 并行差、长程依赖难",
+    "problemEn": "Researchers needed one architecture that could train in parallel on GPUs while still capturing long-range dependencies across an entire sequence.",
+    "problem": "并行训练 + 长程依赖 + 统一序列框架",
+    "nameSecondary": "Attention Is All You Need",
+    "peopleEn": "Vaswani et al. · Google Brain",
+    "source": "Attention Is All You Need (2017)",
+    "relatedTags": [
+      "Self-Attention",
+      "Seq2Seq"
+    ],
+    "subs": [
+      {
+        "en": "Self-Attention — intra-sequence relevance",
+        "zh": "序列内部相关性"
+      },
+      {
+        "en": "Multi-Head Attention",
+        "zh": "多头注意力"
+      },
+      {
+        "en": "Position Encoding",
+        "zh": "位置编码"
+      }
+    ],
+    "chainOut": "→ 2018 BERT / GPT · LLM backbone",
+    "abbrevTags": [
+      "Transformer — seq2seq attention architecture"
+    ],
+    "img": "ppt/reference-assets/curated/static/ref/transformer-dev-explained.webp",
+    "imgCap": "Transformers explained — encoder/decoder overview · DEV",
+    "img2": "ppt/reference-assets/curated/static/ref/transformer-mathworks-original-architecture.png",
+    "img2Cap": "Original Transformer architecture · MathWorks Deep Learning blog",
+    "notes": "<p><strong>本页 · 约 2–3 分钟</strong> · EN on screen; bilingual cues below.</p><p><strong>① Title</strong><br><span class=\"notes-en\"><strong>Transformer</strong> — <em>Attention Is All You Need</em> (Vaswani et al., 2017-06).</span><br><span class=\"notes-zh\">主概念：<strong>Transformer</strong>——<em>Attention Is All You Need</em>（Vaswani 等，2017-06）。</span></p><p><strong>② Scenario</strong><br><span class=\"notes-en\">Every token attends to every other—encoder processes input; decoder generates output autoregressively (<a href=\"https://dev.to/evanlausier/transformers-explained-449b\">DEV</a>).</span><br><span class=\"notes-zh\">每个 token 互相关注——Encoder 读入、Decoder 自回归生成（见 DEV 文）。</span></p><p><strong>③ Thesis</strong><br><span class=\"notes-en\">Self-attention replaces RNN recurrence—parallel GPU training + long-range dependencies; backbone of LLMs, ViT, diffusion Transformers.</span><br><span class=\"notes-zh\">Self-Attention 取代 RNN 逐步递推——GPU 并行 + 长程依赖；现代 LLM / ViT / 扩散 Transformer 骨架。</span></p><p><strong>④ Background</strong><br><span class=\"notes-en\">Google Brain · builds on Seq2Seq + Attention line · <a href=\"https://blogs.mathworks.com/deep-learning/2024/10/31/transformer-models-from-hype-to-implementation/\">MathWorks</a> implementation primer.</span><br><span class=\"notes-zh\">Google Brain · 承接 Seq2Seq / Attention · MathWorks 科普/实现文。</span></p><p><strong>⑤ Target gap · before</strong><br><span class=\"notes-en\">RNNs/CNNs couldn't train whole sequences in parallel or link distant tokens efficiently.</span><br><span class=\"notes-zh\">RNN/CNN 难整句并行、远距离 token 关联弱。</span></p><p><strong>⑥ Figure</strong><br><span class=\"notes-en\">Top: DEV overview (encoder–decoder flow). Bottom: original architecture diagram (MathWorks)—each clickable.</span><br><span class=\"notes-zh\">上：DEV 总览；下：MathWorks 原论文架构图；均可点击放大。</span></p><p><strong>⑦ Pillars</strong><br><span class=\"notes-en\">Self-Attention · Multi-Head · Position Encoding.</span><br><span class=\"notes-zh\">Self-Attention · 多头 · 位置编码。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ BERT (2018) · GPT · modern LLM stack.</span><br><span class=\"notes-zh\">→ BERT · GPT · 现代 LLM 栈。</span></p>"
+  },
+  {
+    "id": "2018",
+    "ym": "2018.10",
+    "sub": "BERT / GPT-1",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Pre-training Paradigm",
+    "headlineZh": "预训练范式",
+    "typeLabelEn": "Academic · Models + governance",
+    "scenarioEn": "One Transformer fork learns to read (BERT), another to write (GPT)—plus enterprises start naming Responsible AI.",
+    "scenarioZh": "同架构分叉：BERT 读懂、GPT 续写；企业开始谈负责任 AI。",
+    "en": "Pre-train then adapt: BERT for understanding, GPT for generation—two routes from one Transformer skeleton.",
+    "zh": "预训练+微调：BERT 理解、GPT 生成——同一骨架两条路线。",
+    "bgEn": "Transfer learning in NLP matured; teams wanted one foundation model per task family, not one-off models.",
+    "bg": "Transfer learning 在 NLP 成熟",
+    "problemEn": "A separate model per NLP task did not scale—enterprises needed shared foundations and governance as AI hit products.",
+    "problem": "一任务一模型不可扩展；产品化需要治理",
+    "nameSecondary": "BERT · GPT-1 · RAI",
+    "peopleEn": "Devlin · Radford · Google / OpenAI",
+    "source": "BERT (2018); Generative Pre-Training (2018)",
+    "relatedTags": [
+      "Encoder vs Decoder",
+      "RAI"
+    ],
+    "subs": [
+      {
+        "en": "BERT — encoder / MLM",
+        "zh": "BERT · 双向理解"
+      },
+      {
+        "en": "GPT-1 — decoder / generate",
+        "zh": "GPT-1 · 生成"
+      },
+      {
+        "en": "RAI — org-level guardrails",
+        "zh": "RAI · 组织治理"
+      }
+    ],
+    "chainUp": "◆ 2017 Transformer",
+    "chainOut": "→ GPT-2/3 · ChatGPT · enterprise AI principles",
+    "img": "ppt/reference-assets/curated/llm-universe/C1-1-GPT_series.png",
+    "imgCap": "GPT series timeline · llm-universe",
+    "notes": "<p><strong>~2–3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>Pre-training Paradigm</strong>.</span><br><span class=\"notes-zh\">预训练范式。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">BERT read vs GPT write.</span><br><span class=\"notes-zh\">BERT 懂 vs GPT 写。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Two routes, one skeleton.</span><br><span class=\"notes-zh\">同一骨架两条路。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">Transfer learning ready.</span><br><span class=\"notes-zh\">迁移学习成熟。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Scale beyond one-task-one-model.</span><br><span class=\"notes-zh\">告别一任务一模型。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">GPT series figure.</span><br><span class=\"notes-zh\">指 GPT 路线图。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">BERT · GPT · RAI.</span><br><span class=\"notes-zh\">三支柱。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ scaling & alignment.</span><br><span class=\"notes-zh\">→ 规模化与对齐。</span></p>"
+  },
+  {
+    "id": "2020-scaling",
+    "ym": "2020.01",
+    "sub": "Scaling Laws",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Scaling Laws",
+    "headlineZh": "缩放定律",
+    "typeLabelEn": "Academic · Engineering law",
+    "scenarioEn": "Before spending millions on training, labs wanted a power law—how loss drops with params, data, and compute.",
+    "scenarioZh": "烧钱训练前，需要幂律：参数、数据、算力与 loss 的关系。",
+    "en": "Scaling laws predict LM loss from parameters, data, and compute—fueling 'bigger generally helps' investment (later refined by Chinchilla).",
+    "zh": "缩放定律用幂律预测 loss——支撑「更大更强」投资（后有 Chinchilla 修正）。",
+    "bgEn": "Training frontier LMs cost millions; leaders needed forecastable returns on scale.",
+    "bg": "训练大模型成本极高",
+    "problemEn": "Teams had to decide whether to keep scaling parameters and data or hit diminishing returns without a guide.",
+    "problem": "是否继续 scale、如何配比参数与数据",
+    "peopleEn": "Kaplan et al. · OpenAI",
+    "source": "Scaling Laws for Neural Language Models (2020)",
+    "relatedTags": [
+      "Chinchilla",
+      "Compute budget"
+    ],
+    "subs": [
+      {
+        "en": "Power-law loss curves",
+        "zh": "幂律曲线"
+      },
+      {
+        "en": "Chinchilla (2022) — optimal mix",
+        "zh": "Chinchilla 最优配比"
+      }
+    ],
+    "chainUp": "GPT-1/2 · Transformer",
+    "chainOut": "→ GPT-3 · MoE efficiency routes",
+    "img": "ppt/reference-assets/curated/llm-universe/C1-1-Scaling_law.png",
+    "imgCap": "Scaling Law · llm-universe",
+    "notes": "<p><strong>~2–3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>Scaling Laws</strong>.</span><br><span class=\"notes-zh\">缩放定律。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">Power law before spend.</span><br><span class=\"notes-zh\">花钱前的幂律。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Predict loss vs scale.</span><br><span class=\"notes-zh\">预测 scale 收益。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">Million-dollar training.</span><br><span class=\"notes-zh\">百万美元训练。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Guide param/data/compute.</span><br><span class=\"notes-zh\">指导参数/数据/算力。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">Scaling law chart.</span><br><span class=\"notes-zh\">指缩放定律图。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">Chinchilla note.</span><br><span class=\"notes-zh\">Chinchilla 修正。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ GPT-3.</span><br><span class=\"notes-zh\">→ GPT-3。</span></p>"
+  },
+  {
+    "id": "2020-llm",
+    "ym": "2020.04",
+    "sub": "LLM",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "LLM",
+    "headlineZh": "大语言模型",
+    "typeLabelEn": "Concept · Definition",
+    "scenarioEn": "Before GPT-3 became the poster child—what does Large Language Model mean in 2026 workshops, and how is it not just a parameter count?",
+    "scenarioZh": "在 GPT-3 成为样板之前——先界定：Workshop 里的 LLM 是什么？为何不等于参数量？",
+    "en": "LLM = Transformer backbone + large self-supervised pre-training + general task interface—not every language model qualifies.",
+    "zh": "LLM = Transformer 骨架 + 大规模预训练 + 通用任务接口——不是「有个语言模型就叫 LLM」。",
+    "bgEn": "Pre-trained LMs existed from 2018; the industry label LLM crystallized around 2020 GPT-3 and 2022 ChatGPT.",
+    "bg": "2018 已有预训练 LM；LLM 称谓在 2020 GPT-3 / 2022 ChatGPT 固化",
+    "problemEn": "Teams confuse Transformer, GPT, BERT, and '0.5B'—need a layered definition before scaling and products.",
+    "problem": "架构≠LLM · 0.5B 边界 · 与小模型/任务专用区别",
+    "nameSecondary": "Large Language Model",
+    "peopleEn": "Industry term · Kaplan/Brown lineage",
+    "source": "Workshop definition · GPT-3 (2020) inflection · BERT/GPT (2018) lineage",
+    "relatedTags": [
+      "Transformer",
+      "BERT",
+      "GPT",
+      "SLM"
+    ],
+    "subs": [
+      {
+        "en": "Born ~2020 · pretrain + scale + API",
+        "zh": "诞生 ~2020 · 预训练+规模+接口"
+      },
+      {
+        "en": "Core: general base + next-token + ICL",
+        "zh": "核心 · 通用基座 + 自回归 + ICL"
+      },
+      {
+        "en": "0.5B → usually SLM; size ≠ sole rule",
+        "zh": "0.5B 多称 SLM · 非唯参数量"
+      }
+    ],
+    "chainUp": "Transformer · BERT/GPT · Scaling Laws",
+    "chainOut": "→ GPT-3 · ChatGPT · RAG · alignment",
+    "img": "ppt/reference-assets/curated/llm-universe/C1-1-LLMs_0925_final.png",
+    "imgCap": "LLM stack evolution · llm-universe",
+    "img2": "ppt/reference-assets/curated/static/ref/nlp-vs-llm-geeksforgeeks.webp",
+    "img2Cap": "AI ⊃ ML ⊃ DL · LLM = NLP ∩ DL · GeeksforGeeks",
+    "notes": "<p><strong>~3–4 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>LLM</strong> — Large Language Model (definition page).</span><br><span class=\"notes-zh\">主概念：<strong>LLM · 大语言模型</strong>——本 Workshop 的<strong>定义页</strong>，不是产品名。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">Audience asks: \"Is our 0.5B fine-tune an LLM?\" — answer with layers, not hype.</span><br><span class=\"notes-zh\">听众常问：「我们 0.5B 微调算不算 LLM？」——用<strong>分层</strong>回答，不用口号。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">LLM = Transformer + large pre-training + general interface; GPT-3 is the famous instance, not the definition.</span><br><span class=\"notes-zh\">LLM = Transformer + 大规模预训练 + 通用接口；<strong>GPT-3 是破圈实例，不是定义本身</strong>。</span></p><p><strong>Background</strong><br><span class=\"notes-en\"><strong>Birth (narrow):</strong> media/industry term solidifies <strong>2020 GPT-3</strong> → consumer wave <strong>2022 ChatGPT</strong>. <strong>Lineage (broad):</strong> 2017 Transformer → 2018 BERT/GPT pretrain → 2020 scaling.</span><br><span class=\"notes-zh\"><strong>狭义诞生</strong>：2020 GPT-3 后称谓固化 → 2022 ChatGPT 破圈。<strong>技术谱系</strong>：2017 Transformer → 2018 预训练 → 2020 缩放。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\"><strong>Not LLM:</strong> Word2Vec, single-task BERT heads, tiny task-specific LMs. <strong>Transformer ≠ LLM</strong> (ViT/diffusion too). <strong>BERT</strong> = encoder LLM-family; colloquial \"LLM\" often means decoder/chat.</span><br><span class=\"notes-zh\"><strong>不算</strong>：Word2Vec、单任务 BERT 头、专用小 LM。<strong>Transformer≠LLM</strong>。<strong>BERT</strong> 属 LLM 家族「理解线」；口语 LLM 多指 Decoder/Chat。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">Top: full-stack evolution map. Bottom: <strong>AI ⊃ ML ⊃ DL</strong>; <strong>LLM sits at NLP ∩ Deep Learning</strong> (<a href=\"https://www.geeksforgeeks.org/nlp/nlp-vs-llm/\">GeeksforGeeks</a>) — not all NLP is LLM.</span><br><span class=\"notes-zh\">上图：技术栈演进；下图：<strong>AI⊃ML⊃DL</strong>，<strong>LLM = NLP 与深度学习交集</strong>（GeeksforGeeks）——NLP 不全等于 LLM。</span></p><p><strong>Pillars · 0.5B?</strong><br><span class=\"notes-en\">No universal param cutoff. <strong>0.5B</strong> in 2024+ discourse ≈ <strong>SLM</strong> (edge/specialist). Ask: general pre-trained base + multi-task via prompt/finetune? <strong>Chinchilla:</strong> data/compute matter—not size alone.</span><br><span class=\"notes-zh\"><strong>0.5B</strong>：产业口语多称 <strong>SLM/小模型</strong>（端侧/专用）。看是否「通用预训练基座 + Prompt/微调多任务」。<strong>Chinchilla</strong>：数据/算力同样重要。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ Next: <strong>GPT-3</strong> (175B few-shot inflection).</span><br><span class=\"notes-zh\">→ 下一页：<strong>GPT-3</strong>（175B Few-shot 破圈实例）。</span></p>"
+  },
+  {
+    "id": "2020-gpt3",
+    "ym": "2020.05",
+    "sub": "GPT-3",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "GPT-3",
+    "headlineZh": "GPT-3 规模化破圈",
+    "typeLabelEn": "Academic · Product inflection",
+    "scenarioEn": "One 175B-class API serves many tasks—examples in the prompt replace fine-tuning for prototypes.",
+    "scenarioZh": "一个 175B 级 API 多种任务——Prompt 里给例子就能试；LLM 定义见上一页。",
+    "en": "GPT-3 showed few-shot in-context learning at scale—'one model, many tasks' via API became an industry template.",
+    "zh": "GPT-3 证明规模化 Few-shot/In-context——「一个 API、多种任务」。",
+    "bgEn": "Compute, data, and parameters crossed a threshold where emergent multitask behavior appeared in one checkpoint.",
+    "bg": "算力与数据规模化",
+    "problemEn": "The base model still lacked private enterprise knowledge and ignored instructions—alignment and RAG came next.",
+    "problem": "不知企业私有知识；裸模型不听指令",
+    "peopleEn": "Brown et al. · OpenAI",
+    "source": "Language Models are Few-Shot Learners (2020)",
+    "relatedTags": [
+      "In-context Learning",
+      "LLM",
+      "API"
+    ],
+    "subs": [
+      {
+        "en": "Few-shot / in-context",
+        "zh": "上下文学习"
+      },
+      {
+        "en": "API delivery",
+        "zh": "API 化交付"
+      }
+    ],
+    "chainUp": "LLM · Scaling Laws · Transformer",
+    "chainOut": "→ RLHF · ChatGPT · RAG",
+    "img": "ppt/reference-assets/curated/llm-universe/C1-1-Scaling_law.png",
+    "imgCap": "Scale + few-shot context · llm-universe",
+    "notes": "<p><strong>~2–3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>GPT-3</strong> · LLM inflection.</span><br><span class=\"notes-zh\">GPT-3 · LLM 破圈。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">One API, many tasks.</span><br><span class=\"notes-zh\">一个 API 多种任务。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Few-shot in prompt.</span><br><span class=\"notes-zh\">Prompt 内 Few-shot。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">Scale threshold.</span><br><span class=\"notes-zh\">规模化阈值。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">No private docs; no instruction.</span><br><span class=\"notes-zh\">无私有知识、不听指令。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">—</span><br><span class=\"notes-zh\">—</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">Few-shot · API.</span><br><span class=\"notes-zh\">支柱。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ alignment, RAG.</span><br><span class=\"notes-zh\">→ 对齐、RAG。</span></p>"
+  },
+  {
+    "id": "2020-rag",
+    "ym": "2020.10",
+    "sub": "RAG",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "RAG",
+    "headlineZh": "检索增强生成",
+    "typeLabelEn": "Academic · Pattern",
+    "scenarioEn": "Before answering, search your wiki or policy PDF—then generate conditioned on retrieved chunks.",
+    "scenarioZh": "回答前先检索企业文档片段，再据片段生成——企业问答核心模式。",
+    "en": "Retrieve then generate—ground outputs in external knowledge to fight hallucination and knowledge cutoff.",
+    "zh": "先检索再生成——缓解幻觉与知识截止。",
+    "bgEn": "LLMs memorized public internet snapshots, not your price lists, contracts, or internal wikis.",
+    "bg": "LLM 不知企业私有文档",
+    "problemEn": "Product teams needed answers citeable from approved documents, not confident fiction.",
+    "problem": "幻觉、知识截止、不可引用",
+    "peopleEn": "Lewis et al. · Meta AI",
+    "source": "Retrieval-Augmented Generation (2020)",
+    "relatedTags": [
+      "Retrieval",
+      "Grounding"
+    ],
+    "subs": [
+      {
+        "en": "Naive RAG — retrieve → augment → generate",
+        "zh": "朴素 RAG · 检索→增强→生成"
+      },
+      {
+        "en": "Agentic RAG — rewrite · route · evaluate loop",
+        "zh": "Agentic RAG · 改写·选源·相关性回路"
+      }
+    ],
+    "chainUp": "Embeddings · GPT-3 class LMs",
+    "chainOut": "→ VectorDB · Hybrid · GraphRAG",
+    "img": "ppt/reference-assets/curated/static/ref/rag-agentic-medium.webp",
+    "imgCap": "Agentic RAG — query rewrite · source routing · retrieve · relevance loop · Medium",
+    "notes": "<p><strong>本页 · 约 2–3 分钟</strong> · EN on screen; bilingual cues below.</p><p><strong>① Title</strong><br><span class=\"notes-en\"><strong>RAG</strong> — Retrieval-Augmented Generation (Lewis et al., 2020-10).</span><br><span class=\"notes-zh\">主概念：<strong>RAG</strong>——检索增强生成（Lewis 等，2020-10）。</span></p><p><strong>② Scenario</strong><br><span class=\"notes-en\">User query → rewrite → pick vector DB / tools / web → retrieve context → LLM answer → relevance check; loop if needed (see animated figure).</span><br><span class=\"notes-zh\">用户问题 → 改写 → 选向量库/工具/联网 → 检索上下文 → LLM 作答 → 相关性检验；不行则回路（见动图）。</span></p><p><strong>③ Thesis</strong><br><span class=\"notes-en\">Retrieve then generate—ground outputs in external knowledge to fight hallucination and knowledge cutoff.</span><br><span class=\"notes-zh\">先检索再生成——用外部知识 grounding，缓解幻觉与知识截止。</span></p><p><strong>④ Background</strong><br><span class=\"notes-en\">Lewis et al., Meta AI · 2020 paper = naive RAG; figure shows 2023+ <strong>Agentic RAG</strong> evolution.</span><br><span class=\"notes-zh\">Lewis 等 · Meta AI · 2020 论文是朴素 RAG；配图展示 2023+ <strong>Agentic RAG</strong> 演进。</span></p><p><strong>⑤ Target gap · before</strong><br><span class=\"notes-en\">LLM weights lack your price lists and policies—products need citeable, approved-document answers.</span><br><span class=\"notes-zh\">权重里没有企业价目表/制度——需要可引用、可审计的文档依据。</span></p><p><strong>⑥ Figure</strong><br><span class=\"notes-en\">Walk numbered steps: rewrite → source choice → retrieval → generate → relevance gate (loop back on NO)—click to enlarge / replay GIF.</span><br><span class=\"notes-zh\">按编号走：改写 → 选源 → 检索 → 生成 → 相关性门（NO 则回路）；点击放大/重播动图。</span></p><p><strong>⑦ Pillars</strong><br><span class=\"notes-en\">Naive pipeline · Agentic loop · → VectorDB / Hybrid / GraphRAG.</span><br><span class=\"notes-zh\">朴素流水线 · Agent 多步决策 · → 向量库 / 混合检索 / GraphRAG。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ 2023 RAG industrialization · Perplexity · enterprise KB bots.</span><br><span class=\"notes-zh\">→ 2023 RAG 产业化 · Perplexity · 企业知识库 Bot。</span></p>"
+  },
+  {
+    "id": "2021-lora",
+    "ym": "2021.00",
+    "sub": "LoRA",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "LoRA",
+    "headlineZh": "低秩适配微调",
+    "typeLabelEn": "Academic / Engineering pattern",
+    "scenarioEn": "Freeze the Transformer backbone—train tiny low-rank adapters beside attention/MLP layers instead of every weight.",
+    "scenarioZh": "冻结 Transformer 基座——只在 Attention/MLP 旁训练低秩适配矩阵，不全参更新。",
+    "en": "LoRA: parallel low-rank matrices on frozen Transformer layers—~1000× fewer trainable params, swappable adapters per task.",
+    "zh": "LoRA：冻结基座 + 低秩适配器——可训参数降数量级，按任务热插拔 adapter。",
+    "bgEn": "Full fine-tunes of 70B–175B models need multi-GPU clusters most teams cannot afford.",
+    "bg": "全参微调大模型不可承受",
+    "problemEn": "Teams needed domain behavior change without copying the entire base model per task.",
+    "problem": "私有化 · 部门助手 · 风格适配 · 低成本微调",
+    "nameSecondary": "Low-Rank Adaptation",
+    "peopleEn": "Hu et al. · Microsoft",
+    "source": "LoRA: Low-Rank Adaptation of Large Language Models (Hu et al., 2021)",
+    "relatedTags": [
+      "PEFT",
+      "QLoRA",
+      "Transformer"
+    ],
+    "subs": [
+      {
+        "en": "Inject beside Attention/MLP · base frozen",
+        "zh": "Attention/MLP 旁注入 · 基座冻结"
+      },
+      {
+        "en": "vs Full FT · vs RAG — three adaptation paths",
+        "zh": "对照 Full FT · RAG — 三条适配路"
+      },
+      {
+        "en": "Swap adapters · QLoRA · SD style LoRAs",
+        "zh": "热插拔 adapter · QLoRA · SD 风格 LoRA"
+      }
+    ],
+    "chainUp": "Pre-trained LLM · Transformer · SFT",
+    "chainOut": "→ Llama 私有化 · Stable Diffusion LoRA · QLoRA",
+    "img": "ppt/reference-assets/curated/static/ref/lora-full-ft-vs-lora-vs-rag.gif",
+    "imgCap": "Full FT vs LoRA vs RAG · frozen base + adapter gradients · DailyDoseofDS",
+    "notes": "<p><strong>~3–4 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>LoRA</strong> — Low-Rank Adaptation on frozen Transformers.</span><br><span class=\"notes-zh\">LoRA — 冻结 Transformer 上的低秩适配。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">Legal wants a tuned assistant; infra says no to a second 70B full fine-tune copy.</span><br><span class=\"notes-zh\">法务要定制助手；基础设施拒绝再存一份 70B 全参微调。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Train small rank-decomposition matrices (B·A) beside W; gradients skip frozen weights.</span><br><span class=\"notes-zh\">在 W 旁训低秩 B·A；梯度不更新冻结权重。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">Hu et al., Microsoft (2021) · PEFT family for LLMs and diffusion.</span><br><span class=\"notes-zh\">Hu 等 · Microsoft（2021）· PEFT 家族。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Need behavior change under data residency—not always external docs (≠ RAG).</span><br><span class=\"notes-zh\">要在数据不出域下改行为——不总是外挂文档（≠ RAG）。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\"><strong>Top (pink):</strong> Full FT — gradient through entire network.<br><strong>Middle (blue):</strong> LoRA — dashed gradients on adapters only; solid lines = frozen pre-trained net.<br><strong>Bottom (green):</strong> RAG — no weight change; retrieve then prompt. <em>LoRA sits between: adapt weights cheaply.</em></span><br><span class=\"notes-zh\"><strong>上（粉）：</strong>全参微调——全网梯度。<br><strong>中（蓝）：</strong>LoRA——虚线梯度只训 adapter；实线=冻结基座。<br><strong>下（绿）：</strong>RAG——不改权重；检索再 Prompt。<em>LoRA 居中：低成本改行为。</em></span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">① Transformer injection ② ~1000× fewer params ③ Swappable adapters · pair with RAG slide.</span><br><span class=\"notes-zh\">① Transformer 注入点 ② 参数降数量级 ③ 可换 adapter · 与 RAG 页对照。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ QLoRA · SD LoRA · vs Prompt Engineering (no weights).</span><br><span class=\"notes-zh\">→ QLoRA · SD LoRA · vs Prompt（不改权重）。</span></p>"
+  },
+  {
+    "id": "2021-clip",
+    "ym": "2021.01",
+    "sub": "CLIP",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "CLIP",
+    "headlineZh": "图文统一嵌入",
+    "typeLabelEn": "Academic · Multimodal",
+    "scenarioEn": "Images and captions share one embedding space—search photos by sentence, condition diffusion on text.",
+    "scenarioZh": "图文同一向量空间——以文搜图、为扩散模型提供文本条件。",
+    "en": "CLIP aligns image and text in one embedding space—the bedrock for multimodal LLMs and Stable Diffusion prompts.",
+    "zh": "CLIP 对齐图文嵌入——多模态 LLM 与 Stable Diffusion 的地基。",
+    "bgEn": "Vision and language lived in separate models; products needed joint semantic space.",
+    "bg": "视觉与语言分离",
+    "problemEn": "Systems could not match images to free-text queries or steer generative models with natural language.",
+    "problem": "无法用自然语言统一检索与生成条件",
+    "peopleEn": "Radford et al. · OpenAI",
+    "source": "Learning Transferable Visual Models From Natural Language Supervision (2021)",
+    "relatedTags": [
+      "Contrastive learning",
+      "Multimodal"
+    ],
+    "subs": [
+      {
+        "en": "Contrastive pre-train · image + text encoders",
+        "zh": "对比预训练 · 双编码器"
+      },
+      {
+        "en": "Prompt templates → zero-shot classifier",
+        "zh": "Prompt 模板 → 零样本分类器"
+      },
+      {
+        "en": "Dot-product match · no fine-tune per class",
+        "zh": "点积匹配 · 无需按类微调"
+      }
+    ],
+    "chainUp": "Transformer · contrastive learning",
+    "chainOut": "→ GPT-4V · Stable Diffusion text encoder",
+    "img": "ppt/reference-assets/curated/static/ref/clip-contrastive-zero-shot.png",
+    "imgCap": "① Contrastive pre-train ② Text classifier from labels ③ Zero-shot prediction · OpenAI CLIP",
+    "notes": "<p><strong>~3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>CLIP</strong> — contrastive language–image pre-training.</span><br><span class=\"notes-zh\">CLIP — 对比语言-图像预训练。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">Classify a dog photo without training on ImageNet labels—compare image embedding to text prompts.</span><br><span class=\"notes-zh\">不用 ImageNet 标签训练也能认狗——比图像 embedding 与文本 Prompt。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">One shared embedding space: contrastive training → natural-language zero-shot classifier.</span><br><span class=\"notes-zh\">统一嵌入空间：对比训练 → 用自然语言做零样本分类。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">Radford et al., OpenAI (2021) · 400M image–text pairs.</span><br><span class=\"notes-zh\">Radford 等 · OpenAI（2021）· 4 亿图文对。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Vision and language lived in separate models—SD needed a text conditioner.</span><br><span class=\"notes-zh\">视觉与语言割裂——SD 需要文本编码器。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\"><strong>①</strong> Batch image/text encoders · maximize diagonal dot products.<br><strong>②</strong> Build classifier weights from \"A photo of a {object}.\" templates.<br><strong>③</strong> New image vs text embeddings — highest dot product wins (zero-shot).</span><br><span class=\"notes-zh\"><strong>①</strong> 批量图文编码 · 最大化对角线相似度。<br><strong>②</strong> 用「A photo of a {object}.」模板生成文本分类器。<br><strong>③</strong> 新图与各文本 embedding 点积 · 最高者即预测（零样本）。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">Contrastive · prompt-as-classifier · → SD / GPT-4V.</span><br><span class=\"notes-zh\">对比学习 · Prompt 即分类器 · → SD / GPT-4V。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ Stable Diffusion text encoder · multimodal LLMs.</span><br><span class=\"notes-zh\">→ Stable Diffusion 文本编码 · 多模态 LLM。</span></p>"
+  },
+  {
+    "id": "2021-codex",
+    "ym": "2021.07",
+    "sub": "Codex",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Codex",
+    "headlineZh": "代码 LLM 产品化",
+    "typeLabelEn": "Product · Code LM",
+    "scenarioEn": "GitHub Copilot ships—GPT-family code completions inside the IDE become developers' first daily LLM habit.",
+    "scenarioZh": "GitHub Copilot 上线——GPT 系代码补全进 IDE，研发侧第一批大规模「AI 写代码」体验。",
+    "en": "Codex (2021) opened the GPT-code product line—today tools split into plug-in (Copilot, Qoder), AI-IDE (Cursor, Antigravity, Trae), and agents (CC, Devin, Jules).",
+    "zh": "Codex（2021）开启 GPT 代码产品线——今日分插件（Copilot、灵码/Qoder）、AI-IDE（Cursor、Antigravity、Trae）、Agent（CC、Devin、Jules）三线竞争。",
+    "bgEn": "Chen et al., OpenAI (July 2021) · ~159GB public code fine-tune · Copilot Technical Preview (2021-06).",
+    "bg": "GPT-3 代码微调 · Copilot 技术预览",
+    "problemEn": "Developers lost flow copying boilerplate and hunting APIs—teams needed production-grade suggestions without training their own models.",
+    "problem": "样板代码与查文档打断心流——需不自训模型也能在 IDE 内补全",
+    "nameSecondary": "GitHub Copilot",
+    "peopleEn": "Chen et al. · OpenAI · GitHub / Microsoft",
+    "source": "Evaluating Large Language Models Trained on Code (2021)",
+    "relatedTags": [
+      "Antigravity",
+      "Cursor",
+      "Trae",
+      "Qoder"
+    ],
+    "subs": [
+      {
+        "en": "A Plug-in — Copilot · Q · Code Assist · Comate · Qoder/Lingma",
+        "zh": "A 插件 · Copilot / Q / 灵码·Qoder / Comate"
+      },
+      {
+        "en": "B AI-IDE — Cursor · Windsurf · Antigravity · Trae · CodeArts",
+        "zh": "B AI-IDE · Cursor / Antigravity / Trae / 码道"
+      },
+      {
+        "en": "C Agents — CC · Codex CLI · Devin · Jules · CodeBuddy CLI",
+        "zh": "C Agent · CC / Codex CLI / Devin / Jules / CodeBuddy"
+      }
+    ],
+    "chainUp": "GPT-3 (2020) · Transformer",
+    "chainOut": "→ Antigravity · Trae · Qoder · CodeBuddy · Devin · CC",
+    "img": "ppt/reference-assets/curated/static/ref/codex-ai-coding-agent-architecture.jpg",
+    "imgCap": "AI Coding Agent System — Brain + Tools + Sandbox + Memory (illustrative 2025+ stack · ChatGPT AI Hub)",
+    "img2": "ppt/reference-assets/curated/static/ref/codex-sandboxed-code-execution.jpg",
+    "img2Cap": "Sandboxed AI Code Execution — Orchestrator + isolated containers + controlled egress (Cursor / Claude Code / Code Interpreter runtime · ChatGPT AI Hub)",
+    "notes": "<p><strong>本页 · 约 4–5 分钟</strong> · EN on screen; bilingual cues below.</p><p><strong>① Title</strong><br><span class=\"notes-en\"><strong>Codex</strong> — OpenAI's 2021 <em>code-specialized GPT-3 fine-tune</em>; <strong>GitHub Copilot</strong> is the product name on screen.</span><br><span class=\"notes-zh\">主概念：<strong>Codex</strong>——2021 年 OpenAI <em>GPT-3 代码微调模型</em>；副标题 <strong>GitHub Copilot</strong> 是产品名。</span></p><p><strong>② Scenario</strong><br><span class=\"notes-en\">You type a comment or function stub—Copilot proposes the next lines without leaving the editor.</span><br><span class=\"notes-zh\">写注释或函数头——Copilot 在编辑器里补全后续代码，不必切出去查文档。</span></p><p><strong>③ Thesis</strong><br><span class=\"notes-en\"><strong>Why Codex matters:</strong> first proof that <strong>GPT + code corpus</strong> could ship as a daily dev product—everything on this slide is <em>downstream</em> of that bet.</span><br><span class=\"notes-zh\"><strong>为何重要：</strong>首次证明 <strong>GPT + 代码语料</strong> 能产品化——本页其余产品都是这条线的下游。</span></p><p><strong>④ Background · Codex ↔ GPT</strong><br><span class=\"notes-en\">GPT-3 pretrain → Codex fine-tune → Copilot API. Later GPT-4/4o embed code; <strong>OpenAI Codex CLI</strong> reuses the name for a 2025+ cloud agent—not the 2021 weights.</span><br><span class=\"notes-zh\">GPT-3 预训练 → Codex 微调 → Copilot API。后续 GPT-4/4o 内建代码能力；<strong>Codex CLI</strong> 是 2025+ 云 Agent 产品名，≠ 2021 权重。</span></p><p><strong>⑤ Target gap · before</strong><br><span class=\"notes-en\">Boilerplate and API doc hunts broke flow—teams wanted IDE suggestions without training their own LMs.</span><br><span class=\"notes-zh\">样板代码与查 API 打断心流——需要不自训模型也能在 IDE 里补全。</span></p><p><strong>⑥ Figure</strong><br><span class=\"notes-en\"><strong>Top:</strong> 2025+ agent stack (Brain·Tools·Sandbox·Memory). <strong>Bottom:</strong> sandbox runtime—Orchestrator, isolated containers, egress policy (not bare host).</span><br><span class=\"notes-zh\"><strong>上图：</strong>Agent 全栈。<strong>下图：</strong>沙箱运行时——Orchestrator、隔离容器、出站策略，不能宿主机裸跑。</span></p><p><strong>⑦ Pillars · three lanes (point at cards)</strong><br><span class=\"notes-en\"><strong>A Plug-in</strong> — keep your IDE: Copilot, Amazon Q, Gemini Code Assist, Baidu Comate, Alibaba <strong>Qoder/Lingma</strong>.<br><strong>B AI-IDE</strong> — new editor: Cursor, Windsurf, Google <strong>Antigravity</strong> (often said “Gravity”), ByteDance <strong>Trae</strong>, Huawei <strong>CodeArts</strong>, Tencent CodeBuddy IDE.<br><strong>C Agents</strong> — repo/cloud tasks: Claude Code, Codex CLI, Devin, Jules, Qoder CLI, CodeBuddy CLI, Replit Agent.</span><br><span class=\"notes-zh\"><strong>A 插件</strong>——不换 IDE：Copilot、Amazon Q、Code Assist、Comate、阿里<strong>灵码/Qoder</strong>。<br><strong>B AI-IDE</strong>——重做 IDE：Cursor、Windsurf、Google <strong>Antigravity</strong>（口语常叫 Gravity）、字节<strong>Trae</strong>、华为<strong>码道 CodeArts</strong>、腾讯 CodeBuddy IDE。<br><strong>C Agent</strong>——仓库/云任务：Claude Code、Codex CLI、Devin、Jules、Qoder CLI、CodeBuddy CLI、Replit Agent。</span></p><p><strong>⑧ Intl cheat sheet</strong><br><span class=\"notes-en\">Copilot = GitHub enterprise default · Q = AWS-native · Code Assist = GCP/Workspace · <strong>Antigravity</strong> = Google agent-first platform (IDE+CLI+Managed Agents API) · Jules = async PR agent · Cursor = multi-model AI-IDE · Windsurf/Devin = Cognition · CC = Anthropic terminal agent · Codex CLI = OpenAI cloud agent · Cody = huge monorepos · Replit = browser zero-setup.</span><br><span class=\"notes-zh\">Copilot=GitHub 企业默认 · Q=AWS 原生 · Code Assist=GCP · <strong>Antigravity</strong>=Google Agent 开发平台（非 2021 Codex）· Jules=异步开 PR · Cursor=多模型 AI-IDE · Windsurf/Devin=同厂 Cognition · CC=Anthropic 终端 Agent · Codex CLI=OpenAI 云 Agent · Cody=超大 monorepo · Replit=浏览器零配置。</span></p><p><strong>⑨ China cheat sheet</strong><br><span class=\"notes-en\"><strong>Qoder/Lingma</strong> (Alibaba) = Qwen + enterprise VPC + MCP · <strong>Trae</strong> (ByteDance) = AI-native IDE, Builder mode · MarsCode/Doubao = lighter free tier · <strong>Comate</strong> (Baidu) = ERNIE + cloud · <strong>CodeBuddy</strong> (Tencent) = plugin+IDE+CLI, WeChat/腾讯云 · <strong>CodeArts</strong> (Huawei) = HarmonyOS skills + AI-IDE. Pick by cloud stack, not “best model.”</span><br><span class=\"notes-zh\"><strong>灵码/Qoder</strong>（阿里）= Qwen + 企业 VPC + MCP · <strong>Trae</strong>（字节）= AI 原生 IDE、Builder · MarsCode/豆包=轻量免费 · <strong>Comate</strong>（百度）= 文心+百度云 · <strong>CodeBuddy</strong>（腾讯）= 三形态+微信/腾讯云 · <strong>CodeArts 码道</strong>（华为）= 鸿蒙 Skills + AI-IDE。按云栈选型，不是单比模型。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ Claude Code slide (2025) · Code Interpreter sandbox · open-source lane: Cline/Aider/OpenCode (BYOK).</span><br><span class=\"notes-zh\">→ Claude Code 页（2025）· Code Interpreter 沙箱 · 开源线：Cline/Aider/OpenCode（自带 API Key）。</span></p>"
+  },
+  {
+    "id": "2022-cot",
+    "ym": "2022.01",
+    "sub": "CoT",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Chain-of-Thought",
+    "headlineZh": "思维链",
+    "typeLabelEn": "Academic · Prompting",
+    "scenarioEn": "Instead of jumping to the answer, the model writes intermediate steps—like showing work on a math exam.",
+    "scenarioZh": "让模型先写中间推理步骤再作答——像考试「写出过程」。",
+    "en": "Chain-of-thought prompting surfaces intermediate steps—boosting math and logic before models internalize thinking (o1/R1).",
+    "zh": "CoT 显式中间步骤——提升算术与逻辑，后被推理模型内化。",
+    "bgEn": "Large LMs still failed multi-step reasoning when asked for answers only.",
+    "bg": "大模型直接答多步题易错",
+    "problemEn": "Users needed reliable multi-hop reasoning without fine-tuning for every task.",
+    "problem": "多步推理不稳定",
+    "peopleEn": "Wei et al. · Google",
+    "source": "Chain-of-Thought Prompting Elicits Reasoning (2022)",
+    "relatedTags": [
+      "Prompting",
+      "Reasoning"
+    ],
+    "subs": [
+      {
+        "en": "Zero-shot CoT — append \"Let's think step by step\"",
+        "zh": "Zero-shot CoT · 加一句逐步思考"
+      },
+      {
+        "en": "Few-shot CoT — demo reasoning in the prompt",
+        "zh": "Few-shot CoT · 示范中带推理过程"
+      },
+      {
+        "en": "Evolution — CoT → MAS → ReAgent backtracking",
+        "zh": "演进 · CoT → 多 Agent → 回溯 ReAgent"
+      }
+    ],
+    "chainUp": "GPT-3 scale · ICL",
+    "chainOut": "→ ToT · o1 / R1 internalized thinking",
+    "img": "ppt/reference-assets/curated/static/ref/cot-zero-shot-promptingguide.png",
+    "imgCap": "Few-shot vs Zero-shot CoT · Prompting Guide (panels a–d)",
+    "img2": "ppt/reference-assets/curated/static/ref/cot-mas-reagent-comparison.png",
+    "img2Cap": "CoT → Multiagent system → ReAgent (backtracking) · reasoning taxonomy",
+    "notes": "<p><strong>~4 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>Chain-of-Thought</strong> · prompting trick before thinking models.</span><br><span class=\"notes-zh\">思维链 CoT · 推理模型出现前的提示技巧。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">Multi-step word problems fail when the model jumps to a number—CoT forces intermediate steps.</span><br><span class=\"notes-zh\">多步应用题直接报数易错——CoT 逼模型写出中间步骤。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Show your work in text: few-shot demos or zero-shot \"Let's think step by step.\"</span><br><span class=\"notes-zh\">在文本里「写出过程」：few-shot 示范，或 zero-shot 加「Let's think step by step」.</span></p><p><strong>Background</strong><br><span class=\"notes-en\">Large LMs looked smart but botched arithmetic and logic when asked for answers only.</span><br><span class=\"notes-zh\">大模型看似聪明，直接要答案时算术/逻辑常翻车。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Reliable multi-hop reasoning without task-specific fine-tuning.</span><br><span class=\"notes-zh\">不针对每题微调，也要稳定多步推理。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\"><strong>Top (Prompting Guide):</strong> (a) few-shot direct → wrong; (b) few-shot-CoT → right; (c) zero-shot → wrong; (d) zero-shot + <em>Let's think step by step</em> → right.<br><strong>Bottom:</strong> CoT = single chain; MAS = branching agents; ReAgent = backtracking search.<br><strong>Live demo — apple problem:</strong> direct prompt → <em>11</em> ❌; add \"Let's think step by step\" → 10→6→11→<em>10</em> ✅.</span><br><span class=\"notes-zh\"><strong>上图：</strong>（a）few-shot 直答错；（b）few-shot-CoT 对；（c）zero-shot 错；（d）加 <em>Let's think step by step</em> 对。<br><strong>下图：</strong>CoT 单链；MAS 多 Agent 分支；ReAgent 回溯。<br><strong>演示 · 苹果题：</strong>直接问 → <em>11</em> ❌；加逐步思考 → 10→6→11→<em>10</em> ✅。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">① Zero-shot CoT ② Few-shot CoT ③ CoT→MAS→ReAgent · later o1/R1 internalize.</span><br><span class=\"notes-zh\">① Zero-shot CoT ② Few-shot CoT ③ 演进至 MAS/ReAgent · 后由 o1/R1 内化。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">Wei et al. (2022) · Kojima zero-shot CoT · → ToT · test-time compute.</span><br><span class=\"notes-zh\">Wei 等 2022 · Kojima zero-shot CoT · → ToT · 测试时计算推理模型。</span></p>"
+  },
+  {
+    "id": "2023-tot",
+    "ym": "2023.00",
+    "sub": "Tree of Thoughts",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Tree of Thoughts",
+    "headlineZh": "思维树",
+    "typeLabelEn": "Academic · Search prompting",
+    "scenarioEn": "Beyond one CoT chain—generate multiple plans, vote, prune dead branches, then expand the winner.",
+    "scenarioZh": "超越 CoT 单链——生成多 Plan、投票、剪枝，再展开最优分支。",
+    "en": "ToT treats LLM steps as a searchable tree—powerful on puzzles, costly and rarely shipped vs CoT or o1/R1.",
+    "zh": "ToT 把推理当树搜索——puzzle 上强，但贵且少进生产；多数场景 CoT/推理模型已够。",
+    "bgEn": "Single-chain CoT cannot backtrack when an early reasoning step goes wrong.",
+    "bg": "CoT 单链无法回溯",
+    "problemEn": "High latency, many API calls, brittle self-evaluation—most teams stay on CoT + agents.",
+    "problem": "成本 · 多轮调用 · 自评不准 · 工程复杂 · 适用面窄",
+    "nameSecondary": "ToT",
+    "peopleEn": "Yao et al.",
+    "source": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models (2023)",
+    "relatedTags": [
+      "CoT",
+      "Search",
+      "Limitations"
+    ],
+    "subs": [
+      {
+        "en": "IO → CoT → CoT-SC → ToT ladder",
+        "zh": "IO → CoT → CoT-SC → ToT 阶梯"
+      },
+      {
+        "en": "Plans · votes · prune · expand",
+        "zh": "多 Plan · 投票 · 剪枝 · 展开"
+      },
+      {
+        "en": "Limits: cost · eval · rare in prod",
+        "zh": "局限 · 贵 · 自评 · 少落地"
+      }
+    ],
+    "chainUp": "Chain-of-Thought（CoT）",
+    "chainOut": "→ o1/R1 internalized thinking · CoT-SC · research demos",
+    "img": "ppt/reference-assets/curated/static/ref/tot-io-cot-sc-tot-comparison.svg",
+    "imgCap": "IO · CoT · CoT-SC (majority vote) · ToT (search + prune) · Learn Prompting",
+    "img2": "ppt/reference-assets/curated/static/ref/tot-creative-writing-plans-votes.webp",
+    "img2Cap": "Creative writing · Input → Plans → Votes pick Plan 2 → Passages",
+    "notes": "<p><strong>~3–4 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>Tree of Thoughts</strong> — search over reasoning branches.</span><br><span class=\"notes-zh\">Tree of Thoughts — 对推理分支做搜索。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">CoT writes one chain; a constrained writing puzzle may need trying Plan 1 vs Plan 2 before drafting.</span><br><span class=\"notes-zh\">CoT 只写一条链；约束创意题可能要试 Plan 1 vs Plan 2 再写正文。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Generate branches, evaluate, prune—explicit tree search beyond single-chain CoT.</span><br><span class=\"notes-zh\">生成分支、评价、剪枝——比 CoT 单链多一层显式搜索。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">Yao et al. (2023) · builds on CoT · Learn Prompting visualizes IO→CoT→CoT-SC→ToT.</span><br><span class=\"notes-zh\">Yao 等 2023 · 建立在 CoT 上 · Learn Prompting 四格对比图。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Puzzles needing backtracking when an early step fails.</span><br><span class=\"notes-zh\">早期一步走错就需要回溯的 puzzle。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\"><strong>Top:</strong> (a) IO direct (b) CoT chain (c) CoT-SC majority vote (d) ToT tree with green/red prune.<br><strong>Bottom:</strong> creative writing—multiple Plans, Votes pick Plan 2 (self-help book frame), then Passages.</span><br><span class=\"notes-zh\"><strong>上图：</strong>（a）IO 直答（b）CoT 单链（c）CoT-SC 多数投票（d）ToT 树搜索+剪枝。<br><strong>下图：</strong>创意写作—多 Plan、投票选 Plan 2（自助书框架）、再写 Passage。</span></p><p><strong>Pillars · limitations (say explicitly)</strong><br><span class=\"notes-en\">① <strong>Cost/latency</strong> — many LLM calls per branch.<br>② <strong>Controller complexity</strong> — BFS/DFS, prompts, heuristics.<br>③ <strong>Self-eval fragile</strong> — model votes on its own plans.<br>④ <strong>Narrow wins</strong> — demos ≠ enterprise default; CoT/RAG/agents cover most.<br>⑤ <strong>Partly superseded</strong> — o1/R1 internalize test-time search.</span><br><span class=\"notes-zh\">① <strong>成本/延迟</strong>—每分支多次调用。<br>② <strong>工程复杂</strong>—要 controller 与剪枝。<br>③ <strong>自评不可靠</strong>—模型给自己投票。<br>④ <strong>适用面窄</strong>—论文 demo ≠ 企业默认；CoT/RAG/Agent 覆盖多数。<br>⑤ <strong>部分被取代</strong>—o1/R1 内化测试时搜索。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">Pair with <strong>CoT slide</strong> · not a production checklist · → o1/R1.</span><br><span class=\"notes-zh\">与 <strong>CoT 页</strong>对照 · 非生产必选项 · → o1/R1。</span></p>"
+  },
+  {
+    "id": "2022-sd",
+    "ym": "2022.08",
+    "sub": "Stable Diffusion",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Stable Diffusion",
+    "headlineZh": "开源文生图",
+    "typeLabelEn": "Product · Open weights",
+    "scenarioEn": "Run text-to-image on a laptop—open weights plus LoRA fine-tunes explode the creative toolchain.",
+    "scenarioZh": "笔记本可跑文生图——开源权重 + LoRA 引爆创作生态。",
+    "en": "Latent diffusion with CLIP text conditioning—open, local, fine-tunable image generation at scale.",
+    "zh": "潜空间扩散 + CLIP 文本条件——可本地部署的开源文生图。",
+    "bgEn": "Pixel-space diffusion was too slow; CLIP provided text hooks; creators wanted ownership of models.",
+    "bg": "像素扩散太贵；需要本地可控",
+    "problemEn": "Closed APIs could not be customized or hosted on-prem for brand-safe creative pipelines.",
+    "problem": "闭源不可定制、难私有化",
+    "peopleEn": "Rombach et al. · Stability AI",
+    "source": "High-Resolution Image Synthesis with Latent Diffusion Models (2022)",
+    "relatedTags": [
+      "Latent diffusion",
+      "CLIP"
+    ],
+    "subs": [
+      {
+        "en": "VAE latent space",
+        "zh": "VAE 潜空间"
+      },
+      {
+        "en": "CLIP text encoder",
+        "zh": "CLIP 文本编码"
+      }
+    ],
+    "chainUp": "CLIP · Diffusion",
+    "chainOut": "→ SDXL · FLUX · multimodal products",
+    "img": "ppt/reference-assets/curated/hands-on-llm/bonus_sd.png",
+    "imgCap": "Stable Diffusion · hands-on-llm",
+    "notes": "<p><strong>~2–3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>Stable Diffusion</strong>.</span><br><span class=\"notes-zh\">Stable Diffusion。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">Open local text-to-image.</span><br><span class=\"notes-zh\">开源本地文生图。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Latent + CLIP.</span><br><span class=\"notes-zh\">潜扩散 + CLIP。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">Pixel diffusion costly.</span><br><span class=\"notes-zh\">像素扩散太贵。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Need on-prem creative.</span><br><span class=\"notes-zh\">需私有化创作。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">SD figure.</span><br><span class=\"notes-zh\">指配图。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">VAE · CLIP.</span><br><span class=\"notes-zh\">支柱。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ SDXL/FLUX.</span><br><span class=\"notes-zh\">→ 新一代模型。</span></p>"
+  },
+  {
+    "id": "2022-react",
+    "ym": "2022.10",
+    "sub": "ReAct",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "ReAct",
+    "headlineZh": "Reason + Act",
+    "typeLabelEn": "Academic · Agent loop",
+    "scenarioEn": "The model thinks, calls a tool, reads the result, and thinks again—like a human using a dashboard.",
+    "scenarioZh": "Thought → Action → Observation 循环——Agent 工程核心。",
+    "en": "ReAct interleaves reasoning traces with tool actions— the Thought→Action→Observation loop behind agents.",
+    "zh": "推理与工具调用交替——Agent 核心循环。",
+    "bgEn": "Single-shot chat could not complete multi-step goals that require APIs or search.",
+    "bg": "单次对话无法多步办事",
+    "problemEn": "Applications needed LLMs to choose tools dynamically based on environment feedback.",
+    "problem": "多步目标 + 工具选择",
+    "peopleEn": "Yao et al.",
+    "source": "ReAct: Synergizing Reasoning and Acting (2022)",
+    "relatedTags": [
+      "Agent",
+      "Tools"
+    ],
+    "subs": [
+      {
+        "en": "Thought → Action → Observation loop",
+        "zh": "Thought → Action → Observation"
+      },
+      {
+        "en": "Agent stack — LLM + Prompts + Tools",
+        "zh": "Agent · LLM + Prompts + Tools"
+      },
+      {
+        "en": "MCP / local code — read vs write permissions",
+        "zh": "MCP/本地代码 · 只读 vs 写权限边界"
+      }
+    ],
+    "chainUp": "LLM scale · CoT-style reasoning",
+    "chainOut": "→ Function Calling · MCP · Multi-Agent",
+    "img": "ppt/reference-assets/curated/static/ref/react-agent-mcp-local-tools.png",
+    "imgCap": "Local Agent · LLM + Tools → Cypher MCP + Local Code (read/write boundary)",
+    "img2": "ppt/reference-assets/curated/static/ref/react-task-llm-tools-loop.gif",
+    "img2Cap": "ReAct loop · Task → LLM → Reasoning → Tools → Environment → Response (Substack)",
+    "notes": "<p><strong>~4 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>ReAct</strong> — Reason + Act, not chat-only.</span><br><span class=\"notes-zh\">ReAct — 推理与行动协同，不是单次 Chat。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">User asks for movie recommendations backed by a graph DB — the model must query, read results, replan.</span><br><span class=\"notes-zh\">用户要基于图库的推荐——模型得查询、读结果、再规划。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Interleave <em>Thought</em> (plan) · <em>Action</em> (tool call) · <em>Observation</em> (environment feedback).</span><br><span class=\"notes-zh\">交替 <em>Thought</em>（想）· <em>Action</em>（调工具）· <em>Observation</em>（读反馈）。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">Single-shot chat cannot operate APIs, databases, or local business logic.</span><br><span class=\"notes-zh\">单次对话调不了 API、数据库或本地业务逻辑。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Multi-step goals with dynamic tool choice from live observations.</span><br><span class=\"notes-zh\">多步目标 + 根据观测动态选工具。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\"><strong>Top:</strong> Local Environment — Agent = LLM + Prompts + Tools → <em>Cypher MCP</em> (read; Write grayed) + <em>Local Code</em>.<br><strong>Bottom (GIF):</strong> numbered loop — (1) Task→LLM (2) Reasoning (3) Tools (search/calc/code) (4) Action in Environment (5) Result back (6) LLM replans (7) Response. Same TAO, product-friendly.</span><br><span class=\"notes-zh\"><strong>上图：</strong>Local Agent + MCP/本地代码。<br><strong>下图（GIF）：</strong>① Task→LLM ② Reasoning ③ Tools ④ Environment Action ⑤ Result ⑥ 再推理 ⑦ Response — 即 TAO 循环。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">① TAO loop ② LLM+Tools stack ③ MCP · least privilege on writes.</span><br><span class=\"notes-zh\">① TAO 循环 ② LLM+Tools ③ MCP · 写权限最小化。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">Yao et al. (2022) · → Function Calling · MCP slide.</span><br><span class=\"notes-zh\">Yao 等 2022 · → Function Calling · MCP 页。</span></p>"
+  },
+  {
+    "id": "2022-rlhf",
+    "ym": "2022.00",
+    "sub": "RLHF",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "RLHF",
+    "headlineZh": "Alignment · 产品关键路径",
+    "typeLabelEn": "Academic / Engineering pattern",
+    "scenarioEn": "Human preference optimization on top of base LMs—instruction following, helpfulness, and harmlessness for ChatGPT-class products.",
+    "scenarioZh": "在会续写的大模型之上，用人类偏好再训一轮——听指令、更有用、更无害；ChatGPT 体验的核心，不是 RAG。",
+    "en": "SFT → human-trained Reward Model → PPO: the OpenAI alignment stack that productized instruction-following chat.",
+    "zh": "SFT → 人类训练的 Reward Model → PPO：OpenAI 对齐栈，把「听指令的对话」产品化。",
+    "bgEn": "Base LMs continued text—not user intent—and could be toxic, biased, or hallucinated.",
+    "bg": "基座模型不会听指令；可能输出有害、偏见、胡编内容",
+    "problemEn": "Products needed assistants aligned to policies and human preferences at scale.",
+    "problem": "对齐 Alignment — 行为符合产品政策与人类偏好",
+    "nameSecondary": "SFT · RM · PPO",
+    "peopleEn": "Ouyang et al. (InstructGPT), OpenAI; Christiano et al. (RLHF)",
+    "source": "Training language models to follow instructions with human feedback (2022)",
+    "relatedTags": [
+      "SFT",
+      "Reward Model",
+      "PPO",
+      "InstructGPT"
+    ],
+    "subs": [
+      {
+        "en": "Step 1 — SFT on human demonstrations",
+        "zh": "① SFT · 人类示范微调"
+      },
+      {
+        "en": "Step 2 — Reward Model from human rankings",
+        "zh": "② RM · 人类排序训练奖励模型"
+      },
+      {
+        "en": "Step 3 — PPO optimizes policy against RM",
+        "zh": "③ PPO · 强化学习优化策略"
+      }
+    ],
+    "chainUp": "Pretrained LLM (e.g. GPT-3) · instruction–response demos",
+    "chainOut": "→ ChatGPT · InstructGPT · DPO · Constitutional AI",
+    "img": "ppt/reference-assets/curated/static/ref/rlhf-three-step-pipeline.jpg",
+    "imgCap": "Overview · SFT → RM → PPO (AWS ML Blog illustrative)",
+    "img2": "ppt/reference-assets/curated/static/ref/rlhf-ppo-kl-loop.png",
+    "img2Cap": "PPO loop · Trained vs Frozen LLM · human feedback → RM · KL penalty · Update Weights",
+    "notes": "<p><strong>~4 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>RLHF</strong> — Reinforcement Learning from <em>Human</em> Feedback.</span><br><span class=\"notes-zh\">RLHF — 基于<strong>人类</strong>反馈的强化学习。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">ChatGPT-class products need models that follow instructions and stay safe—not raw completion.</span><br><span class=\"notes-zh\">ChatGPT 类产品需要听指令、相对安全——不是裸续写。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Three panels: SFT → train RM on human prefs → PPO loop (policy ↔ reward).</span><br><span class=\"notes-zh\">三栏：SFT → 人类偏好训 RM → PPO 闭环（策略↔奖励）。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">Pretrain teaches text; it does not teach dialogue or policy.</span><br><span class=\"notes-zh\">预训练会写，不会对话、不会守政策。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Alignment — behavior must match product policy and user preference.</span><br><span class=\"notes-zh\">对齐 — 行为要符合产品政策与人类偏好。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\"><strong>Top:</strong> three-step overview — (blue) human demos → SFT; (green) two answers → human ranks → RM; (orange) policy ↔ RM → PPO.<br><strong>Bottom:</strong> PPO internals — <em>Trained LLM</em> (pink) generates; <em>Frozen LLM</em> (blue) is reference; human stars train <em>Reward Model</em>; <em>KL loss</em> penalizes drift from frozen; RM + KL → PPO → <em>Update Weights</em> loop. CAI slide replaces human feedback box with constitution + AI feedback.</span><br><span class=\"notes-zh\"><strong>上图：</strong>三步概览 — 蓝 SFT、绿 人类排序训 RM、橙 PPO。<br><strong>下图：</strong>PPO 细节 — <em>Trained LLM</em> 生成；<em>Frozen LLM</em> 作参考；人类评分训 RM；<em>KL 散度</em> 防跑偏/刷分；RM+KL→PPO→<em>Update Weights</em> 闭环。CAI 页把人类反馈框换成宪法+AI 反馈。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">① SFT ② Human RM ③ PPO + KL · Not RAG · Not domain fine-tune.</span><br><span class=\"notes-zh\">① SFT ② 人类 RM ③ PPO + KL 约束 · 不是 RAG · 不是领域微调。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ ChatGPT (2022-11) · DPO/ORPO simplifications · Constitutional AI parallel route.</span><br><span class=\"notes-zh\">→ ChatGPT（2022-11）· DPO/ORPO 简化 · Constitutional AI 并行路线。</span></p>"
+  },
+  {
+    "id": "2022-chatgpt",
+    "ym": "2022.11",
+    "sub": "ChatGPT",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "ChatGPT",
+    "headlineZh": "消费破圈 · 现代段起点",
+    "typeLabelEn": "Product · Milestone",
+    "scenarioEn": "Free web chat on GPT-3.5—no API key, no prompt-engineering degree; LLM capability anyone could try in a browser.",
+    "scenarioZh": "免费网页对话——无需 API、无需会写 Prompt；LLM 能力第一次零门槛触达大众。",
+    "en": "The product moment: aligned GPT-3.5 + simple Chat UI → fastest consumer AI adoption. Alignment stack lives on the RLHF slide—here we cover packaging and distribution.",
+    "zh": "产品时刻：已对齐的 GPT-3.5 + 极简对话界面 → 消费级 AI 破圈。对齐技术见 RLHF 页；本页讲产品壳与传播。",
+    "bgEn": "Before Nov 2022, capable LLMs lived behind APIs and developer docs—most employees never touched one.",
+    "bg": "好用的大模型主要在 API/开发者圈，普通用户触达不到",
+    "problemEn": "AI needed a zero-friction front door—not another research demo or B2B-only API.",
+    "problem": "缺「人人可试」的自然语言产品入口",
+    "nameSecondary": "2022-11-30 launch",
+    "peopleEn": "OpenAI",
+    "source": "ChatGPT launch (2022-11-30); capabilities from InstructGPT / GPT-3.5",
+    "relatedTags": [
+      "Chat UI",
+      "Consumer",
+      "Product"
+    ],
+    "subs": [
+      {
+        "en": "Chat UI — free web, zero setup",
+        "zh": "Chat UI · 免费网页、零配置"
+      },
+      {
+        "en": "Consumer adoption — viral reach",
+        "zh": "消费破圈 · 极速传播"
+      },
+      {
+        "en": "Industry shock — shadow IT & must-evaluate",
+        "zh": "产业冲击 · Shadow IT 与必选评估"
+      }
+    ],
+    "chainUp": "GPT-3.5 / InstructGPT · ↑ alignment on RLHF slide",
+    "chainOut": "→ GPT-4 · enterprise copilots · China LLM wave",
+    "img": "ppt/reference-assets/curated/llm-universe/C1-1-ChatGPT.png",
+    "imgCap": "ChatGPT web UI · consumer product (llm-universe)",
+    "notes": "<p><strong>~3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>ChatGPT</strong> — the <em>product</em> milestone, not the RLHF lecture.</span><br><span class=\"notes-zh\">ChatGPT — <em>产品</em>里程碑，不是 RLHF 技术课。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">Nov 2022: open a browser, start chatting—no API key, no fine-tuning.</span><br><span class=\"notes-zh\">2022-11：打开浏览器就能聊——不要 API Key，不要微调。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Aligned model + Chat UI = distribution. How alignment works → <strong>RLHF slide</strong>.</span><br><span class=\"notes-zh\">对齐模型 + 对话界面 = 破圈传播。对齐怎么做 → 看 <strong>RLHF 页</strong>。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">LLMs were real but locked in developer/API land.</span><br><span class=\"notes-zh\">LLM 能力已有，但锁在 API/开发者圈。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Zero-friction NL interface for everyone—not raw completion demos.</span><br><span class=\"notes-zh\">人人可用的自然语言入口——不是裸续写 Demo。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">Point at the <em>product UI</em>—chat box, history, consumer UX. Not the RLHF pipeline diagram.</span><br><span class=\"notes-zh\">指 <em>产品界面</em>——对话框、会话历史、消费级 UX。不是 RLHF 流程图。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">① Chat UI ② Consumer adoption ③ Industry shock · Do <em>not</em> re-teach SFT/RLHF here.</span><br><span class=\"notes-zh\">① 对话 UI ② 消费破圈 ③ 产业冲击 · 此处<em>不要</em>重讲 SFT/RLHF。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">Workshop modern era starts here · → GPT-4 · back to RLHF slide if audience asks \"how alignment works\".</span><br><span class=\"notes-zh\">Workshop 现代段起点 · → GPT-4 · 若问对齐原理 → 回到 RLHF 页。</span></p>"
+  },
+  {
+    "id": "2022-cai",
+    "ym": "2022.12",
+    "sub": "Constitutional AI",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Constitutional AI",
+    "headlineZh": "Anthropic · Claude 对齐主线",
+    "typeLabelEn": "Academic / Engineering pattern",
+    "scenarioEn": "Written principles plus AI feedback (RLAIF) scale harmlessness—Anthropic's parallel route to human-label RLHF.",
+    "scenarioZh": "成文原则 + AI 反馈（RLAIF）规模化无害性——Anthropic 与 OpenAI 式人类 RLHF 并行的对齐主线。",
+    "en": "Constitutional AI: Harmlessness from AI Feedback—critique-revision SL, then RLAIF RL—core to every Claude model.",
+    "zh": "Constitutional AI：用宪法原则驱动自我批评改写（SL），再用 RLAIF 替代人类偏好标注（RL）——Claude 全系列无害性对齐基础。",
+    "bgEn": "Human pairwise ranking for every failure mode does not scale; products still need reliable harmlessness.",
+    "bg": "纯 RLHF 人类标注难覆盖全部有害模式，成本随规模陡增",
+    "problemEn": "Labs needed scalable harmlessness alignment without endless human preference farms.",
+    "problem": "无害性 Harmlessness 如何可扩展地对齐",
+    "nameSecondary": "RLAIF · arXiv:2212.08073",
+    "peopleEn": "Bai et al., Anthropic",
+    "source": "Constitutional AI: Harmlessness from AI Feedback (2022-12-15, arXiv:2212.08073)",
+    "relatedTags": [
+      "RLAIF",
+      "RLHF",
+      "Claude",
+      "Red teaming"
+    ],
+    "subs": [
+      {
+        "en": "SL stage — critique & revision on constitution",
+        "zh": "SL 阶段 · 宪法引导 Critique → Revision"
+      },
+      {
+        "en": "RL stage — RLAIF (AI feedback preference model)",
+        "zh": "RL 阶段 · RLAIF（AI 反馈建 Preference Model）"
+      },
+      {
+        "en": "vs RLHF — replaces human labels, not the whole stack",
+        "zh": "与 RLHF · 补充/替代人类标注，非否定 SFT+对齐范式"
+      }
+    ],
+    "chainUp": "Pretrained LLM · helpful RLHF model · red-team prompts",
+    "chainOut": "→ Claude series · RAI · red teaming",
+    "img": "ppt/reference-assets/curated/static/ref/constitutional-ai-pipeline.png",
+    "imgCap": "CAI Figure 1 · SL + RLAIF (Anthropic, 2022)",
+    "notes": "<p><strong>~3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>Constitutional AI</strong> · Harmlessness from AI Feedback.</span><br><span class=\"notes-zh\">Constitutional AI · 全称 Harmlessness from AI Feedback。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">Anthropic (Claude) scales safety with a constitution—not only human rankers.</span><br><span class=\"notes-zh\">Anthropic（Claude）用宪法原则规模化安全，不只靠人类排序。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Principles → self-critique/revision (SL) → AI preference labels (RLAIF).</span><br><span class=\"notes-zh\">原则 → 自我批评改写（SL）→ AI 偏好标注（RLAIF）。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">RLHF human labels costly; harm modes hard to cover.</span><br><span class=\"notes-zh\">RLHF 人类标注贵，有害模式难全覆盖。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Scalable harmlessness without ranking farms.</span><br><span class=\"notes-zh\">无害性如何可扩展对齐。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">Walk Figure 1: top <em>SL</em> (red-team → critique → revision → SL-CAI); bottom <em>RL</em> (pairs → AI feedback PM → RLAIF → final RL-CAI). Starts from a helpful RLHF model.</span><br><span class=\"notes-zh\">指 Figure 1：上排 SL（红队→批评→改写→SL-CAI）；下排 RL（样本对→AI 反馈建 PM→RLAIF→最终模型）。起点是 helpful RLHF 模型。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">① SL critique-revision ② RLAIF ③ vs RLHF: parallel routes (OpenAI human prefs vs Anthropic constitution+AI).</span><br><span class=\"notes-zh\">① SL 批评改写 ② RLAIF ③ 与 RLHF：OpenAI 人类偏好 vs Anthropic 宪法+AI 反馈，并行非互斥。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">Paper 2022-12-15 · arXiv:2212.08073 → Claude family.</span><br><span class=\"notes-zh\">论文 2022-12-15 · arXiv:2212.08073 → Claude 全系列。</span></p>"
+  },
+  {
+    "id": "2023-gpt4",
+    "ym": "2023.03",
+    "sub": "GPT-4",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "GPT-4",
+    "headlineZh": "Frontier 闭源",
+    "typeLabelEn": "Product · Ecosystem fork",
+    "scenarioEn": "One closed API sets the capability bar—while Llama weights let you run models inside your VPC.",
+    "scenarioZh": "闭源 API 立标杆；Llama 开源权重让企业能在内网部署。",
+    "en": "GPT-4 raised the frontier ceiling; Meta Llama sparked open weights—API vs self-host becomes a strategy fork.",
+    "zh": "GPT-4 树立能力标杆；Llama 引爆开源权重——API 与私有化两条路。",
+    "bgEn": "Enterprises weighed data residency, cost, and control against fastest closed APIs.",
+    "bg": "闭源能力 vs 数据主权",
+    "problemEn": "Teams had to choose compliance-friendly deployment without giving up frontier-quality reasoning.",
+    "problem": "合规、成本、可控性",
+    "nameSecondary": "Llama · open weights",
+    "peopleEn": "OpenAI · Meta",
+    "source": "GPT-4 Technical Report (2023); LLaMA (2023)",
+    "relatedTags": [
+      "Multimodal",
+      "Open weights"
+    ],
+    "subs": [
+      {
+        "en": "GPT-4 — multimodal frontier",
+        "zh": "GPT-4 多模态"
+      },
+      {
+        "en": "Llama — open weights",
+        "zh": "Llama 开源权重"
+      }
+    ],
+    "chainOut": "→ Function Calling · agents",
+    "img": "ppt/reference-assets/curated/so-large-lm/llama-3-arch.png",
+    "imgCap": "Llama architecture · so-large-lm",
+    "notes": "<p><strong>~2–3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>GPT-4</strong> vs open weights.</span><br><span class=\"notes-zh\">GPT-4 vs 开源权重。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">API bar vs VPC deploy.</span><br><span class=\"notes-zh\">API 标杆 vs 内网。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Ecosystem fork.</span><br><span class=\"notes-zh\">生态分叉。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">Data residency debate.</span><br><span class=\"notes-zh\">数据主权。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Compliance + quality.</span><br><span class=\"notes-zh\">合规与能力。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">Llama arch figure.</span><br><span class=\"notes-zh\">指架构图。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">Closed vs open.</span><br><span class=\"notes-zh\">闭源/开源。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ tools & agents.</span><br><span class=\"notes-zh\">→ 工具与 Agent。</span></p>"
+  },
+  {
+    "id": "2023-gemini",
+    "ym": "2023.12",
+    "sub": "Gemini",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Gemini",
+    "headlineZh": "Google 全栈 AI",
+    "typeLabelEn": "Product · Model family",
+    "scenarioEn": "Google's answer to ChatGPT isn't just a chatbot—Gemini is the AI layer across Search, Workspace, and Cloud.",
+    "scenarioZh": "Google 的回应不只是一个 Chat——Gemini 是贯穿搜索、Workspace 与云的 AI 层。",
+    "en": "Gemini embeds multimodal LLMs across Google's product orbit—ecosystem distribution, not a standalone API only.",
+    "zh": "Gemini 把多模态 LLM 嵌入 Google 产品轨道——靠生态分发，不是只做独立 API。",
+    "bgEn": "After ChatGPT, Google merged DeepMind and Brain to ship a flagship model into products users already live in.",
+    "bg": "ChatGPT 后 Google 整合 DeepMind+Brain，把旗舰模型塞进已有产品",
+    "problemEn": "Google needed Search + Workspace + Cloud on one capable, long-context multimodal stack.",
+    "problem": "搜索 + Workspace + 云 的统一 AI 层",
+    "nameSecondary": "1.0 → 1.5 → 2.x",
+    "peopleEn": "Google DeepMind",
+    "source": "Gemini: A Family of Highly Capable Multimodal Models (2023-12)",
+    "relatedTags": [
+      "Workspace",
+      "Multimodal",
+      "Long context"
+    ],
+    "subs": [
+      {
+        "en": "Workspace — Gmail, Docs, Meet, Chat…",
+        "zh": "Workspace · 办公套件嵌入"
+      },
+      {
+        "en": "Google Cloud — Vertex AI, BigQuery",
+        "zh": "Google Cloud · 企业与数据"
+      },
+      {
+        "en": "vs GPT-4 — ecosystem embed vs API bar",
+        "zh": "对比 GPT-4 · 生态嵌入 vs API 标杆"
+      }
+    ],
+    "chainUp": "Transformer · ChatGPT competitive pressure",
+    "chainOut": "→ Gemini 1.5 long context · Code Assist · Antigravity",
+    "img": "ppt/reference-assets/curated/static/ref/gemini-google-ecosystem.png",
+    "imgCap": "Gemini across Google Workspace & Cloud (illustrative)",
+    "notes": "<p><strong>~3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>Gemini</strong> — Google's full-stack AI, not a single chat tab.</span><br><span class=\"notes-zh\">Gemini — Google 全栈 AI，不只是一个 Chat 页。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">Users already live in Gmail, Docs, Search—Gemini meets them there.</span><br><span class=\"notes-zh\">用户已在 Gmail、Docs、搜索里——Gemini 到产品里找用户。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">One model family wired into Workspace + Cloud + Search—distribution is the moat.</span><br><span class=\"notes-zh\">一套模型家族接入 Workspace + Cloud + 搜索——分发即护城河。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">Post-ChatGPT, Google needed a flagship multimodal answer.</span><br><span class=\"notes-zh\">ChatGPT 之后 Google 需要旗舰多模态回应。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Unify AI across search, office suite, and enterprise cloud.</span><br><span class=\"notes-zh\">搜索、办公、企业云需要统一 AI 层。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">Orbit icons: Sheets, Meet, Drive, Gmail, Docs, Chat, Slides, Cloud, BigQuery… — Gemini at center.</span><br><span class=\"notes-zh\">轨道图标：Sheets、Meet、Drive、Gmail、Docs、Chat、Slides、Cloud、BigQuery… — 中心是 Gemini。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">① Workspace ② Cloud/Vertex ③ Long-context multimodal (1.5+).</span><br><span class=\"notes-zh\">① Workspace ② Cloud/Vertex ③ 长上下文多模态（1.5+）。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">Dec 2023 Gemini 1.0 · → GPT-4 slide = API fork · → Code Assist / Antigravity later.</span><br><span class=\"notes-zh\">2023-12 Gemini 1.0 · → GPT-4 页=API 分叉 · → 后续 Code Assist / Antigravity。</span></p>"
+  },
+  {
+    "id": "2023-m365-copilot",
+    "ym": "2023.03",
+    "sub": "M365 Copilot",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Microsoft Copilot",
+    "headlineZh": "M365 · Your Copilot for work",
+    "typeLabelEn": "Product · Milestone",
+    "scenarioEn": "GPT-4-class help inside Word, Excel, PowerPoint, Outlook, and Teams—no separate chat tab required.",
+    "scenarioZh": "Word、Excel、PPT、Outlook、Teams 内嵌 GPT-4 级助手——不必另开 Chat 网站。",
+    "en": "M365 Copilot ships AI where knowledge workers already live—Office + Microsoft Graph + OpenAI, inside compliance boundaries.",
+    "zh": "M365 Copilot 把 AI 送到员工已在用的 Office 里——Graph 企业数据 + OpenAI 模型 + 合规边界。",
+    "bgEn": "After ChatGPT, the world's largest office install base needed embedded AI—not a side website.",
+    "bg": "ChatGPT 后，全球最大办公桌面需要「内嵌 AI」",
+    "problemEn": "Enterprises wanted Copilot in documents, mail, spreadsheets, and meetings—not outside their identity perimeter.",
+    "problem": "文档、邮件、表格、会议内的 inline Copilot",
+    "nameSecondary": "Microsoft + OpenAI",
+    "peopleEn": "Microsoft · OpenAI",
+    "source": "Microsoft 365 Blog · M365 Copilot announcement (2023-03)",
+    "relatedTags": [
+      "M365",
+      "Office",
+      "Enterprise"
+    ],
+    "subs": [
+      {
+        "en": "Word / PowerPoint — draft & decks from context",
+        "zh": "Word/PPT · 写稿与生成演示"
+      },
+      {
+        "en": "Excel — ask data, insert charts",
+        "zh": "Excel · 自然语言问数"
+      },
+      {
+        "en": "Teams / Outlook — summarize & follow up",
+        "zh": "Teams/Outlook · 会议与邮件摘要"
+      }
+    ],
+    "chainUp": "GPT-4 · ChatGPT era · Microsoft Graph",
+    "chainOut": "→ Copilot Studio · GitHub Copilot (dev lane)",
+    "img": "ppt/reference-assets/curated/static/ref/microsoft-copilot-m365-hero.jpg",
+    "imgCap": "M365 Copilot · Your Copilot for work (Microsoft 365 Blog, 2023-03)",
+    "notes": "<p><strong>~3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>M365 Copilot</strong> — <em>Your Copilot for work</em>.</span><br><span class=\"notes-zh\">M365 Copilot — <em>Your Copilot for work</em>。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">Floating panes: summarize Teams chat, query Excel sales, draft slides from a doc—same Copilot shell.</span><br><span class=\"notes-zh\">浮窗：总结 Teams 讨论、问 Excel 销售、从文档生成 PPT——同一 Copilot 壳。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Office distribution + Graph grounding + OpenAI models—enterprise AI inside existing identity.</span><br><span class=\"notes-zh\">Office 分发 + Graph  grounding + OpenAI 模型——AI 落在现有企业身份内。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">Microsoft's answer to ChatGPT for the desk job—not a consumer chatbot only.</span><br><span class=\"notes-zh\">Microsoft 对 ChatGPT 的「办公桌」回应——不是只做消费 Chat。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Inline help in docs/mail/sheets/meetings without leaving M365.</span><br><span class=\"notes-zh\">文档/邮件/表格/会议内 inline 助手，不离开 M365。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">Hero: <em>A whole new way to work</em> · panes show Excel table insert, slide generation, chat summary.</span><br><span class=\"notes-zh\">主图：<em>A whole new way to work</em> · 浮窗展示 Excel 插表、生成幻灯片、聊天摘要。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">① Word/PPT ② Excel ③ Teams/Outlook · Pair with <strong>Gemini</strong> slide (Google embed).</span><br><span class=\"notes-zh\">① Word/PPT ② Excel ③ Teams/Outlook · 与 <strong>Gemini</strong> 页对照（Google 嵌入）。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">Mar 2023 announcement · ≠ GitHub Copilot (code) · → enterprise copilot wave.</span><br><span class=\"notes-zh\">2023-03 发布 · ≠ GitHub Copilot（代码线）· → 企业 Copilot 潮。</span></p>"
+  },
+  {
+    "id": "2023-prompt",
+    "ym": "2023.00",
+    "sub": "Prompt Engineering",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Prompt Engineering",
+    "headlineZh": "提示工程",
+    "typeLabelEn": "Engineering pattern",
+    "scenarioEn": "Same model weights, different prompt layout—craft clear tasks with context, format, and examples for repeatable outputs.",
+    "scenarioZh": "同一模型，换 Prompt 排版结果不同——用清晰任务、上下文、格式与示例换稳定输出。",
+    "en": "Prompt Engineering: craft and refine prompts (no weight change) until outputs hit the target—protocols, not magic sentences.",
+    "zh": "提示工程：不改权重，通过撰写与迭代 Prompt 得到目标输出——是协议，不是一句咒语。",
+    "bgEn": "In-context learning makes model behavior highly sensitive to how you phrase the task.",
+    "bg": "ICL 行为高度依赖输入格式与示例",
+    "problemEn": "Teams needed repeatable prompt templates before defaulting to fine-tuning or RAG.",
+    "problem": "稳定输出 · 角色/任务/约束/示例/输出格式",
+    "nameSecondary": "Role · Task · Context · Output",
+    "peopleEn": "OpenAI / Anthropic docs · Liu et al. survey",
+    "source": "Pre-train, Prompt, and Predict (Liu et al., 2023); EDUCBA What is Prompt Engineering",
+    "relatedTags": [
+      "ICL",
+      "Few-shot",
+      "System prompt"
+    ],
+    "subs": [
+      {
+        "en": "Clear & specific — avoid vague asks",
+        "zh": "清晰具体 · 避免空泛指令"
+      },
+      {
+        "en": "Context + format + examples",
+        "zh": "上下文 + 格式 + 示例"
+      },
+      {
+        "en": "Iterate: Prompt → output → refine",
+        "zh": "迭代 · Prompt→输出→改 Prompt"
+      }
+    ],
+    "chainUp": "ChatGPT · In-context Learning",
+    "chainOut": "→ CoT · RAG · Context Engineering",
+    "img": "ppt/reference-assets/curated/static/ref/prompt-engineering-educba.jpg",
+    "imgCap": "What is Prompt Engineering · EDUCBA (craft → refine → accurate output)",
+    "img2": "ppt/reference-assets/curated/static/ref/prompt-engineering-guide-infographic.png",
+    "img2Cap": "Effective prompts vs pitfalls · be specific · iterate",
+    "notes": "<p><strong>~3–4 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>Prompt Engineering</strong> — shaping ICL without fine-tuning.</span><br><span class=\"notes-zh\">Prompt Engineering — 不改权重，塑造 ICL 行为。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">Production teams need the same task to work Monday and Friday—not lottery outputs.</span><br><span class=\"notes-zh\">生产环境要同一任务周一和周五都稳——不是抽奖。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Craft → refine prompts for accurate responses; iterate, don't one-shot.</span><br><span class=\"notes-zh\">撰写→ refine Prompt 换准确输出；要迭代，不要一次写完。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">Post-ChatGPT, everyone prompts—but few document protocols.</span><br><span class=\"notes-zh\">ChatGPT 后人人会 Prompt，少有人写成协议。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Role, task, constraints, examples, output schema—before RAG/fine-tune.</span><br><span class=\"notes-zh\">角色/任务/约束/示例/输出格式——在 RAG/微调之前。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\"><strong>Top (EDUCBA):</strong> flow + 4 principles—clear, context, format/style, examples.<br><strong>Bottom:</strong> good <em>Generate a summary</em> vs bad <em>analyze data and predict trends</em>; tips: specific, context, iterate.</span><br><span class=\"notes-zh\"><strong>上图（EDUCBA）：</strong>流程+四原则——清晰、上下文、格式、示例。<br><strong>下图：</strong>好 Prompt「生成摘要」vs 坑「分析数据预测趋势」；Tips：具体、给上下文、迭代。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">① Clear/specific ② Context+format+examples ③ Iterate · vs CoT slide = reasoning trick only.</span><br><span class=\"notes-zh\">① 清晰具体 ② 上下文+格式+示例 ③ 迭代 · CoT 页只讲推理技巧。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">Liu et al. survey · → CoT · RAG · Context Engineering (2024).</span><br><span class=\"notes-zh\">Liu 综述 · → CoT · RAG · Context Engineering（2024）。</span></p>"
+  },
+  {
+    "id": "2023-tools",
+    "ym": "2023.06",
+    "sub": "Function Calling",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Function Calling",
+    "headlineZh": "工具调用",
+    "typeLabelEn": "API · Pattern",
+    "scenarioEn": "The model returns structured JSON to hit your CRM API—not prose about what it would do.",
+    "scenarioZh": "模型输出结构化 JSON 调业务 API——从「说」到「调系统」。",
+    "en": "Structured tool calls bridge language models to business systems—CRMs, tickets, databases.",
+    "zh": "结构化工具调用连接 LLM 与企业系统。",
+    "bgEn": "RAG read documents but could not write back to operational systems.",
+    "bg": "RAG 只读，不能写回系统",
+    "problemEn": "Products needed reliable, schema-bound actions, not hallucinated API payloads.",
+    "problem": "LLM 与业务 API 桥接",
+    "peopleEn": "OpenAI",
+    "source": "OpenAI Function Calling API (2023-06)",
+    "relatedTags": [
+      "JSON Schema",
+      "Tools"
+    ],
+    "subs": [
+      {
+        "en": "JSON schema tool defs",
+        "zh": "JSON Schema 工具描述"
+      }
+    ],
+    "chainUp": "ReAct · GPT-4 APIs",
+    "chainOut": "→ MCP standard",
+    "img": "ppt/reference-assets/curated/so-large-lm/tool.png",
+    "imgCap": "Tool use · so-large-lm",
+    "notes": "<p><strong>~2–3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>Function Calling</strong>.</span><br><span class=\"notes-zh\">工具调用。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">JSON to real APIs.</span><br><span class=\"notes-zh\">JSON 调真系统。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Beyond chat prose.</span><br><span class=\"notes-zh\">不止说话。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">RAG read-only.</span><br><span class=\"notes-zh\">RAG 只读。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Need write actions.</span><br><span class=\"notes-zh\">需要写回动作。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">Tool diagram.</span><br><span class=\"notes-zh\">指工具图。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">Schema tools.</span><br><span class=\"notes-zh\">Schema。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ MCP.</span><br><span class=\"notes-zh\">→ MCP。</span></p>"
+  },
+  {
+    "id": "2023-sandbox",
+    "ym": "2023.07",
+    "sub": "Sandbox",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Agent Sandbox",
+    "headlineZh": "代码沙箱",
+    "typeLabelEn": "Infrastructure · Safety",
+    "scenarioEn": "The model writes Python—but it runs in a disposable sandbox, not on your laptop filesystem.",
+    "scenarioZh": "模型写 Python，却在隔离沙箱里跑——不污染宿主机。",
+    "en": "Sandboxes isolate code execution—timeouts, quotas, and egress control so agents can act safely.",
+    "zh": "沙箱隔离代码执行——超时、限额、网络控制，Agent 才能安全「做」。",
+    "bgEn": "Code Interpreter popularized 'run model-generated code' for millions of users.",
+    "bg": "Code Interpreter 让大众见到代码执行",
+    "problemEn": "Unsandboxed execution risks data leaks, host compromise, and runaway spend.",
+    "problem": "代码在哪跑？如何不越权？",
+    "nameSecondary": "Code Interpreter",
+    "peopleEn": "OpenAI · E2B ecosystem",
+    "source": "ChatGPT Code Interpreter (2023)",
+    "relatedTags": [
+      "Isolation",
+      "Harness"
+    ],
+    "subs": [
+      {
+        "en": "Container isolation",
+        "zh": "容器隔离"
+      },
+      {
+        "en": "Harness — policy shell",
+        "zh": "Harness 治理外壳"
+      }
+    ],
+    "chainUp": "Function Calling",
+    "chainOut": "→ E2B · enterprise Harness",
+    "notes": "<p><strong>~2–3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>Agent Sandbox</strong>.</span><br><span class=\"notes-zh\">代码沙箱。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">Run code safely.</span><br><span class=\"notes-zh\">安全执行代码。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Not on host FS.</span><br><span class=\"notes-zh\">不在宿主机乱跑。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">Code Interpreter moment.</span><br><span class=\"notes-zh\">Code Interpreter。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Prevent compromise.</span><br><span class=\"notes-zh\">防越权与泄露。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">—</span><br><span class=\"notes-zh\">—</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">Isolation · Harness.</span><br><span class=\"notes-zh\">隔离 · Harness。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ enterprise agents.</span><br><span class=\"notes-zh\">→ 企业 Agent。</span></p>"
+  },
+  {
+    "id": "2024-4o",
+    "ym": "2024.05",
+    "sub": "GPT-4o",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "GPT-4o",
+    "headlineZh": "原生多模态",
+    "typeLabelEn": "Product · Omni",
+    "scenarioEn": "One model hears, sees, and speaks in near real-time—not three stitched APIs.",
+    "scenarioZh": "同一模型听、看、说，低延迟实时对话——不再三个 API 拼接。",
+    "en": "GPT-4o unifies text, vision, and voice with low-latency realtime dialogue—omni modality in one product.",
+    "zh": "文本、视觉、语音统一模型与实时对话。",
+    "bgEn": "Multimodal competition moved from demos to consumer-grade latency.",
+    "bg": "多模态产品化竞争",
+    "problemEn": "Stitched single-modality APIs could not deliver natural realtime assistant experiences.",
+    "problem": "单一文本接口不够",
+    "peopleEn": "OpenAI",
+    "source": "OpenAI GPT-4o (2024-05)",
+    "relatedTags": [
+      "Speech",
+      "Vision"
+    ],
+    "chainUp": "CLIP · GPT-4",
+    "chainOut": "→ agent products · realtime apps",
+    "notes": "<p><strong>~2–3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>GPT-4o</strong> omni.</span><br><span class=\"notes-zh\">GPT-4o 全模态。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">See/hear/speak together.</span><br><span class=\"notes-zh\">看听说一体。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Realtime dialogue.</span><br><span class=\"notes-zh\">实时对话。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">Multimodal race.</span><br><span class=\"notes-zh\">多模态竞争。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Need unified latency.</span><br><span class=\"notes-zh\">需要统一低延迟。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">—</span><br><span class=\"notes-zh\">—</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">—</span><br><span class=\"notes-zh\">—</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ realtime agents.</span><br><span class=\"notes-zh\">→ 实时助理。</span></p>"
+  },
+  {
+    "id": "2024-context",
+    "ym": "2024.07",
+    "sub": "Context Engineering",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Context Engineering",
+    "headlineZh": "上下文工程",
+    "typeLabelEn": "Engineering pattern",
+    "scenarioEn": "Beyond prompts—Write, Select, Compress, and Isolate what enters the LLM each turn: RAG chunks, tool outputs, memory, state.",
+    "scenarioZh": "超越 Prompt——每轮 Write/Select/Compress/Isolate：RAG 片段、工具返回、记忆、状态。",
+    "en": "Context Engineering: systematically optimize the information payload—not one prompt string—for production agents.",
+    "zh": "上下文工程：系统性优化每轮送入 LLM 的信息载荷——不是一条 Prompt。",
+    "bgEn": "Real agents exceeded static system prompts; context windows fill with retrieval, tools, and memory.",
+    "bg": "Prompt 不足以描述生产复杂度",
+    "problemEn": "Platform teams needed schemas for what enters the model each turn—and how to trim it.",
+    "problem": "编排 RAG + 工具 + 记忆 + 输出协议 · 控 token",
+    "nameSecondary": "What to See",
+    "peopleEn": "Karpathy · Cobus Greyling · Mei et al. survey",
+    "source": "Engineering practice; Mei et al. arXiv:2507.13334; Greyling Medium (2025-08)",
+    "relatedTags": [
+      "RAG",
+      "Memory",
+      "Write/Select/Compress/Isolate"
+    ],
+    "subs": [
+      {
+        "en": "Write · Select · Compress · Isolate",
+        "zh": "写入 · 选择 · 压缩 · 隔离"
+      },
+      {
+        "en": "Retrieval → Processing → Management",
+        "zh": "检索生成 → 处理 → 管理"
+      },
+      {
+        "en": "RAG · Memory · Tools · Multi-Agent",
+        "zh": "RAG · 记忆 · 工具 · 多 Agent"
+      }
+    ],
+    "chainUp": "Prompt Engineering · RAG · Function Calling",
+    "chainOut": "→ Harness · Skills · MCP · Multi-Agent",
+    "img": "ppt/reference-assets/curated/static/ref/context-engineering-four-pillars.png",
+    "imgCap": "Write · Select · Compress · Isolate — agent context loop",
+    "img2": "ppt/reference-assets/curated/static/ref/context-engineering-survey-evolution-timeline.png",
+    "img2Cap": "Evolution timeline · RAG → Memory → Tools → Multi-Agent · Survey Fig.2",
+    "notes": "<p><strong>~3–4 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>Context Engineering</strong> — beyond prompt strings.</span><br><span class=\"notes-zh\">Context Engineering — 超越单条 Prompt。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">One agent turn pulls RAG chunks, tool JSON, scratchpad notes, and long-term memory—who decides what fits?</span><br><span class=\"notes-zh\">一轮 Agent 要塞进 RAG、工具 JSON、scratchpad、长期记忆——谁决定装什么？</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Write / Select / Compress / Isolate the LLM context each step—not craft one static prompt.</span><br><span class=\"notes-zh\">每步 Write/Select/Compress/Isolate 上下文——不是写死一条 Prompt。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">2024 naming wave: Prompt Engineering → Context Engineering (middle tier: <em>what to see</em>).</span><br><span class=\"notes-zh\">2024 命名潮：Prompt → Context（中间层：<em>看见什么</em>）。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Production needs schemas for context assembly and token budgets.</span><br><span class=\"notes-zh\">生产需要上下文组装 schema 与 token 预算。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\"><strong>Top:</strong> four columns—Write (memory/scratchpad/state), Select (tools/knowledge), Compress (summarize/trim), Isolate (partition/sandbox/multi-agent).<br><strong>Bottom:</strong> evolution timeline—Advanced RAG, Memory Systems, Tool-Integrated Reasoning, Multi-Agent (Mei et al. survey / Greyling Medium).</span><br><span class=\"notes-zh\"><strong>上图：</strong>四列—Write（记忆/scratchpad/state）、Select（工具/知识）、Compress（摘要/裁剪）、Isolate（分区/sandbox/多 Agent）。<br><strong>下图：</strong>演化时间线—Advanced RAG、Memory、Tool Reasoning、Multi-Agent（Mei 综述 / Greyling Medium）。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">① Four ops ② Survey taxonomy ③ vs Prompt slide · → Harness slide (build the world).</span><br><span class=\"notes-zh\">① 四操作 ② 综述分类 ③ 与 Prompt 页对照 · → Harness 页（建世界）。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">arXiv:2507.13334 · Greyling Medium · middle tier before Harness.</span><br><span class=\"notes-zh\">arXiv:2507.13334 · Greyling Medium · Harness 前的中间层。</span></p>"
+  },
+  {
+    "id": "2024-harness",
+    "ym": "2024.08",
+    "sub": "Harness",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Harness Engineering",
+    "headlineZh": "Agent 运行外壳",
+    "typeLabelEn": "Engineering pattern",
+    "scenarioEn": "Powerful AI brain alone won't ship—wrap agents in constraints, feedback, verification, and infrastructure.",
+    "scenarioZh": "强大模型 alone 不能投产——用约束、反馈、验证与基础设施包住 Agent。",
+    "en": "Harness Engineering: design the execution environment—permissions, HITL, traces, circuit breakers, eval—before L3 agents touch production.",
+    "zh": "Harness 工程：设计 Agent 执行环境——权限、HITL、追踪、熔断、评测——L3 上生产前必备。",
+    "bgEn": "Prompt and context engineering stop at what the model sees; production needs who may act and how we audit.",
+    "bg": "Prompt/Context 管输入；Harness 管敢不敢做、如何审计",
+    "problemEn": "Tool-happy agents risked audit failures, runaway spend, and data leaks without a policy shell.",
+    "problem": "权限 · HITL · trace · 熔断 · 成本 · 评测",
+    "nameSecondary": "Build the World",
+    "peopleEn": "Langfuse · LangSmith · Phoenix · enterprise practice",
+    "source": "Engineering practice (no single paper); Zilliz Harness Engineering for AI Agents",
+    "relatedTags": [
+      "HITL",
+      "L3",
+      "Sandbox"
+    ],
+    "subs": [
+      {
+        "en": "Three tiers: Prompt → Context → Harness",
+        "zh": "三层 · Prompt → Context → Harness"
+      },
+      {
+        "en": "Constraints · feedback · verification · infra",
+        "zh": "约束 · 反馈 · 验证 · 基础设施"
+      },
+      {
+        "en": "HITL · traces · permissions · circuit breakers",
+        "zh": "HITL · 追踪 · 权限 · 熔断"
+      }
+    ],
+    "chainUp": "Agent · Sandbox · MCP · Context Engineering",
+    "chainOut": "→ Langfuse/LangSmith · L1/L2/L3 · enterprise deployment",
+    "img": "ppt/reference-assets/curated/static/ref/harness-engineering-three-tiers-zilliz.png",
+    "imgCap": "Three tiers · Prompt (say) → Context (see) → Harness (build the world) · Zilliz",
+    "img2": "ppt/reference-assets/curated/static/ref/harness-engineering-ai-brain-pipeline.png",
+    "img2Cap": "AI Brain → Harness → Reliable software · constraints · feedback · verification",
+    "notes": "<p><strong>~3–4 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>Harness Engineering</strong> — production shell around agents.</span><br><span class=\"notes-zh\">Harness Engineering — Agent 投产外壳。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">Demo agents write to CRM; production asks: who approved, what logged, what if it fails?</span><br><span class=\"notes-zh\">Demo 能改 CRM；生产要问：谁批准、留什么日志、失败怎么办？</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">No harness, no serious L3 automation in enterprise settings.</span><br><span class=\"notes-zh\">没有 Harness，别谈企业 L3 流程 Agent 上生产。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">2024 stack matures: Prompt → Context → Harness as complexity climbs.</span><br><span class=\"notes-zh\">2024 栈分层：Prompt → Context → Harness，复杂度逐级上升。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">MCP connects tools; Harness governs whether the agent may use them.</span><br><span class=\"notes-zh\">MCP 连工具；Harness 管敢不敢用、谁批、如何审计。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\"><strong>Top (Zilliz):</strong> Prompt = what to say · Context = what to see · Harness = build the world (tools, rules, obstacle course).<br><strong>Bottom:</strong> Powerful AI brain → Harness (constraints, feedback loops, verification, infrastructure) → reliable software.</span><br><span class=\"notes-zh\"><strong>上图（Zilliz）：</strong>Prompt=说什么 · Context=看见什么 · Harness=建世界（工具/规则/障碍场）。<br><strong>下图：</strong>强大 AI → Harness（约束/反馈/验证/基础设施）→ 可靠软件。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">① Three-tier stack ② Four harness pillars ③ HITL + traces + L1/L2/L3 · pair with Sandbox slide.</span><br><span class=\"notes-zh\">① 三层栈 ② 四支柱 ③ HITL+追踪+L1/L2/L3 · 与 Sandbox 页对照。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">≠ MCP (wiring) · → Langfuse · enterprise L3 checklist.</span><br><span class=\"notes-zh\">≠ MCP（接线）· → Langfuse · 企业 L3 清单。</span></p>"
+  },
+  {
+    "id": "2024-o1",
+    "ym": "2024.09",
+    "sub": "o1",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Reasoning Models",
+    "headlineZh": "推理模型",
+    "typeLabelEn": "Product · Reasoning",
+    "scenarioEn": "The model spends more compute thinking before answering—slower, pricier, better on planning puzzles.",
+    "scenarioZh": "回答前花更多算力「想」——更慢更贵，适合复杂规划与研判。",
+    "en": "Test-time compute internalizes long chain-of-thought—trading latency and cost for harder reasoning.",
+    "zh": "测试时计算内化长链推理——用延迟换复杂题正确率。",
+    "bgEn": "Prompted CoT was brittle; products wanted stable internal reasoning for planning workloads.",
+    "bg": "CoT 提示不够稳定",
+    "problemEn": "Enterprises needed dependable multi-constraint analysis beyond one-shot chat.",
+    "problem": "复杂推理产品化",
+    "nameSecondary": "Test-time Compute",
+    "peopleEn": "OpenAI",
+    "source": "OpenAI o1 System Card (2024)",
+    "relatedTags": [
+      "CoT",
+      "Thinking"
+    ],
+    "chainUp": "CoT · scaling",
+    "chainOut": "→ DeepSeek-R1 open reasoning",
+    "img": "ppt/reference-assets/curated/hands-on-llm/reasoning.png",
+    "imgCap": "Reasoning models · hands-on-llm",
+    "notes": "<p><strong>~2–3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>Reasoning Models</strong> o1.</span><br><span class=\"notes-zh\">推理模型 o1。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">Think longer at inference.</span><br><span class=\"notes-zh\">测试时多想。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Latency for accuracy.</span><br><span class=\"notes-zh\">延迟换准确。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">CoT not enough.</span><br><span class=\"notes-zh\">外挂 CoT 不够。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Hard planning tasks.</span><br><span class=\"notes-zh\">复杂规划研判。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">Reasoning figure.</span><br><span class=\"notes-zh\">指推理图。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">Test-time compute.</span><br><span class=\"notes-zh\">测试时计算。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ R1 open.</span><br><span class=\"notes-zh\">→ R1 开源。</span></p>"
+  },
+  {
+    "id": "2024-mcp",
+    "ym": "2024.11",
+    "sub": "MCP",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Model Context Protocol",
+    "headlineZh": "工具连接协议",
+    "typeLabelEn": "Protocol · Standard",
+    "scenarioEn": "One plug spec for tools and data—stop building N custom adapters per LLM app.",
+    "scenarioZh": "LLM 与工具/数据之间的「USB-C」——少 N 套定制集成。",
+    "en": "MCP standardizes how LLM apps discover and call tools—fewer bespoke integrations per vendor pair.",
+    "zh": "MCP 标准化工具与数据源连接——减少 N×M 适配。",
+    "bgEn": "Every SaaS built a private tool schema; enterprises drowned in adapter glue code.",
+    "bg": "每个工具一套集成",
+    "problemEn": "Integrating M models with N enterprise systems did not scale without a shared protocol.",
+    "problem": "N×M 适配灾难",
+    "peopleEn": "Anthropic",
+    "source": "Anthropic MCP Specification (2024-11)",
+    "relatedTags": [
+      "Tools",
+      "USB-C metaphor"
+    ],
+    "chainUp": "Function Calling",
+    "chainOut": "→ A2A · Harness",
+    "img": "ppt/reference-assets/curated/protocols/mcp-medium-architecture.png",
+    "imgCap": "MCP architecture · protocols",
+    "notes": "<p><strong>~2–3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>MCP</strong> standard.</span><br><span class=\"notes-zh\">MCP 协议。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">USB-C for tools.</span><br><span class=\"notes-zh\">工具 USB-C。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Cut adapter glue.</span><br><span class=\"notes-zh\">减少胶水代码。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">Too many bespoke APIs.</span><br><span class=\"notes-zh\">定制集成太多。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">N×M scaling pain.</span><br><span class=\"notes-zh\">N×M 灾难。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">MCP diagram—enlarge.</span><br><span class=\"notes-zh\">架构图可放大。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">—</span><br><span class=\"notes-zh\">—</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ A2A, Harness.</span><br><span class=\"notes-zh\">→ A2A、Harness。</span></p>"
+  },
+  {
+    "id": "2025-r1",
+    "ym": "2025.01",
+    "sub": "DeepSeek-R1",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "DeepSeek-R1",
+    "headlineZh": "开源推理链",
+    "typeLabelEn": "Product · Open reasoning",
+    "scenarioEn": "Open weights with visible long reasoning chains—and distill into 7B models for on-prem.",
+    "scenarioZh": "开源权重 + 长推理链 + 蒸馏到小模型——o1 类能力进内网。",
+    "en": "RL-trained reasoning chains ship as open weights—with distillation to small models for private deployment.",
+    "zh": "RL 训练推理链开源，可蒸馏到小模型私有化部署。",
+    "bgEn": "o1 stayed closed; regulated industries needed auditable thinking on their own GPUs.",
+    "bg": "o1 闭源；企业需可审计推理",
+    "problemEn": "Complex judgment workflows required internal reasoning without sending data to closed APIs.",
+    "problem": "复杂研判进内网",
+    "peopleEn": "DeepSeek",
+    "source": "DeepSeek-R1 Technical Report (2025-01)",
+    "relatedTags": [
+      "Distillation",
+      "RL reasoning"
+    ],
+    "subs": [
+      {
+        "en": "R1-Distill — teacher to student",
+        "zh": "R1 蒸馏"
+      }
+    ],
+    "chainUp": "CoT · Distillation (2015)",
+    "chainOut": "→ edge reasoning models",
+    "img": "ppt/reference-assets/curated/hands-on-llm/bonus_reasoning2.png",
+    "imgCap": "Reasoning chain · hands-on-llm",
+    "notes": "<p><strong>~2–3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>DeepSeek-R1</strong>.</span><br><span class=\"notes-zh\">DeepSeek-R1。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">Open reasoning chains.</span><br><span class=\"notes-zh\">开源推理链。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Distill to small.</span><br><span class=\"notes-zh\">蒸馏到小模型。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">o1 closed.</span><br><span class=\"notes-zh\">o1 闭源。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">On-prem judgment.</span><br><span class=\"notes-zh\">内网研判。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">Reasoning figure.</span><br><span class=\"notes-zh\">指推理图。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">Distill pillar.</span><br><span class=\"notes-zh\">蒸馏。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ edge deploy.</span><br><span class=\"notes-zh\">→ 边缘部署。</span></p>"
+  },
+  {
+    "id": "skills",
+    "ym": "2024.10",
+    "sub": "Agent Skills",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Agent Skills",
+    "headlineZh": "能力包 · Anthropic",
+    "typeLabelEn": "Engineering pattern · Protocol",
+    "scenarioEn": "Packaged capabilities—schemas, handlers, and errors—alongside Function Calling and MCP.",
+    "scenarioZh": "与 Function Calling、MCP 并列的可编排能力单元。",
+    "en": "Skills compose prompts plus tools into versioned, reusable units.",
+    "zh": "Prompt + 工具组合成可复用 Skills。",
+    "bgEn": "Repeated glue code across agents wasted engineering time.",
+    "bg": "重复 Prompt + 工具组合需复用",
+    "problemEn": "Organizations wanted libraries of approved actions—not one-off scripts.",
+    "problem": "可编排能力单元（schema、逻辑、错误处理）",
+    "peopleEn": "Anthropic",
+    "source": "Claude Skills docs (2024-10)",
+    "relatedTags": [
+      "Function Calling",
+      "MCP"
+    ],
+    "img": "ppt/reference-assets/curated/static/ref/agent-skills-standards.webp",
+    "imgCap": "Function Calling · MCP · Agent Skills · standards diagram",
+    "notes": "<p><strong>~2–3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>Agent Skills</strong>.</span><br><span class=\"notes-zh\">Agent Skills 能力包。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">Skills sit beside Function Calling and MCP in the capability stack.</span><br><span class=\"notes-zh\">与 FC、MCP 并列。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Versioned capability packages—not ad hoc prompt glue.</span><br><span class=\"notes-zh\">可版本化能力单元。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">Teams repeated the same tool wiring.</span><br><span class=\"notes-zh\">重复组合 Prompt 与工具。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Need approved libraries of agent actions.</span><br><span class=\"notes-zh\">需要可编排、可审计的能力包。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">Standards diagram—FC, MCP, Skills; click to enlarge.</span><br><span class=\"notes-zh\">能力栈对照图；可点击放大。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">Schema · handler · errors.</span><br><span class=\"notes-zh\">Schema · 逻辑 · 错误处理。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ Harness · OpenClaw/Hermes reuse.</span><br><span class=\"notes-zh\">→ Harness · 个人 Agent 生态。</span></p>"
+  },
+  {
+    "id": "claude-code",
+    "ym": "2025.02",
+    "sub": "Claude Code",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Claude Code",
+    "headlineZh": "Coding Agent",
+    "typeLabelEn": "Product · IDE agent",
+    "scenarioEn": "IDE agents operate on whole repositories—plan edits, run tests, open PRs with review gates.",
+    "scenarioZh": "IDE 从补全到仓库级 Agent——端到端研发任务。",
+    "en": "Claude Code and peers target end-to-end engineering in dev environments.",
+    "zh": "仓库级 Agent 替代单行补全。",
+    "bgEn": "Copilots graduated from tabs to repo-level change proposals.",
+    "bg": "IDE 从补全到 Agent",
+    "problemEn": "Teams wanted agents that plan, implement, and verify—not only suggest lines.",
+    "problem": "研发端到端任务",
+    "peopleEn": "Anthropic · Anysphere (Cursor) · Cognition (Devin)",
+    "source": "Claude Code launch (2025-02)",
+    "relatedTags": [
+      "Cursor",
+      "Devin"
+    ],
+    "img": "ppt/reference-assets/curated/static/ref/claude-code-terminal.png",
+    "imgCap": "Claude Code terminal · Anthropic",
+    "notes": "<p><strong>~2–3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>Claude Code</strong>.</span><br><span class=\"notes-zh\">Claude Code。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">Repo-level coding agent in the terminal/IDE.</span><br><span class=\"notes-zh\">仓库级编码 Agent。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Beyond autocomplete—plan, edit, test.</span><br><span class=\"notes-zh\">超越补全。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">Copilot era → agent era in dev tools.</span><br><span class=\"notes-zh\">补全 → Agent。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">End-to-end tasks need harness + review.</span><br><span class=\"notes-zh\">端到端须 Harness 与审查。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">Claude Code terminal screenshot—enlarge.</span><br><span class=\"notes-zh\">Claude Code 终端截图；可放大。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">Repo context · tools · approval.</span><br><span class=\"notes-zh\">仓库上下文 · 工具 · 审批。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ Harness for production writes.</span><br><span class=\"notes-zh\">→ 生产写库仍要 Harness。</span></p>"
+  },
+  {
+    "id": "manus",
+    "ym": "2025.03",
+    "sub": "Manus",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Manus",
+    "headlineZh": "通用 Agent 产品",
+    "typeLabelEn": "Product · Phenomenon",
+    "scenarioEn": "Manus marketed one-click complex tasks—sparked 2025 general-agent discourse and harness skepticism.",
+    "scenarioZh": "「一键完成复杂任务」——2025 通用 Agent 讨论热点。",
+    "en": "Evaluate Manus-class claims against harness reality—not demo videos alone.",
+    "zh": "选型看 Harness 与评测，非营销 alone。",
+    "bgEn": "Butterfly Effect launch drove general-agent hype in March 2025.",
+    "bg": "2025-03 前后引发通用 Agent 讨论",
+    "problemEn": "Buyers needed reliability, cost, and audit proof—not only launch narratives.",
+    "problem": "营销 vs 生产落地",
+    "peopleEn": "Butterfly Effect (Monica team)",
+    "source": "Manus product launch (2025-03)",
+    "relatedTags": [
+      "General agent",
+      "Harness"
+    ],
+    "notes": "<p><strong>~2–3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>Manus</strong>.</span><br><span class=\"notes-zh\">Manus。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">One-click complex task marketing.</span><br><span class=\"notes-zh\">一键复杂任务。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Name the product—then ask about harness.</span><br><span class=\"notes-zh\">点名 Manus，再谈 Harness。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">March 2025 agent wave.</span><br><span class=\"notes-zh\">2025-03 热潮。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Demos ≠ production L3.</span><br><span class=\"notes-zh\">Demo ≠ 生产 L3。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">—</span><br><span class=\"notes-zh\">—</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">Task planning · tool use · claims.</span><br><span class=\"notes-zh\">规划 · 工具 · 承诺。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ Harness · benchmarks.</span><br><span class=\"notes-zh\">→ Harness · 评测。</span></p>"
+  },
+  {
+    "id": "dify-coze-n8n",
+    "ym": "2024.02",
+    "sub": "Dify · Coze · n8n",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Dify · Coze · n8n",
+    "headlineZh": "低代码 LLM 平台",
+    "typeLabelEn": "Product · Low-code",
+    "scenarioEn": "Dify, Coze, and n8n let teams ship RAG and agent workflows without full ML engineering.",
+    "scenarioZh": "可视化编排 RAG / Agent——业务线也能搭 Bot。",
+    "en": "Low-code LLM platforms democratize prototypes—governance and harness still required.",
+    "zh": "低代码普及原型；治理与 Harness 不可少。",
+    "bgEn": "Enterprise demand outpaced specialist ML headcount.",
+    "bg": "需求超过 ML 人力",
+    "problemEn": "Citizen developers needed guardrailed templates—not raw API keys alone.",
+    "problem": "业务自助 vs 安全合规",
+    "peopleEn": "Dify · ByteDance (Coze) · n8n",
+    "source": "Dify OSS (2023-05) · Coze (2024-02) · n8n LLM nodes",
+    "relatedTags": [
+      "Workflow",
+      "RAG"
+    ],
+    "notes": "<p><strong>~2–3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>Dify · Coze · n8n</strong>.</span><br><span class=\"notes-zh\">低代码 LLM 平台。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">Visual builders for RAG and agents.</span><br><span class=\"notes-zh\">可视化搭 Bot。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Name the products—not a generic label.</span><br><span class=\"notes-zh\">点名产品，非泛称。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">2024 low-code LLM wave.</span><br><span class=\"notes-zh\">2024 低代码热潮。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Governance before production.</span><br><span class=\"notes-zh\">上生产前须治理。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">—</span><br><span class=\"notes-zh\">—</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">Workflow · RAG · plugins.</span><br><span class=\"notes-zh\">工作流 · RAG · 插件。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ Harness · enterprise write path.</span><br><span class=\"notes-zh\">→ Harness · 企业写库。</span></p>"
+  },
+  {
+    "id": "china-t2i",
+    "ym": "2024.06",
+    "sub": "Kling · Wanxiang · Kolors",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Kling · Wanxiang · Kolors",
+    "headlineZh": "中国文生图 / 视频",
+    "typeLabelEn": "Product · Creative models",
+    "scenarioEn": "Kling, Wanxiang, and Kolors compete on Chinese-language text-to-image and video.",
+    "scenarioZh": "可灵、万相、可图等中文文生图/视频模型。",
+    "en": "Domestic creative stacks target local language, culture, and compliance.",
+    "zh": "中文提示词与本土合规需求。",
+    "bgEn": "Global SD/Midjourney flows were not enough for Chinese prompts.",
+    "bg": "全球模型中文场景不足",
+    "problemEn": "Platforms needed sovereign generative media for marketing and entertainment.",
+    "problem": "本土文生图/视频",
+    "peopleEn": "Kuaishou (Kling) · Alibaba (Wanxiang) · Kuaishou/Kolors",
+    "source": "Product launches (2024-06)",
+    "relatedTags": [
+      "Video",
+      "Diffusion"
+    ],
+    "notes": "<p><strong>~2–3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>Kling · Wanxiang · Kolors</strong>.</span><br><span class=\"notes-zh\">可灵 · 万相 · 可图。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">Chinese T2I/T2V product names on screen.</span><br><span class=\"notes-zh\">屏上显示产品名。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Local models for local language and compliance.</span><br><span class=\"notes-zh\">中文与合规场景。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">2024 domestic creative model wave.</span><br><span class=\"notes-zh\">2024 国产文生图/视频。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Marketing needs controllable generative media.</span><br><span class=\"notes-zh\">营销与娱乐需求。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">—</span><br><span class=\"notes-zh\">—</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">Kling · Wanxiang · Kolors.</span><br><span class=\"notes-zh\">可灵 · 万相 · 可图。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ Sora · FLUX context.</span><br><span class=\"notes-zh\">→ 与 Sora 等对照。</span></p>"
+  },
+  {
+    "id": "2026-openclaw",
+    "ym": "2026.01",
+    "sub": "OpenClaw",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "OpenClaw",
+    "headlineZh": "个人 IM 助理",
+    "typeLabelEn": "Phenomenon · Personal agent",
+    "scenarioEn": "A lobster icon in your group chat—local gateway routes Feishu/WeChat to skills and models.",
+    "scenarioZh": "群里的「龙虾」——本地 Gateway 接飞书/微信与 Skills。",
+    "en": "Personal IM assistants via self-hosted gateway and skills—contrast with enterprise Harness + MCP integrations.",
+    "zh": "Gateway + IM 渠道 + Skills 的个人助理——与企业 Harness 对照。",
+    "bgEn": "2025–2026 Chinese IM agent hype lowered the bar for 'an assistant in my chat'.",
+    "bg": "中文圈 IM Agent 热潮",
+    "problemEn": "Individuals wanted efficiency; enterprises still need audited writes to CRM/OA—not the same stack.",
+    "problem": "个人效率 vs 生产写库",
+    "peopleEn": "OpenClaw community",
+    "source": "OpenClaw open-source (2025–2026)",
+    "relatedTags": [
+      "Gateway",
+      "IM channels"
+    ],
+    "chainOut": "→ Hermes Agent · enterprise Harness",
+    "img": "ppt/reference-assets/curated/openclaw/openclaw-architecture-accucrazy.jpeg",
+    "imgCap": "OpenClaw stack · Channels → Gateway → Workspace · Sandbox · Memory (ACCUCRAZY)",
+    "notes": "<p><strong>~2–3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>OpenClaw</strong> phenomenon.</span><br><span class=\"notes-zh\">OpenClaw 养龙虾。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">IM personal assistant.</span><br><span class=\"notes-zh\">IM 个人助理。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">Self-hosted gateway.</span><br><span class=\"notes-zh\">自托管 Gateway。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">IM agent hype.</span><br><span class=\"notes-zh\">IM Agent 热。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Not enterprise write path.</span><br><span class=\"notes-zh\">不等于企业写库。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">Architecture diagram—Channels, Pairing, Gateway, Workspace, Sandbox, Memory; click to enlarge.</span><br><span class=\"notes-zh\">机场隐喻架构图：渠道、Gateway、作业区、沙箱、记忆；可点击放大。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">Gateway · skills.</span><br><span class=\"notes-zh\">Gateway · Skills。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ Hermes.</span><br><span class=\"notes-zh\">→ Hermes。</span></p>"
+  },
+  {
+    "id": "2026-hermes",
+    "ym": "2026.02",
+    "sub": "Hermes Agent",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Hermes Agent",
+    "headlineZh": "持久记忆 Agent",
+    "typeLabelEn": "Product · Agent runtime",
+    "scenarioEn": "Sessions accumulate memory and auto-built skills—a 24/7 self-hosted agent after the OpenClaw wave.",
+    "scenarioZh": "跨会话记忆 + 自动沉淀 Skills + 7×24 自托管——OpenClaw 后的第二波个人 Agent 平台。",
+    "en": "Hermes emphasizes persistent memory, skill compounding, and always-on self-hosting—Tier-3 runtime agent discourse.",
+    "zh": "持久记忆、技能复利、常驻运行——「第三类运行时 Agent」讨论。",
+    "bgEn": "Chat threads forgot; OpenClaw proved demand—users wanted agents that learn across tasks.",
+    "bg": "对话不累积；OpenClaw 证明需求",
+    "problemEn": "Session-only chat could not compound organizational or personal know-how into reusable skills.",
+    "problem": "会话型 Agent 不累积能力",
+    "peopleEn": "Nous Research",
+    "source": "Hermes Agent open docs (2026-02)",
+    "relatedTags": [
+      "Memory",
+      "Skills"
+    ],
+    "subs": [
+      {
+        "en": "Persistent memory",
+        "zh": "持久记忆"
+      },
+      {
+        "en": "Auto skills from tasks",
+        "zh": "任务沉淀 Skills"
+      }
+    ],
+    "chainUp": "OpenClaw · MCP",
+    "chainOut": "→ enterprise agent platforms",
+    "img": "ppt/reference-assets/curated/static/ref/hermes-agent-terminal.png",
+    "imgCap": "Hermes Agent terminal · Nous Research",
+    "notes": "<p><strong>~2–3 min</strong> · EN on screen; bilingual cues below.</p><p><strong>Title</strong><br><span class=\"notes-en\"><strong>Hermes Agent</strong>.</span><br><span class=\"notes-zh\">Hermes Agent。</span></p><p><strong>Scenario</strong><br><span class=\"notes-en\">Memory + skills compound.</span><br><span class=\"notes-zh\">记忆与技能复利。</span></p><p><strong>Thesis</strong><br><span class=\"notes-en\">After OpenClaw wave.</span><br><span class=\"notes-zh\">OpenClaw 之后。</span></p><p><strong>Background</strong><br><span class=\"notes-en\">Chat forgets.</span><br><span class=\"notes-zh\">对话不累积。</span></p><p><strong>Target gap · before</strong><br><span class=\"notes-en\">Need cross-session agent.</span><br><span class=\"notes-zh\">跨会话能力。</span></p><p><strong>Figure</strong><br><span class=\"notes-en\">Hermes terminal screenshot—click to enlarge.</span><br><span class=\"notes-zh\">Hermes 终端截图；可点击放大。</span></p><p><strong>Pillars</strong><br><span class=\"notes-en\">Memory · skills.</span><br><span class=\"notes-zh\">记忆 · Skills。</span></p><p><strong>Footer</strong><br><span class=\"notes-en\">→ enterprise agents.</span><br><span class=\"notes-zh\">→ 企业 Agent。</span></p>"
+  }
+]

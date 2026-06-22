@@ -1,0 +1,406 @@
+{
+  "tfidf": [
+    {
+      "term": "demo.launch",
+      "score": 378.5
+    },
+    {
+      "term": "M+S",
+      "score": 378.5
+    },
+    {
+      "term": "Bot",
+      "score": 287.7451178451178
+    },
+    {
+      "term": "IoT",
+      "score": 273.72222222222223
+    },
+    {
+      "term": "Symbolic",
+      "score": 266.7037037037037
+    },
+    {
+      "term": "IF-THEN",
+      "score": 266.7037037037037
+    },
+    {
+      "term": "Midjourney",
+      "score": 252.66666666666666
+    },
+    {
+      "term": "PPT",
+      "score": 234.5142857142857
+    },
+    {
+      "term": "min",
+      "score": 229.18882301273612
+    },
+    {
+      "term": "OSL",
+      "score": 224.38690476190476
+    },
+    {
+      "term": "Attention",
+      "score": 222.25
+    },
+    {
+      "term": "numbers",
+      "score": 214.8878205128205
+    },
+    {
+      "term": "Win",
+      "score": 189.25
+    },
+    {
+      "term": "Machine",
+      "score": 189.25
+    },
+    {
+      "term": "Feature",
+      "score": 189.25
+    },
+    {
+      "term": "Sequence-to-Sequence",
+      "score": 189.25
+    },
+    {
+      "term": "Student",
+      "score": 189.25
+    },
+    {
+      "term": "Decoder-only",
+      "score": 189.25
+    },
+    {
+      "term": "FunAudio",
+      "score": 189.25
+    },
+    {
+      "term": "timeline",
+      "score": 189.25
+    },
+    {
+      "term": "Title",
+      "score": 189.25
+    },
+    {
+      "term": "Translate",
+      "score": 189.25
+    },
+    {
+      "term": "ERP",
+      "score": 189.25
+    },
+    {
+      "term": "documents-embeddings-semantic-search",
+      "score": 187.67261904761907
+    },
+    {
+      "term": "hands-on-llm",
+      "score": 185.90779249410198
+    },
+    {
+      "term": "Meta",
+      "score": 180.99699699699698
+    },
+    {
+      "term": "MODEL-ECOSYSTEM.md",
+      "score": 176.86666666666667
+    },
+    {
+      "term": "Encoder-Decoder",
+      "score": 175.375
+    },
+    {
+      "term": "introduction",
+      "score": 174.85416666666666
+    },
+    {
+      "term": "Embeddings",
+      "score": 173.9375
+    },
+    {
+      "term": "TTS",
+      "score": 169.68907563025212
+    },
+    {
+      "term": "palantir-ontology-concept.png",
+      "score": 168.44444444444443
+    },
+    {
+      "term": "README.md#what-are-embeddings",
+      "score": 168.44444444444443
+    },
+    {
+      "term": "CONCEPT-COVERAGE.md",
+      "score": 168.36296296296297
+    },
+    {
+      "term": "llm-universe",
+      "score": 165.64375386518245
+    },
+    {
+      "term": "chat-models",
+      "score": 162.1375
+    },
+    {
+      "term": "Recommendation",
+      "score": 154.4074074074074
+    },
+    {
+      "term": "Perplexity",
+      "score": 153.56147285209067
+    },
+    {
+      "term": "Teacher",
+      "score": 151.6
+    },
+    {
+      "term": "Graph",
+      "score": 150.21875
+    },
+    {
+      "term": "STORYLINE.md",
+      "score": 148.6375
+    },
+    {
+      "term": "Compute",
+      "score": 148.6222222222222
+    },
+    {
+      "term": "CTR",
+      "score": 147.58333333333334
+    },
+    {
+      "term": "Engineering",
+      "score": 147.56203007518798
+    },
+    {
+      "term": "LoRA",
+      "score": 147.22108788446
+    },
+    {
+      "term": "Knowledge",
+      "score": 146.36596119929456
+    },
+    {
+      "term": "Realtime",
+      "score": 142.3125
+    },
+    {
+      "term": "README.md#understanding-messages",
+      "score": 142.3125
+    },
+    {
+      "term": "so-large-lm",
+      "score": 138.57654726226158
+    },
+    {
+      "term": "capture",
+      "score": 138.36507936507937
+    }
+  ],
+  "top_nodes": [
+    {
+      "id": "agentic-rag",
+      "label": "Agentic RAG",
+      "docFreq": 5
+    },
+    {
+      "id": "claude",
+      "label": "Claude",
+      "docFreq": 5
+    },
+    {
+      "id": "embedding",
+      "label": "Embedding",
+      "docFreq": 5
+    },
+    {
+      "id": "mcp",
+      "label": "MCP",
+      "docFreq": 5
+    },
+    {
+      "id": "rag",
+      "label": "RAG",
+      "docFreq": 5
+    },
+    {
+      "id": "function-calling",
+      "label": "Function Calling",
+      "docFreq": 4
+    },
+    {
+      "id": "graphrag",
+      "label": "GraphRAG",
+      "docFreq": 4
+    },
+    {
+      "id": "langchain",
+      "label": "LangChain",
+      "docFreq": 4
+    },
+    {
+      "id": "openai",
+      "label": "OpenAI",
+      "docFreq": 4
+    },
+    {
+      "id": "react",
+      "label": "ReAct",
+      "docFreq": 4
+    },
+    {
+      "id": "anthropic",
+      "label": "Anthropic",
+      "docFreq": 3
+    },
+    {
+      "id": "autogen",
+      "label": "AutoGen",
+      "docFreq": 3
+    },
+    {
+      "id": "chain-of-thought",
+      "label": "Chain-of-Thought",
+      "docFreq": 3
+    },
+    {
+      "id": "chatgpt",
+      "label": "ChatGPT",
+      "docFreq": 3
+    },
+    {
+      "id": "chroma",
+      "label": "Chroma",
+      "docFreq": 3
+    },
+    {
+      "id": "crewai",
+      "label": "CrewAI",
+      "docFreq": 3
+    },
+    {
+      "id": "deepseek",
+      "label": "DeepSeek",
+      "docFreq": 3
+    },
+    {
+      "id": "gemini",
+      "label": "Gemini 1.5",
+      "docFreq": 3
+    },
+    {
+      "id": "gpt-3",
+      "label": "GPT-3",
+      "docFreq": 3
+    },
+    {
+      "id": "harness",
+      "label": "Harness",
+      "docFreq": 3
+    },
+    {
+      "id": "hyde",
+      "label": "HyDE",
+      "docFreq": 3
+    },
+    {
+      "id": "in-context-learning",
+      "label": "In-Context Learning",
+      "docFreq": 3
+    },
+    {
+      "id": "langgraph",
+      "label": "LangGraph",
+      "docFreq": 3
+    },
+    {
+      "id": "llama",
+      "label": "Llama 2",
+      "docFreq": 3
+    },
+    {
+      "id": "llamaindex",
+      "label": "LlamaIndex",
+      "docFreq": 3
+    },
+    {
+      "id": "lora-qlora",
+      "label": "LoRA / QLoRA",
+      "docFreq": 3
+    },
+    {
+      "id": "machine-learning",
+      "label": "Machine Learning",
+      "docFreq": 3
+    },
+    {
+      "id": "milvus",
+      "label": "Milvus",
+      "docFreq": 3
+    },
+    {
+      "id": "moe",
+      "label": "MoE",
+      "docFreq": 3
+    },
+    {
+      "id": "ollama",
+      "label": "Ollama",
+      "docFreq": 3
+    },
+    {
+      "id": "pinecone",
+      "label": "Pinecone",
+      "docFreq": 3
+    },
+    {
+      "id": "prompt-engineering",
+      "label": "Prompt Engineering",
+      "docFreq": 3
+    },
+    {
+      "id": "rlhf",
+      "label": "RLHF",
+      "docFreq": 3
+    },
+    {
+      "id": "vllm",
+      "label": "vLLM",
+      "docFreq": 3
+    },
+    {
+      "id": "weaviate",
+      "label": "Weaviate",
+      "docFreq": 3
+    },
+    {
+      "id": "agent",
+      "label": "Agent",
+      "docFreq": 2
+    },
+    {
+      "id": "claude-tool",
+      "label": "Claude Tool Use",
+      "docFreq": 2
+    },
+    {
+      "id": "constitutional-ai",
+      "label": "Constitutional AI",
+      "docFreq": 2
+    },
+    {
+      "id": "context-window",
+      "label": "Context Window",
+      "docFreq": 2
+    },
+    {
+      "id": "deep-learning",
+      "label": "Deep Learning",
+      "docFreq": 2
+    }
+  ]
+}

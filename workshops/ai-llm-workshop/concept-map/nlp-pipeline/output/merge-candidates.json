@@ -1,0 +1,877 @@
+{
+  "generated": "2026-06-04",
+  "nodes": [
+    {
+      "id": "mcp-server",
+      "label": "MCP Server",
+      "score": 95,
+      "tier": "A",
+      "docFreq": 2,
+      "reasons": [
+        "ms_glossary",
+        "coverage_bold",
+        "docFreq=2"
+      ],
+      "vias": [
+        "bold",
+        "glossary"
+      ]
+    },
+    {
+      "id": "vector-store",
+      "label": "Vector Store",
+      "score": 65,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary",
+        "phrase_lexicon"
+      ],
+      "vias": [
+        "glossary",
+        "phrase"
+      ]
+    },
+    {
+      "id": "agent-loop",
+      "label": "Agent Loop",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "chunk-chunking",
+      "label": "Chunk / Chunking",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "chunk-overlap",
+      "label": "Chunk Overlap",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "cosine-similarity",
+      "label": "Cosine Similarity",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "document",
+      "label": "Document",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "document-loader",
+      "label": "Document Loader",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "dpo",
+      "label": "DPO",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold",
+        "known_acronym"
+      ],
+      "vias": [
+        "bold"
+      ]
+    },
+    {
+      "id": "embedding-model",
+      "label": "Embedding Model",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "few-shot-prompting",
+      "label": "Few-Shot Prompting",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "fine-tuning",
+      "label": "Fine-Tuning",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "lcel-langchain-expression-language",
+      "label": "LCEL (LangChain Expression Language)",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "llm-large-language-model",
+      "label": "LLM (Large Language Model)",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "max-tokens",
+      "label": "Max Tokens",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "mcp-model-context-protocol",
+      "label": "MCP (Model Context Protocol)",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "memory",
+      "label": "Memory",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "metadata",
+      "label": "Metadata",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "mmr-maximum-marginal-relevance",
+      "label": "MMR (Maximum Marginal Relevance)",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "output-parser",
+      "label": "Output Parser",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "prompt-template",
+      "label": "Prompt Template",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "provider",
+      "label": "Provider",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "rag-retrieval-augmented-generation",
+      "label": "RAG (Retrieval Augmented Generation)",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "rate-limit",
+      "label": "Rate Limit",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "react-pattern",
+      "label": "ReAct Pattern",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "retriever",
+      "label": "Retriever",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "semantic-search",
+      "label": "Semantic Search",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "streaming",
+      "label": "Streaming",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "text-splitter",
+      "label": "Text Splitter",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    },
+    {
+      "id": "zod-schema",
+      "label": "Zod Schema",
+      "score": 50,
+      "tier": "A",
+      "docFreq": 1,
+      "reasons": [
+        "ms_glossary"
+      ],
+      "vias": [
+        "glossary"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "rag",
+      "to": "retrieval-augmented-generation",
+      "fromLabel": "RAG",
+      "toLabel": "Retrieval-Augmented Generation",
+      "type": "related",
+      "score": 40,
+      "reasons": [
+        "co-occur×5",
+        "hub"
+      ],
+      "weight": 5
+    },
+    {
+      "from": "embedding",
+      "to": "vector-store",
+      "fromLabel": "Embedding",
+      "toLabel": "Vector Store",
+      "type": "related",
+      "score": 35,
+      "reasons": [
+        "co-occur×2",
+        "hub",
+        "ms_glossary_peer"
+      ],
+      "weight": 2
+    },
+    {
+      "from": "anthropic",
+      "to": "tool-calling",
+      "fromLabel": "Anthropic",
+      "toLabel": "Tool Calling",
+      "type": "related",
+      "score": 25,
+      "reasons": [
+        "co-occur×2",
+        "hub"
+      ],
+      "weight": 2
+    },
+    {
+      "from": "embedding",
+      "to": "retrieval-augmented-generation",
+      "fromLabel": "Embedding",
+      "toLabel": "Retrieval-Augmented Generation",
+      "type": "related",
+      "score": 25,
+      "reasons": [
+        "co-occur×2",
+        "hub"
+      ],
+      "weight": 2
+    },
+    {
+      "from": "function-calling",
+      "to": "tool-calling",
+      "fromLabel": "Function Calling",
+      "toLabel": "Tool Calling",
+      "type": "related",
+      "score": 25,
+      "reasons": [
+        "co-occur×2",
+        "hub"
+      ],
+      "weight": 2
+    },
+    {
+      "from": "harness",
+      "to": "tool-calling",
+      "fromLabel": "Harness",
+      "toLabel": "Tool Calling",
+      "type": "related",
+      "score": 25,
+      "reasons": [
+        "co-occur×2",
+        "hub"
+      ],
+      "weight": 2
+    },
+    {
+      "from": "mcp",
+      "to": "retrieval-augmented-generation",
+      "fromLabel": "MCP",
+      "toLabel": "Retrieval-Augmented Generation",
+      "type": "related",
+      "score": 25,
+      "reasons": [
+        "co-occur×2",
+        "hub"
+      ],
+      "weight": 2
+    },
+    {
+      "from": "mcp",
+      "to": "tool-calling",
+      "fromLabel": "MCP",
+      "toLabel": "Tool Calling",
+      "type": "related",
+      "score": 25,
+      "reasons": [
+        "co-occur×2",
+        "hub"
+      ],
+      "weight": 2
+    }
+  ],
+  "watchlist": [
+    {
+      "id": "action-type",
+      "label": "Action Type",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "agentgpt",
+      "label": "AgentGPT",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "agentscope",
+      "label": "AgentScope",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "ai-pc-npu",
+      "label": "AI PC / NPU",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "aip",
+      "label": "AIP",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "aip-agent",
+      "label": "AIP Agent",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "aip-agents",
+      "label": "AIP Agents",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "autoagent",
+      "label": "AutoAgent",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "autogen-ag2",
+      "label": "AutoGen / AG2",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "autogen-studio",
+      "label": "AutoGen Studio",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "autogpt",
+      "label": "AutoGPT",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "babyagi",
+      "label": "BabyAGI",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "bm25",
+      "label": "BM25",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "claude-extended-thinking",
+      "label": "Claude extended thinking",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "coder",
+      "label": "Coder",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "computer-use-gui-agent",
+      "label": "Computer Use / GUI Agent",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "deepseek-api",
+      "label": "DeepSeek API",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "deepseek-coder-coder-v2",
+      "label": "DeepSeek-Coder / Coder-V2",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "devin-coding-agent",
+      "label": "Devin / coding agent",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "dify-agent",
+      "label": "Dify Agent",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "dspy",
+      "label": "DSPy",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "few-shot-zero-shot",
+      "label": "Few-shot / Zero-shot",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "flowise",
+      "label": "Flowise",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "gateway",
+      "label": "Gateway",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "gotham",
+      "label": "Gotham",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "graphrag-agentic-rag",
+      "label": "GraphRAG / Agentic RAG",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "haystack",
+      "label": "Haystack",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "janus",
+      "label": "Janus",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "langfuse-langsmith",
+      "label": "Langfuse / LangSmith",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "link-type",
+      "label": "Link Type",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "logic",
+      "label": "Logic",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "loraqlora",
+      "label": "LoRA/QLoRA",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "manus",
+      "label": "Manus",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "mastra",
+      "label": "Mastra",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "mcp-client",
+      "label": "MCP Client",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "metagpt",
+      "label": "MetaGPT",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "microsoft-copilot",
+      "label": "Microsoft Copilot",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "modelscope-agent",
+      "label": "ModelScope Agent",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "n8nzapier",
+      "label": "n8n/Zapier",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    },
+    {
+      "id": "object-type",
+      "label": "Object Type",
+      "score": 35,
+      "docFreq": 1,
+      "reasons": [
+        "coverage_bold"
+      ]
+    }
+  ],
+  "stats": {
+    "candidate_nodes": 30,
+    "candidate_edges": 8,
+    "watchlist": 94,
+    "manual_nodes": 119,
+    "manual_in_corpus": 72
+  }
+}

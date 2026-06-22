@@ -1,0 +1,18 @@
+# Corpus sources for traditional NLP graph extraction (no LLM generation).
+# Run: python3 run_pipeline.py
+
+local:
+  - id: concept-coverage
+    path: ../../CONCEPT-COVERAGE.md
+  - id: concept-timeline
+    path: ../../CONCEPT-TIMELINE.md
+  - id: storyline
+    path: ../../STORYLINE.md
+
+remote:
+  - id: ms-langchain-glossary
+    url: https://raw.githubusercontent.com/microsoft/langchainjs-for-beginners/main/GLOSSARY.md
+    kind: glossary_md
+  - id: digitalocean-rag-mcp
+    url: https://www.digitalocean.com/community/tutorials/engineers-guide-rag-vs-mcp-llms
+    kind: article_html

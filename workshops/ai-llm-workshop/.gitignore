@@ -1,0 +1,8 @@
+# Full git clones (~500MB) — run ppt/scripts/sync-reference-repos.sh locally
+_vendor/reference-repos/
+
+# timeline-deck PDF export artifacts
+timeline-deck/export/
+timeline-deck/_export-test/
+timeline-deck/scripts/.venv/
+timeline-deck/scripts/node_modules/

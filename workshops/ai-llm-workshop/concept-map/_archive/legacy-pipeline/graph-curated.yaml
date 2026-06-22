@@ -1,0 +1,30 @@
+# Manual overrides for concept-graph.json (see build-concept-graph.py)
+# edges: { from, to, type, label? }
+# aliases: { node-id: [ extra match strings ] }
+
+aliases:
+  cnn: ["CNN", "卷积神经网络", "Convolutional Neural Network"]
+  gpu-training: ["GPU 训练", "GPU training", "gpu-训练"]
+  transformer: ["Attention", "self-attention", "Transformer architecture"]
+  rag: ["retrieval augmented", "Retrieval-Augmented"]
+  mcp: ["Model Context Protocol"]
+  react: ["ReAct", "Thought-Action-Observation"]
+  chatgpt: ["ChatGPT"]
+  gpt-3: ["GPT-3", "GPT3"]
+  rlhf: ["RLHF", "human feedback"]
+  chain-of-thought: ["CoT", "Chain-of-Thought"]
+  function-calling: ["Tool Calling", "Function Calling"]
+
+edges:
+  - from: mcp
+    to: a2a
+    type: parallel
+    label: "MCP tools vs A2A agents"
+  - from: rag
+    to: graphrag
+    type: parallel
+    label: "vector RAG vs GraphRAG"
+  - from: react
+    to: openai-o1
+    type: parallel
+    label: "external loop vs test-time compute"

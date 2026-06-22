@@ -1,0 +1,27 @@
+[
+  {
+    "id": "concept-coverage",
+    "kind": "local",
+    "path": "/Users/fgazer/Desktop/Code/_SelfProject/unified-onto-project/OntoAgent/docs/topics/ai-llm-workshop/concept-map/nlp-pipeline/corpus/raw/concept-coverage.txt",
+    "bytes": 25744
+  },
+  {
+    "id": "concept-timeline",
+    "kind": "local",
+    "path": "/Users/fgazer/Desktop/Code/_SelfProject/unified-onto-project/OntoAgent/docs/topics/ai-llm-workshop/concept-map/nlp-pipeline/corpus/raw/concept-timeline.txt",
+    "bytes": 92054
+  },
+  {
+    "id": "storyline",
+    "kind": "local",
+    "path": "/Users/fgazer/Desktop/Code/_SelfProject/unified-onto-project/OntoAgent/docs/topics/ai-llm-workshop/concept-map/nlp-pipeline/corpus/raw/storyline.txt",
+    "bytes": 18883
+  },
+  {
+    "id": "digitalocean-rag-mcp",
+    "kind": "article_html",
+    "url": "https://www.digitalocean.com/community/tutorials/engineers-guide-rag-vs-mcp-llms",
+    "path": "/Users/fgazer/Desktop/Code/_SelfProject/unified-onto-project/OntoAgent/docs/topics/ai-llm-workshop/concept-map/nlp-pipeline/corpus/raw/digitalocean-rag-mcp.txt",
+    "bytes": 474991
+  }
+]

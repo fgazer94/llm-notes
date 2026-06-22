@@ -1,0 +1,6845 @@
+{
+  "version": 1,
+  "generatedBy": "build-concept-graph.py",
+  "eraEnds": {
+    "part-0": 2005.99,
+    "part-1": 2016.99,
+    "part-2": 2021.99,
+    "part-3": 2023.99,
+    "part-4": 2026.99
+  },
+  "nodes": [
+    {
+      "id": "artificial-intelligence",
+      "label": "Artificial Intelligence",
+      "labelZh": "人工智能",
+      "displayLabel": "Artificial Intelligence",
+      "firstSeen": 1956.0,
+      "firstSeenYm": "1956.00",
+      "era": "part-0",
+      "tier": "core",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 1,
+        "deckId": "1956"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "symbolic-ai",
+      "label": "Symbolic AI",
+      "labelZh": "符号主义",
+      "displayLabel": "Symbolic AI",
+      "firstSeen": 1956.0,
+      "firstSeenYm": "1956.00",
+      "era": "part-0",
+      "tier": "sub",
+      "domain": "timeline",
+      "summary": "用显式规则与逻辑表示知识，而非数值学习",
+      "refs": {
+        "deckIndex": 1,
+        "deckId": "1956"
+      },
+      "source": "timeline-sub",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "eliza",
+      "label": "ELIZA",
+      "labelZh": "对话程序原型",
+      "displayLabel": "ELIZA",
+      "firstSeen": 1966.0,
+      "firstSeenYm": "1966.00",
+      "era": "part-0",
+      "tier": "ref",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 2,
+        "deckId": "eliza"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "certainty-factor",
+      "label": "Certainty Factor",
+      "labelZh": "置信因子",
+      "displayLabel": "Certainty Factor",
+      "firstSeen": 1976.0,
+      "firstSeenYm": "1976.00",
+      "era": "part-0",
+      "tier": "sub",
+      "domain": "timeline",
+      "summary": "证据不完整时仍给出带置信度的治疗建议",
+      "refs": {
+        "deckIndex": 3,
+        "deckId": "1976"
+      },
+      "source": "timeline-sub",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "expert-system",
+      "label": "Expert System",
+      "labelZh": "专家系统",
+      "displayLabel": "Expert System",
+      "firstSeen": 1976.0,
+      "firstSeenYm": "1976.00",
+      "era": "part-0",
+      "tier": "core",
+      "domain": "storyline",
+      "summary": "IF-THEN 可解释；规则写不完 → ML。",
+      "refs": {
+        "deckIndex": 3,
+        "deckId": "1976"
+      },
+      "source": "knowledge",
+      "storyline": "P1",
+      "showByDefault": true,
+      "degree": 9
+    },
+    {
+      "id": "knowledge-base",
+      "label": "Knowledge Base",
+      "labelZh": "知识库",
+      "displayLabel": "Knowledge Base",
+      "firstSeen": 1976.0,
+      "firstSeenYm": "1976.00",
+      "era": "part-0",
+      "tier": "sub",
+      "domain": "timeline",
+      "summary": "与 推理机 Inference Engine 分离——「记什么」和「怎么推」拆开维护",
+      "refs": {
+        "deckIndex": 3,
+        "deckId": "1976"
+      },
+      "source": "timeline-sub",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "rule-explosion",
+      "label": "Rule explosion",
+      "labelZh": "规则爆炸",
+      "displayLabel": "Rule explosion",
+      "firstSeen": 1976.0,
+      "firstSeenYm": "1976.00",
+      "era": "part-0",
+      "tier": "sub",
+      "domain": "timeline",
+      "summary": "领域稍变就要改大量规则 → 写不完、难维护",
+      "refs": {
+        "deckIndex": 3,
+        "deckId": "1976"
+      },
+      "source": "timeline-sub",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "dmn",
+      "label": "DMN",
+      "labelZh": "业务流程中决策表的标准表示",
+      "displayLabel": "DMN",
+      "firstSeen": 1985.0,
+      "firstSeenYm": "1985.00",
+      "era": "part-0",
+      "tier": "sub",
+      "domain": "基础设施与治理",
+      "summary": "业务流程中决策表的标准表示——今天仍在，与 LLM 并存（LLM 读文档，改费率仍走规则）",
+      "refs": {
+        "deckIndex": 4,
+        "deckId": "rule-engine"
+      },
+      "source": "timeline-sub",
+      "coverageTier": "S",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "rule-engine",
+      "label": "Rule Engine",
+      "labelZh": "规则引擎",
+      "displayLabel": "Rule Engine",
+      "firstSeen": 1985.0,
+      "firstSeenYm": "1985.00",
+      "era": "part-0",
+      "tier": "key",
+      "domain": "storyline",
+      "summary": "DMN/BRM；与 LLM 并存，改费率仍走规则+Harness。",
+      "refs": {
+        "deckIndex": 4,
+        "deckId": "rule-engine"
+      },
+      "source": "knowledge",
+      "storyline": "P1",
+      "showByDefault": true,
+      "degree": 3
+    },
+    {
+      "id": "business-digitalization",
+      "label": "Business Digitalization",
+      "labelZh": "业务计算机化",
+      "displayLabel": "Business Digitalization",
+      "firstSeen": 1990.0,
+      "firstSeenYm": "1990.00",
+      "era": "part-0",
+      "tier": "ref",
+      "domain": "storyline",
+      "summary": "CRM/ERP/邮件里已有数据，人仍在系统间搬运。",
+      "refs": {},
+      "source": "knowledge",
+      "storyline": "P0",
+      "showByDefault": true,
+      "degree": 1
+    },
+    {
+      "id": "feature-engineering",
+      "label": "Feature Engineering",
+      "labelZh": "特征工程",
+      "displayLabel": "Feature Engineering",
+      "firstSeen": 1995.0,
+      "firstSeenYm": "1995.00",
+      "era": "part-0",
+      "tier": "sub",
+      "domain": "timeline",
+      "summary": "领域专家设计输入——一任务一模型烟囱的来源",
+      "refs": {
+        "deckIndex": 7,
+        "deckId": "machine-learning"
+      },
+      "source": "timeline-sub",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "knowledge-graph",
+      "label": "Knowledge Graph",
+      "labelZh": "",
+      "displayLabel": "Knowledge Graph",
+      "firstSeen": 1995.0,
+      "firstSeenYm": "1995.00",
+      "era": "part-0",
+      "tier": "ref",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 6,
+        "deckId": "knowledge-graph"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "machine-learning",
+      "label": "Machine Learning",
+      "labelZh": "统计机器学习",
+      "displayLabel": "Machine Learning",
+      "firstSeen": 1995.0,
+      "firstSeenYm": "1995.00",
+      "era": "part-0",
+      "tier": "key",
+      "domain": "storyline",
+      "summary": "一任务一模型烟囱；逼出通用语言核心。",
+      "refs": {
+        "deckIndex": 7,
+        "deckId": "machine-learning"
+      },
+      "source": "knowledge",
+      "storyline": "P2",
+      "showByDefault": true,
+      "degree": 4
+    },
+    {
+      "id": "learning-to",
+      "label": "Learning to Rank",
+      "labelZh": "搜索排序",
+      "displayLabel": "Learning to Rank",
+      "firstSeen": 1998.0,
+      "firstSeenYm": "1998.00",
+      "era": "part-0",
+      "tier": "sub",
+      "domain": "timeline",
+      "summary": "后续与 ML 深度结合",
+      "refs": {
+        "deckIndex": 8,
+        "deckId": "web-search"
+      },
+      "source": "timeline-sub",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "web-search",
+      "label": "Web Search",
+      "labelZh": "搜索排序",
+      "displayLabel": "Web Search",
+      "firstSeen": 1998.0,
+      "firstSeenYm": "1998.00",
+      "era": "part-0",
+      "tier": "key",
+      "domain": "storyline",
+      "summary": "第一批「用户觉得聪明」的后台 AI。",
+      "refs": {
+        "deckIndex": 8,
+        "deckId": "web-search"
+      },
+      "source": "knowledge",
+      "storyline": "P2",
+      "showByDefault": true,
+      "degree": 3
+    },
+    {
+      "id": "ontology",
+      "label": "Ontology",
+      "labelZh": "",
+      "displayLabel": "Ontology",
+      "firstSeen": 2005.0,
+      "firstSeenYm": "2005.00",
+      "era": "part-0",
+      "tier": "key",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {},
+      "source": "timeline",
+      "anchor": true,
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "recommendation",
+      "label": "Recommendation",
+      "labelZh": "推荐系统",
+      "displayLabel": "Recommendation",
+      "firstSeen": 2005.0,
+      "firstSeenYm": "2005.00",
+      "era": "part-0",
+      "tier": "ref",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 10,
+        "deckId": "recommendation"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "imagenet",
+      "label": "ImageNet",
+      "labelZh": "大规模视觉数据集",
+      "displayLabel": "ImageNet",
+      "firstSeen": 2009.0,
+      "firstSeenYm": "2009.00",
+      "era": "part-1",
+      "tier": "core",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 11,
+        "deckId": "imagenet"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "labelZh": "卷积神经网络",
+      "displayLabel": "CNN",
+      "firstSeen": 2012.0,
+      "firstSeenYm": "2012.00",
+      "era": "part-1",
+      "tier": "sub",
+      "domain": "基础设施与治理",
+      "summary": "卷积神经网络——图像、后扩展到语音",
+      "refs": {
+        "deckIndex": 12,
+        "deckId": "2012"
+      },
+      "source": "timeline-sub",
+      "coverageTier": "A",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "deep-learning",
+      "label": "Deep Learning",
+      "labelZh": "深度学习",
+      "displayLabel": "Deep Learning",
+      "firstSeen": 2012.0,
+      "firstSeenYm": "2012.00",
+      "era": "part-1",
+      "tier": "key",
+      "domain": "storyline",
+      "summary": "表示学习突破；一句带过，为 Embedding/RAG 铺垫。",
+      "refs": {
+        "deckIndex": 12,
+        "deckId": "2012"
+      },
+      "source": "knowledge",
+      "storyline": "P3",
+      "showByDefault": true,
+      "degree": 5
+    },
+    {
+      "id": "gpu",
+      "label": "GPU",
+      "labelZh": "训练",
+      "displayLabel": "GPU",
+      "firstSeen": 2012.0,
+      "firstSeenYm": "2012.00",
+      "era": "part-1",
+      "tier": "sub",
+      "domain": "timeline",
+      "summary": "算力成为 AI 竞赛要素",
+      "refs": {
+        "deckIndex": 12,
+        "deckId": "2012"
+      },
+      "source": "timeline-sub",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "embedding",
+      "label": "Embedding",
+      "labelZh": "向量表示",
+      "displayLabel": "Embedding",
+      "firstSeen": 2013.0,
+      "firstSeenYm": "2013.00",
+      "era": "part-1",
+      "tier": "key",
+      "domain": "storyline",
+      "summary": "语义相似检索地基；索引与提问须同一模型。",
+      "refs": {},
+      "source": "knowledge",
+      "storyline": "P3",
+      "showByDefault": true,
+      "degree": 3
+    },
+    {
+      "id": "skip-gram-cbow",
+      "label": "Skip-gram / CBOW",
+      "labelZh": "训练词向量的两种架构",
+      "displayLabel": "Skip-gram / CBOW",
+      "firstSeen": 2013.0,
+      "firstSeenYm": "2013.00",
+      "era": "part-1",
+      "tier": "sub",
+      "domain": "timeline",
+      "summary": "训练词向量的两种架构",
+      "refs": {},
+      "source": "timeline-sub",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "vae",
+      "label": "VAE",
+      "labelZh": "Variational Autoencoder",
+      "displayLabel": "VAE",
+      "firstSeen": 2013.0,
+      "firstSeenYm": "2013.00",
+      "era": "part-1",
+      "tier": "core",
+      "domain": "timeline",
+      "summary": "**VAE** 把高维数据（如图像）**压缩到低维潜空间**，生成时再**解码**回来——Stable Diffusion 的「Latent」即由此来。",
+      "refs": {
+        "deckIndex": 13,
+        "deckId": "vae"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "word2vec",
+      "label": "Word2Vec",
+      "labelZh": "词向量",
+      "displayLabel": "Word2Vec",
+      "firstSeen": 2013.0,
+      "firstSeenYm": "2013.00",
+      "era": "part-1",
+      "tier": "key",
+      "domain": "基础设施与治理",
+      "summary": "",
+      "refs": {
+        "deckIndex": 14,
+        "deckId": "2013"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "coverageTier": "A",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "attention-bahdanau",
+      "label": "Attention Bahdanau",
+      "labelZh": "（）",
+      "displayLabel": "Attention Bahdanau",
+      "firstSeen": 2014.0,
+      "firstSeenYm": "2014.00",
+      "era": "part-1",
+      "tier": "sub",
+      "domain": "timeline",
+      "summary": "2015 加入对齐机制——Transformer 的直接前驱",
+      "refs": {
+        "deckIndex": 16,
+        "deckId": "sequence-to-sequence"
+      },
+      "source": "timeline-sub",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "gan",
+      "label": "GAN",
+      "labelZh": "生成对抗网络",
+      "displayLabel": "GAN",
+      "firstSeen": 2014.0,
+      "firstSeenYm": "2014.00",
+      "era": "part-1",
+      "tier": "ref",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 15,
+        "deckId": "gan"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "sequence-to-sequence",
+      "label": "Sequence-to-Sequence",
+      "labelZh": "",
+      "displayLabel": "Sequence-to-Sequence",
+      "firstSeen": 2014.0,
+      "firstSeenYm": "2014.00",
+      "era": "part-1",
+      "tier": "ref",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 16,
+        "deckId": "sequence-to-sequence"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "knowledge-distillation",
+      "label": "Knowledge Distillation",
+      "labelZh": "知识蒸馏",
+      "displayLabel": "Knowledge Distillation",
+      "firstSeen": 2015.0,
+      "firstSeenYm": "2015.00",
+      "era": "part-1",
+      "tier": "key",
+      "domain": "timeline",
+      "summary": "R1 教师 → Qwen/Llama 7B/14B 学生；与 2015 经典蒸馏 同逻辑——大模型教小模型",
+      "refs": {
+        "deckIndex": 18,
+        "deckId": "2015"
+      },
+      "source": "timeline-sub",
+      "anchor": true,
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "palantir-foundry",
+      "label": "Palantir Foundry",
+      "labelZh": "",
+      "displayLabel": "Palantir Foundry",
+      "firstSeen": 2015.0,
+      "firstSeenYm": "2015.00",
+      "era": "part-1",
+      "tier": "key",
+      "domain": "企业数据-本体与-palantir-线",
+      "summary": "",
+      "refs": {},
+      "source": "timeline",
+      "anchor": true,
+      "coverageTier": "S",
+      "degree": 6,
+      "showByDefault": true
+    },
+    {
+      "id": "alphago",
+      "label": "AlphaGo",
+      "labelZh": "强化学习 + 深度学习",
+      "displayLabel": "AlphaGo",
+      "firstSeen": 2016.0,
+      "firstSeenYm": "2016.00",
+      "era": "part-1",
+      "tier": "core",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 19,
+        "deckId": "alphago"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "monte-carlo",
+      "label": "Monte Carlo Tree Search MCTS",
+      "labelZh": "与神经网络策略/value 结合",
+      "displayLabel": "Monte Carlo Tree Search MCTS",
+      "firstSeen": 2016.0,
+      "firstSeenYm": "2016.00",
+      "era": "part-1",
+      "tier": "sub",
+      "domain": "timeline",
+      "summary": "与神经网络策略/value 结合",
+      "refs": {
+        "deckIndex": 19,
+        "deckId": "alphago"
+      },
+      "source": "timeline-sub",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "diffusion-models",
+      "label": "Diffusion Models",
+      "labelZh": "扩散模型 / DDPM",
+      "displayLabel": "Diffusion Models",
+      "firstSeen": 2017.5,
+      "firstSeenYm": "2017.06",
+      "era": "part-2",
+      "tier": "core",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 21,
+        "deckId": "diffusion-models"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "digital-twin",
+      "label": "Digital Twin",
+      "labelZh": "数字孪生",
+      "displayLabel": "Digital Twin",
+      "firstSeen": 2017.5,
+      "firstSeenYm": "2017.06",
+      "era": "part-2",
+      "tier": "ref",
+      "domain": "timeline",
+      "summary": "在数字空间维护**设备 / 产线 / 设施**的可操作镜像——IoT 与仿真支撑监控、预测与闭环控制。",
+      "refs": {
+        "deckIndex": 22,
+        "deckId": "digital-twin"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "self-attention",
+      "label": "Self-Attention",
+      "labelZh": "序列内部相关性",
+      "displayLabel": "Self-Attention",
+      "firstSeen": 2017.5,
+      "firstSeenYm": "2017.06",
+      "era": "part-2",
+      "tier": "sub",
+      "domain": "timeline",
+      "summary": "序列内部相关性",
+      "refs": {
+        "deckIndex": 20,
+        "deckId": "2017"
+      },
+      "source": "timeline-sub",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "transformer",
+      "label": "Transformer",
+      "labelZh": "注意力架构",
+      "displayLabel": "Transformer",
+      "firstSeen": 2017.5,
+      "firstSeenYm": "2017.06",
+      "era": "part-2",
+      "tier": "core",
+      "domain": "storyline",
+      "summary": "一个语言核心；BERT 读懂 / GPT 续写。",
+      "refs": {
+        "deckIndex": 20,
+        "deckId": "2017"
+      },
+      "source": "knowledge",
+      "storyline": "L1",
+      "showByDefault": true,
+      "degree": 7
+    },
+    {
+      "id": "bert",
+      "label": "BERT",
+      "labelZh": "双向预训练",
+      "displayLabel": "BERT",
+      "firstSeen": 2018.0,
+      "firstSeenYm": "2018.00",
+      "era": "part-2",
+      "tier": "key",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 23,
+        "deckId": "bert"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "gpt-1",
+      "label": "GPT-1",
+      "labelZh": "Generative Pre-Training",
+      "displayLabel": "GPT-1",
+      "firstSeen": 2018.0,
+      "firstSeenYm": "2018.00",
+      "era": "part-2",
+      "tier": "key",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 24,
+        "deckId": "gpt-1"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "rai",
+      "label": "RAI",
+      "labelZh": "负责任 AI",
+      "displayLabel": "RAI",
+      "firstSeen": 2018.0,
+      "firstSeenYm": "2018.00",
+      "era": "part-2",
+      "tier": "key",
+      "domain": "timeline",
+      "summary": "**RAI** 是企业在 AI **全生命周期**中的**公平、透明、隐私、安全、问责**框架——组织级治理，**不能**被 RLHF 单独替代。",
+      "refs": {
+        "deckIndex": 25,
+        "deckId": "rai"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "t5",
+      "label": "T5",
+      "labelZh": "Text-to-Text Transfer Transformer",
+      "displayLabel": "T5",
+      "firstSeen": 2019.0,
+      "firstSeenYm": "2019.00",
+      "era": "part-2",
+      "tier": "ref",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 26,
+        "deckId": "t5"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "gpt-2",
+      "label": "GPT-2",
+      "labelZh": "",
+      "displayLabel": "GPT-2",
+      "firstSeen": 2019.1666666666667,
+      "firstSeenYm": "2019.02",
+      "era": "part-2",
+      "tier": "key",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 27,
+        "deckId": "gpt-2"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "zero-shot",
+      "label": "Zero-shot",
+      "labelZh": "不给例子直接做任务",
+      "displayLabel": "Zero-shot",
+      "firstSeen": 2019.1666666666667,
+      "firstSeenYm": "2019.02",
+      "era": "part-2",
+      "tier": "sub",
+      "domain": "timeline",
+      "summary": "不给例子直接做任务",
+      "refs": {
+        "deckIndex": 27,
+        "deckId": "gpt-2"
+      },
+      "source": "timeline-sub",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "data-fabric",
+      "label": "Data Fabric",
+      "labelZh": "",
+      "displayLabel": "Data Fabric",
+      "firstSeen": 2020.0,
+      "firstSeenYm": "2020.00",
+      "era": "part-2",
+      "tier": "ref",
+      "domain": "企业数据-本体与-palantir-线",
+      "summary": "**Data Fabric** 用虚拟化与统一元数据把**湖、仓、SaaS** 织成可治理访问层——不必先搬完所有数据才能分析。",
+      "refs": {
+        "deckIndex": 28,
+        "deckId": "data-fabric"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "coverageTier": "A",
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "rag",
+      "label": "RAG",
+      "labelZh": "检索增强生成",
+      "displayLabel": "RAG",
+      "firstSeen": 2020.0,
+      "firstSeenYm": "2020.00",
+      "era": "part-3",
+      "tier": "core",
+      "domain": "storyline",
+      "summary": "先检索再答；制度价目不在训练语料。",
+      "refs": {
+        "deckIndex": 31,
+        "deckId": "2020-rag"
+      },
+      "source": "knowledge",
+      "storyline": "L7",
+      "showByDefault": true,
+      "degree": 11
+    },
+    {
+      "id": "chinchilla-optimal",
+      "label": "Chinchilla Optimal",
+      "labelZh": "给定算力预算，最优参数/数据配比",
+      "displayLabel": "Chinchilla Optimal",
+      "firstSeen": 2020.0833333333333,
+      "firstSeenYm": "2020.01",
+      "era": "part-2",
+      "tier": "sub",
+      "domain": "timeline",
+      "summary": "给定算力预算，最优参数/数据配比",
+      "refs": {
+        "deckIndex": 29,
+        "deckId": "2020-scaling"
+      },
+      "source": "timeline-sub",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "scaling-laws",
+      "label": "Scaling Laws",
+      "labelZh": "缩放定律",
+      "displayLabel": "Scaling Laws",
+      "firstSeen": 2020.0833333333333,
+      "firstSeenYm": "2020.01",
+      "era": "part-2",
+      "tier": "key",
+      "domain": "storyline",
+      "summary": "规模带来可预测能力提升。",
+      "refs": {
+        "deckIndex": 29,
+        "deckId": "2020-scaling"
+      },
+      "source": "knowledge",
+      "storyline": "L1",
+      "showByDefault": true,
+      "degree": 4
+    },
+    {
+      "id": "api",
+      "label": "API",
+      "labelZh": "化",
+      "displayLabel": "API",
+      "firstSeen": 2020.4166666666667,
+      "firstSeenYm": "2020.05",
+      "era": "part-2",
+      "tier": "sub",
+      "domain": "timeline",
+      "summary": "能力以 API 交付 → 企业集成起点",
+      "refs": {
+        "deckIndex": 30,
+        "deckId": "2020-gpt3"
+      },
+      "source": "timeline-sub",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "gpt-3",
+      "label": "GPT-3",
+      "labelZh": "大模型规模化",
+      "displayLabel": "GPT-3",
+      "firstSeen": 2020.4166666666667,
+      "firstSeenYm": "2020.05",
+      "era": "part-2",
+      "tier": "core",
+      "domain": "storyline",
+      "summary": "一个 API 多种任务；In-context / Few-shot。",
+      "refs": {
+        "deckIndex": 30,
+        "deckId": "2020-gpt3"
+      },
+      "source": "knowledge",
+      "storyline": "L2",
+      "showByDefault": true,
+      "degree": 15
+    },
+    {
+      "id": "in-context-learning",
+      "label": "In-Context Learning",
+      "labelZh": "上下文学习",
+      "displayLabel": "In-Context Learning",
+      "firstSeen": 2020.4166666666667,
+      "firstSeenYm": "2020.05",
+      "era": "part-2",
+      "tier": "sub",
+      "domain": "storyline",
+      "summary": "Prompt 内给例子，不改权重。",
+      "refs": {},
+      "source": "knowledge",
+      "storyline": "L2",
+      "showByDefault": true,
+      "degree": 1
+    },
+    {
+      "id": "codex",
+      "label": "Codex",
+      "labelZh": "代码 LLM 产品化",
+      "displayLabel": "Codex",
+      "firstSeen": 2021.0,
+      "firstSeenYm": "2021.00",
+      "era": "part-2",
+      "tier": "key",
+      "domain": "timeline",
+      "summary": "后演进 Cursor、Claude Code、DeepSeek-Coder",
+      "refs": {
+        "deckIndex": 32,
+        "deckId": "codex"
+      },
+      "source": "timeline-sub",
+      "anchor": true,
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "lora",
+      "label": "LoRA",
+      "labelZh": "低秩适配微调",
+      "displayLabel": "LoRA",
+      "firstSeen": 2021.0,
+      "firstSeenYm": "2021.00",
+      "era": "part-2",
+      "tier": "key",
+      "domain": "timeline",
+      "summary": "**LoRA** 只训练少量「低秩适配矩阵」，在**不改全量权重**的情况下把大模型适配到下游任务——私有化与部门助手的主路径。",
+      "refs": {
+        "deckIndex": 33,
+        "deckId": "lora"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "clip",
+      "label": "CLIP",
+      "labelZh": "Contrastive Language-Image Pre-training",
+      "displayLabel": "CLIP",
+      "firstSeen": 2021.0833333333333,
+      "firstSeenYm": "2021.01",
+      "era": "part-2",
+      "tier": "key",
+      "domain": "timeline",
+      "summary": "**CLIP** 用海量图文对训练**统一嵌入空间**——「图片和描述在同一向量空间里对齐」，是多模态理解与 Stable Diffusion 文本条件的共同地基。",
+      "refs": {
+        "deckIndex": 34,
+        "deckId": "2021-clip"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 3,
+      "showByDefault": true
+    },
+    {
+      "id": "dall-e",
+      "label": "DALL",
+      "labelZh": "文生图",
+      "displayLabel": "DALL",
+      "firstSeen": 2021.0833333333333,
+      "firstSeenYm": "2021.01",
+      "era": "part-2",
+      "tier": "key",
+      "domain": "timeline",
+      "summary": "**DALL·E** 用 **Transformer + 离散 VAE（dVAE）** 把文本变成图像 token 序列——与 Stable Diffusion 的「潜空间扩散」是**不同技术路线**。",
+      "refs": {
+        "deckIndex": 35,
+        "deckId": "dall-e"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "moe-mixture",
+      "label": "MoE Mixture of Experts",
+      "labelZh": "路由网络选 Top-K 专家",
+      "displayLabel": "MoE Mixture of Experts",
+      "firstSeen": 2021.0833333333333,
+      "firstSeenYm": "2021.01",
+      "era": "part-2",
+      "tier": "sub",
+      "domain": "timeline",
+      "summary": "路由网络选 Top-K 专家",
+      "refs": {
+        "deckIndex": 36,
+        "deckId": "switch-transformer"
+      },
+      "source": "timeline-sub",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "switch-transformer",
+      "label": "Switch Transformer",
+      "labelZh": "混合专家",
+      "displayLabel": "Switch Transformer",
+      "firstSeen": 2021.0833333333333,
+      "firstSeenYm": "2021.01",
+      "era": "part-2",
+      "tier": "ref",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 36,
+        "deckId": "switch-transformer"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "chunking",
+      "label": "Chunking",
+      "labelZh": "文档分块",
+      "displayLabel": "Chunking",
+      "firstSeen": 2022.0,
+      "firstSeenYm": "2022.00",
+      "era": "part-3",
+      "tier": "sub",
+      "domain": "storyline",
+      "summary": "切片策略影响召回质量。",
+      "refs": {},
+      "source": "knowledge",
+      "storyline": "L7",
+      "showByDefault": true,
+      "degree": 1
+    },
+    {
+      "id": "citation-grounding",
+      "label": "Citation Grounding",
+      "labelZh": "引用与有据",
+      "displayLabel": "Citation Grounding",
+      "firstSeen": 2022.0,
+      "firstSeenYm": "2022.00",
+      "era": "part-3",
+      "tier": "key",
+      "domain": "storyline",
+      "summary": "生成必须附章节引用。",
+      "refs": {},
+      "source": "knowledge",
+      "storyline": "L7",
+      "showByDefault": true,
+      "degree": 1
+    },
+    {
+      "id": "constitutional-ai",
+      "label": "Constitutional AI",
+      "labelZh": "Anthropic 对齐路线",
+      "displayLabel": "Constitutional AI",
+      "firstSeen": 2022.0,
+      "firstSeenYm": "2022.00",
+      "era": "part-3",
+      "tier": "ref",
+      "domain": "llm-使用层",
+      "summary": "从 API 到 Chat UI",
+      "refs": {
+        "deckIndex": 37,
+        "deckId": "constitutional-ai"
+      },
+      "source": "coverage",
+      "anchor": true,
+      "coverageTier": "M",
+      "degree": 3,
+      "showByDefault": true
+    },
+    {
+      "id": "context-window",
+      "label": "Context Window",
+      "labelZh": "上下文窗口",
+      "displayLabel": "Context Window",
+      "firstSeen": 2022.0,
+      "firstSeenYm": "2022.00",
+      "era": "part-3",
+      "tier": "key",
+      "domain": "storyline",
+      "summary": "价目+邮件+工具返回共享预算。",
+      "refs": {},
+      "source": "knowledge",
+      "storyline": "L4",
+      "showByDefault": true,
+      "degree": 4
+    },
+    {
+      "id": "dall-e-2",
+      "label": "DALL E 2",
+      "labelZh": "DALL",
+      "displayLabel": "DALL E 2",
+      "firstSeen": 2022.0,
+      "firstSeenYm": "2022.00",
+      "era": "part-3",
+      "tier": "key",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 38,
+        "deckId": "dall-e-2"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "hallucination",
+      "label": "Hallucination",
+      "labelZh": "幻觉",
+      "displayLabel": "Hallucination",
+      "firstSeen": 2022.0,
+      "firstSeenYm": "2022.00",
+      "era": "part-3",
+      "tier": "key",
+      "domain": "storyline",
+      "summary": "知识截止、无引用不可审计。",
+      "refs": {
+        "deckIndex": 56,
+        "deckId": "幻觉-hallucination"
+      },
+      "source": "knowledge",
+      "storyline": "L5",
+      "showByDefault": true,
+      "degree": 3
+    },
+    {
+      "id": "hybrid-search",
+      "label": "Hybrid Search",
+      "labelZh": "混合检索",
+      "displayLabel": "Hybrid Search",
+      "firstSeen": 2022.0,
+      "firstSeenYm": "2022.00",
+      "era": "part-3",
+      "tier": "sub",
+      "domain": "storyline",
+      "summary": "BM25 + 向量召回。",
+      "refs": {},
+      "source": "knowledge",
+      "storyline": "L7",
+      "showByDefault": true,
+      "degree": 2
+    },
+    {
+      "id": "prompt-engineering",
+      "label": "Prompt Engineering",
+      "labelZh": "提示工程",
+      "displayLabel": "Prompt Engineering",
+      "firstSeen": 2022.0,
+      "firstSeenYm": "2022.00",
+      "era": "part-3",
+      "tier": "key",
+      "domain": "storyline",
+      "summary": "角色/任务/约束/示例/输出格式。",
+      "refs": {
+        "deckIndex": 52,
+        "deckId": "prompt-engineering"
+      },
+      "source": "knowledge",
+      "storyline": "L4",
+      "showByDefault": true,
+      "degree": 4
+    },
+    {
+      "id": "react",
+      "label": "ReAct",
+      "labelZh": "推理与行动交替",
+      "displayLabel": "ReAct",
+      "firstSeen": 2022.0,
+      "firstSeenYm": "2022.00",
+      "era": "part-3",
+      "tier": "core",
+      "domain": "storyline",
+      "summary": "Reason → Act → Observation 循环。",
+      "refs": {
+        "deckIndex": 43,
+        "deckId": "2022-react"
+      },
+      "source": "knowledge",
+      "storyline": "L10",
+      "showByDefault": true,
+      "degree": 2
+    },
+    {
+      "id": "rerank",
+      "label": "Rerank",
+      "labelZh": "重排序",
+      "displayLabel": "Rerank",
+      "firstSeen": 2022.0,
+      "firstSeenYm": "2022.00",
+      "era": "part-3",
+      "tier": "sub",
+      "domain": "storyline",
+      "summary": "召回≠答对；Cross-encoder 精排。",
+      "refs": {},
+      "source": "knowledge",
+      "storyline": "L7",
+      "showByDefault": true,
+      "degree": 1
+    },
+    {
+      "id": "rlhf",
+      "label": "RLHF",
+      "labelZh": "人类反馈强化学习",
+      "displayLabel": "RLHF",
+      "firstSeen": 2022.0,
+      "firstSeenYm": "2022.00",
+      "era": "part-2",
+      "tier": "key",
+      "domain": "storyline",
+      "summary": "对齐偏好；与 DPO 并列路线。",
+      "refs": {
+        "deckIndex": 39,
+        "deckId": "rlhf"
+      },
+      "source": "knowledge",
+      "storyline": "L3",
+      "showByDefault": true,
+      "degree": 8
+    },
+    {
+      "id": "sft",
+      "label": "SFT",
+      "labelZh": "监督微调",
+      "displayLabel": "SFT",
+      "firstSeen": 2022.0,
+      "firstSeenYm": "2022.00",
+      "era": "part-2",
+      "tier": "key",
+      "domain": "storyline",
+      "summary": "听指令、守格式。",
+      "refs": {},
+      "source": "knowledge",
+      "storyline": "L3",
+      "showByDefault": true,
+      "degree": 5
+    },
+    {
+      "id": "token",
+      "label": "Token",
+      "labelZh": "词元与计费",
+      "displayLabel": "Token",
+      "firstSeen": 2022.0,
+      "firstSeenYm": "2022.00",
+      "era": "part-3",
+      "tier": "key",
+      "domain": "storyline",
+      "summary": "计价、上下文上限、中文成本。",
+      "refs": {},
+      "source": "knowledge",
+      "storyline": "L4",
+      "showByDefault": true,
+      "degree": 2
+    },
+    {
+      "id": "chain-of-thought",
+      "label": "Chain-of-Thought",
+      "labelZh": "思维链",
+      "displayLabel": "Chain-of-Thought",
+      "firstSeen": 2022.0833333333333,
+      "firstSeenYm": "2022.01",
+      "era": "part-3",
+      "tier": "core",
+      "domain": "llm-使用层",
+      "summary": "**CoT** 让模型**先写出中间推理步骤再答**——用「显式思考过程」提升算术、逻辑题正确率；2024 后部分模型把 CoT **内化**为 Thinking 链。",
+      "refs": {
+        "deckIndex": 40,
+        "deckId": "2022-cot"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "coverageTier": "S",
+      "degree": 4,
+      "showByDefault": true
+    },
+    {
+      "id": "zero-shot-cot",
+      "label": "Zero-shot CoT",
+      "labelZh": "",
+      "displayLabel": "Zero-shot CoT",
+      "firstSeen": 2022.0833333333333,
+      "firstSeenYm": "2022.01",
+      "era": "part-3",
+      "tier": "sub",
+      "domain": "timeline",
+      "summary": "「Let's think step by step」",
+      "refs": {
+        "deckIndex": 40,
+        "deckId": "2022-cot"
+      },
+      "source": "timeline-sub",
+      "degree": 3,
+      "showByDefault": true
+    },
+    {
+      "id": "stable-diffusion",
+      "label": "Stable Diffusion",
+      "labelZh": "Latent Diffusion",
+      "displayLabel": "Stable Diffusion",
+      "firstSeen": 2022.6666666666667,
+      "firstSeenYm": "2022.08",
+      "era": "part-3",
+      "tier": "key",
+      "domain": "timeline",
+      "summary": "**Stable Diffusion** 在 **CLIP 文本编码 + VAE 潜空间** 里做**扩散去噪**生成图像——可本地部署，引爆开源文生图生态。",
+      "refs": {
+        "deckIndex": 41,
+        "deckId": "2022-sd"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 6,
+      "showByDefault": true
+    },
+    {
+      "id": "whisper",
+      "label": "Whisper",
+      "labelZh": "语音识别",
+      "displayLabel": "Whisper",
+      "firstSeen": 2022.75,
+      "firstSeenYm": "2022.09",
+      "era": "part-3",
+      "tier": "key",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 42,
+        "deckId": "whisper"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "aip-agent",
+      "label": "Ontology",
+      "labelZh": "企业本体",
+      "displayLabel": "Ontology",
+      "firstSeen": 2022.8333333333333,
+      "firstSeenYm": "2022.10",
+      "era": "part-3",
+      "tier": "sub",
+      "domain": "企业数据-本体与-palantir-线",
+      "summary": "与 Function Calling 结合成为应用栈核心",
+      "refs": {
+        "deckIndex": 43,
+        "deckId": "2022-react"
+      },
+      "source": "timeline-sub",
+      "coverageTier": "S",
+      "degree": 17,
+      "showByDefault": true
+    },
+    {
+      "id": "chatgpt",
+      "label": "ChatGPT",
+      "labelZh": "对话式产品破圈",
+      "displayLabel": "ChatGPT",
+      "firstSeen": 2022.9166666666667,
+      "firstSeenYm": "2022.11",
+      "era": "part-3",
+      "tier": "core",
+      "domain": "storyline",
+      "summary": "对齐模型 + 产品化；组织从可选变必选。",
+      "refs": {
+        "deckIndex": 44,
+        "deckId": "2022-chatgpt"
+      },
+      "source": "knowledge",
+      "storyline": "L3",
+      "showByDefault": true,
+      "degree": 8
+    },
+    {
+      "id": "agent",
+      "label": "Agent",
+      "labelZh": "智能体",
+      "displayLabel": "Agent",
+      "firstSeen": 2023.0,
+      "firstSeenYm": "2023.00",
+      "era": "part-3",
+      "tier": "core",
+      "domain": "storyline",
+      "summary": "多步循环 + 记忆/working state。",
+      "refs": {
+        "deckIndex": 46,
+        "deckId": "agent-热潮"
+      },
+      "source": "knowledge",
+      "storyline": "L10",
+      "showByDefault": true,
+      "degree": 16
+    },
+    {
+      "id": "autogpt",
+      "label": "AutoGPT",
+      "labelZh": "定义",
+      "displayLabel": "AutoGPT",
+      "firstSeen": 2023.0,
+      "firstSeenYm": "2023.00",
+      "era": "part-3",
+      "tier": "sub",
+      "domain": "低代码-工作流与-auto-产品",
+      "summary": "目标 + 状态 + 工具循环（区别于单次 Chat）",
+      "refs": {
+        "deckIndex": 46,
+        "deckId": "agent-热潮"
+      },
+      "source": "timeline-sub",
+      "coverageTier": "A",
+      "degree": 10,
+      "showByDefault": true
+    },
+    {
+      "id": "babyagi-agentgpt",
+      "label": "BabyAGI",
+      "labelZh": "Demo 级实验",
+      "displayLabel": "BabyAGI",
+      "firstSeen": 2023.0,
+      "firstSeenYm": "2023.00",
+      "era": "part-3",
+      "tier": "sub",
+      "domain": "低代码-工作流与-auto-产品",
+      "summary": "Demo 级实验",
+      "refs": {
+        "deckIndex": 46,
+        "deckId": "agent-热潮"
+      },
+      "source": "timeline-sub",
+      "coverageTier": "A",
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "chunking-overlap",
+      "label": "overlap",
+      "labelZh": "文档切片策略",
+      "displayLabel": "overlap",
+      "firstSeen": 2023.0,
+      "firstSeenYm": "2023.00",
+      "era": "part-3",
+      "tier": "sub",
+      "domain": "rag-与知识工程",
+      "summary": "文档切片策略",
+      "refs": {
+        "deckIndex": 53,
+        "deckId": "rag-产业化"
+      },
+      "source": "timeline-sub",
+      "coverageTier": "M",
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "claude-2",
+      "label": "Claude 2",
+      "labelZh": "Anthropic",
+      "displayLabel": "Claude 2",
+      "firstSeen": 2023.0,
+      "firstSeenYm": "2023.00",
+      "era": "part-3",
+      "tier": "ref",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 47,
+        "deckId": "claude-2"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "dpo-orpo",
+      "label": "DPO",
+      "labelZh": "直接偏好优化",
+      "displayLabel": "DPO",
+      "firstSeen": 2023.0,
+      "firstSeenYm": "2023.00",
+      "era": "part-3",
+      "tier": "ref",
+      "domain": "模型与训练",
+      "summary": "不用单独 Reward Model + PPO，直接用偏好对优化 —— 2023 后常见",
+      "refs": {
+        "deckIndex": 48,
+        "deckId": "dpo"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "coverageTier": "M",
+      "degree": 5,
+      "showByDefault": true
+    },
+    {
+      "id": "function-calling",
+      "label": "Function Calling",
+      "labelZh": "工具调用",
+      "displayLabel": "Function Calling",
+      "firstSeen": 2023.0,
+      "firstSeenYm": "2023.00",
+      "era": "part-3",
+      "tier": "core",
+      "domain": "storyline",
+      "summary": "JSON schema 调 CRM/价目 API。",
+      "refs": {
+        "deckIndex": 59,
+        "deckId": "2023-tools"
+      },
+      "source": "knowledge",
+      "storyline": "L9",
+      "showByDefault": true,
+      "degree": 10
+    },
+    {
+      "id": "gemini",
+      "label": "Gemini",
+      "labelZh": "Google",
+      "displayLabel": "Gemini",
+      "firstSeen": 2023.0,
+      "firstSeenYm": "2023.00",
+      "era": "part-3",
+      "tier": "ref",
+      "domain": "产品形态",
+      "summary": "",
+      "refs": {
+        "deckIndex": 49,
+        "deckId": "gemini"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "coverageTier": "S",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "grounding-citation",
+      "label": "Grounding / Citation",
+      "labelZh": "强制据检索作答",
+      "displayLabel": "Grounding / Citation",
+      "firstSeen": 2023.0,
+      "firstSeenYm": "2023.00",
+      "era": "part-3",
+      "tier": "sub",
+      "domain": "timeline",
+      "summary": "强制据检索作答",
+      "refs": {
+        "deckIndex": 56,
+        "deckId": "幻觉-hallucination"
+      },
+      "source": "timeline-sub",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "microsoft-copilot",
+      "label": "Microsoft Copilot",
+      "labelZh": "",
+      "displayLabel": "Microsoft Copilot",
+      "firstSeen": 2023.0,
+      "firstSeenYm": "2023.00",
+      "era": "part-3",
+      "tier": "ref",
+      "domain": "产品形态",
+      "summary": "",
+      "refs": {
+        "deckIndex": 50,
+        "deckId": "microsoft-copilot"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "coverageTier": "S",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "open-weights",
+      "label": "Open Weights",
+      "labelZh": "开源权重",
+      "displayLabel": "Open Weights",
+      "firstSeen": 2023.0,
+      "firstSeenYm": "2023.00",
+      "era": "part-2",
+      "tier": "key",
+      "domain": "storyline",
+      "summary": "Llama/Qwen/DeepSeek；多数企业先买 API。",
+      "refs": {
+        "deckIndex": 57,
+        "deckId": "llama"
+      },
+      "source": "knowledge",
+      "storyline": "L2",
+      "showByDefault": true,
+      "degree": 3
+    },
+    {
+      "id": "perplexity",
+      "label": "Perplexity",
+      "labelZh": "搜索 + RAG 产品",
+      "displayLabel": "Perplexity",
+      "firstSeen": 2023.0,
+      "firstSeenYm": "2023.00",
+      "era": "part-3",
+      "tier": "ref",
+      "domain": "产品形态",
+      "summary": "",
+      "refs": {
+        "deckIndex": 51,
+        "deckId": "perplexity"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "coverageTier": "S",
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "plan-and-execute",
+      "label": "Plan-and-Execute",
+      "labelZh": "规划器 + 执行器",
+      "displayLabel": "Plan-and-Execute",
+      "firstSeen": 2023.0,
+      "firstSeenYm": "2023.00",
+      "era": "part-3",
+      "tier": "sub",
+      "domain": "agent-工具与协议",
+      "summary": "规划器 + 执行器",
+      "refs": {
+        "deckIndex": 46,
+        "deckId": "agent-热潮"
+      },
+      "source": "timeline-sub",
+      "coverageTier": "S",
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "reflexion",
+      "label": "Reflexion",
+      "labelZh": "自我批判重试（Shinn et al., 20…",
+      "displayLabel": "Reflexion",
+      "firstSeen": 2023.0,
+      "firstSeenYm": "2023.00",
+      "era": "part-3",
+      "tier": "sub",
+      "domain": "agent-工具与协议",
+      "summary": "自我批判重试（Shinn et al., 2023）",
+      "refs": {
+        "deckIndex": 46,
+        "deckId": "agent-热潮"
+      },
+      "source": "timeline-sub",
+      "coverageTier": "A",
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "rerank-cross-encoder",
+      "label": "Rerank",
+      "labelZh": "",
+      "displayLabel": "Rerank",
+      "firstSeen": 2023.0,
+      "firstSeenYm": "2023.00",
+      "era": "part-3",
+      "tier": "sub",
+      "domain": "rag-与知识工程",
+      "summary": "bge-reranker、Cohere Rerank",
+      "refs": {
+        "deckIndex": 53,
+        "deckId": "rag-产业化"
+      },
+      "source": "timeline-sub",
+      "coverageTier": "M",
+      "degree": 3,
+      "showByDefault": true
+    },
+    {
+      "id": "temperature-top-p",
+      "label": "Temperature",
+      "labelZh": "采样控制",
+      "displayLabel": "Temperature",
+      "firstSeen": 2023.0,
+      "firstSeenYm": "2023.00",
+      "era": "part-3",
+      "tier": "sub",
+      "domain": "llm-使用层",
+      "summary": "采样控制",
+      "refs": {
+        "deckIndex": 52,
+        "deckId": "prompt-engineering"
+      },
+      "source": "timeline-sub",
+      "coverageTier": "S",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "text-to-sql",
+      "label": "Text-to-SQL",
+      "labelZh": "结构化数据问答，与文档 RAG 并列",
+      "displayLabel": "Text-to-SQL",
+      "firstSeen": 2023.0,
+      "firstSeenYm": "2023.00",
+      "era": "part-3",
+      "tier": "sub",
+      "domain": "timeline",
+      "summary": "结构化数据问答，与文档 RAG 并列",
+      "refs": {
+        "deckIndex": 53,
+        "deckId": "rag-产业化"
+      },
+      "source": "timeline-sub",
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "token-bpe",
+      "label": "token",
+      "labelZh": "预算",
+      "displayLabel": "token",
+      "firstSeen": 2023.0,
+      "firstSeenYm": "2023.00",
+      "era": "part-3",
+      "tier": "sub",
+      "domain": "基础设施与治理",
+      "summary": "分词与计费单位",
+      "refs": {
+        "deckIndex": 52,
+        "deckId": "prompt-engineering"
+      },
+      "source": "timeline-sub",
+      "coverageTier": "M",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "tree-of-thoughts",
+      "label": "Tree of Thoughts",
+      "labelZh": "",
+      "displayLabel": "Tree of Thoughts",
+      "firstSeen": 2023.0,
+      "firstSeenYm": "2023.00",
+      "era": "part-3",
+      "tier": "ref",
+      "domain": "agent-工具与协议",
+      "summary": "**ToT** 在 CoT「单链推理」之外，**并行探索多条思考分支**再选最优——适合需要试错的问题空间。",
+      "refs": {
+        "deckIndex": 54,
+        "deckId": "tree-of-thoughts"
+      },
+      "source": "timeline-sub",
+      "anchor": true,
+      "coverageTier": "A",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "vectordb",
+      "label": "VectorDB",
+      "labelZh": "",
+      "displayLabel": "VectorDB",
+      "firstSeen": 2023.0,
+      "firstSeenYm": "2023.00",
+      "era": "part-3",
+      "tier": "sub",
+      "domain": "rag-与知识工程",
+      "summary": "FAISS、Milvus、Qdrant、Weaviate、Pinecone、Chroma、pgvector",
+      "refs": {
+        "deckIndex": 53,
+        "deckId": "rag-产业化"
+      },
+      "source": "timeline-sub",
+      "coverageTier": "M",
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "幻觉-hallucination",
+      "label": "Hallucination",
+      "labelZh": "幻觉",
+      "displayLabel": "Hallucination",
+      "firstSeen": 2023.0,
+      "firstSeenYm": "2023.00",
+      "era": "part-3",
+      "tier": "key",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 56,
+        "deckId": "幻觉-hallucination"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "llama",
+      "label": "Llama",
+      "labelZh": "Meta",
+      "displayLabel": "Llama",
+      "firstSeen": 2023.1666666666667,
+      "firstSeenYm": "2023.02",
+      "era": "part-3",
+      "tier": "key",
+      "domain": "模型与训练",
+      "summary": "",
+      "refs": {
+        "deckIndex": 57,
+        "deckId": "llama"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "coverageTier": "S",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "gpt-4",
+      "label": "GPT-4",
+      "labelZh": "",
+      "displayLabel": "GPT-4",
+      "firstSeen": 2023.25,
+      "firstSeenYm": "2023.03",
+      "era": "part-3",
+      "tier": "core",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 58,
+        "deckId": "2023-gpt4"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "tool-calling",
+      "label": "Tool Calling / Function Calling",
+      "labelZh": "与 RAG 并列（文档 vs API）",
+      "displayLabel": "Tool Calling / Function Calling",
+      "firstSeen": 2023.5,
+      "firstSeenYm": "2023.06",
+      "era": "part-3",
+      "tier": "sub",
+      "domain": "agent-工具与协议",
+      "summary": "与 RAG 并列（文档 vs API）",
+      "refs": {
+        "deckIndex": 59,
+        "deckId": "2023-tools"
+      },
+      "source": "timeline-sub",
+      "coverageTier": "M",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "code-interpreter",
+      "label": "Code Interpreter",
+      "labelZh": "代码沙箱",
+      "displayLabel": "Code Interpreter",
+      "firstSeen": 2023.5833333333333,
+      "firstSeenYm": "2023.07",
+      "era": "part-3",
+      "tier": "key",
+      "domain": "timeline",
+      "summary": "**Sandbox（沙箱）** 给 Agent 一块**隔离的执行环境**（跑 Python、读写临时文件）——模型「想」之外，还要**安全地「做」**。",
+      "refs": {},
+      "source": "timeline",
+      "anchor": true,
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "mistral-7b",
+      "label": "Mistral 7B",
+      "labelZh": "欧洲开源",
+      "displayLabel": "Mistral 7B",
+      "firstSeen": 2023.75,
+      "firstSeenYm": "2023.09",
+      "era": "part-3",
+      "tier": "ref",
+      "domain": "模型与训练",
+      "summary": "",
+      "refs": {
+        "deckIndex": 61,
+        "deckId": "mistral-7b"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "coverageTier": "S",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "openai-tts",
+      "label": "OpenAI TTS",
+      "labelZh": "",
+      "displayLabel": "OpenAI TTS",
+      "firstSeen": 2023.9166666666667,
+      "firstSeenYm": "2023.11",
+      "era": "part-3",
+      "tier": "key",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 62,
+        "deckId": "openai-tts"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "agentic-rag",
+      "label": "Agentic RAG",
+      "labelZh": "定义",
+      "displayLabel": "Agentic RAG",
+      "firstSeen": 2024.0,
+      "firstSeenYm": "2024.00",
+      "era": "part-4",
+      "tier": "sub",
+      "domain": "rag-与知识工程",
+      "summary": "检索由 Agent 多步决策",
+      "refs": {
+        "deckIndex": 68,
+        "deckId": "graphrag"
+      },
+      "source": "timeline-sub",
+      "coverageTier": "S",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "claude-computer-use",
+      "label": "Claude Computer Use",
+      "labelZh": "",
+      "displayLabel": "Claude Computer Use",
+      "firstSeen": 2024.0,
+      "firstSeenYm": "2024.00",
+      "era": "part-4",
+      "tier": "ref",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 65,
+        "deckId": "claude-computer-use"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "context-engineering",
+      "label": "Context Engineering",
+      "labelZh": "上下文工程",
+      "displayLabel": "Context Engineering",
+      "firstSeen": 2024.0,
+      "firstSeenYm": "2024.00",
+      "era": "part-4",
+      "tier": "key",
+      "domain": "storyline",
+      "summary": "编排 RAG+工具+记忆+输出协议。",
+      "refs": {
+        "deckIndex": 66,
+        "deckId": "context-engineering"
+      },
+      "source": "knowledge",
+      "storyline": "L13",
+      "showByDefault": true,
+      "degree": 3
+    },
+    {
+      "id": "cosyvoice",
+      "label": "CosyVoice",
+      "labelZh": "开源 TTS",
+      "displayLabel": "CosyVoice",
+      "firstSeen": 2024.0,
+      "firstSeenYm": "2024.00",
+      "era": "part-4",
+      "tier": "ref",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 67,
+        "deckId": "cosyvoice"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "graphrag",
+      "label": "GraphRAG",
+      "labelZh": "微软推广",
+      "displayLabel": "GraphRAG",
+      "firstSeen": 2024.0,
+      "firstSeenYm": "2024.00",
+      "era": "part-4",
+      "tier": "ref",
+      "domain": "rag-与知识工程",
+      "summary": "",
+      "refs": {
+        "deckIndex": 68,
+        "deckId": "graphrag"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "coverageTier": "S",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "harness",
+      "label": "Harness",
+      "labelZh": "运行外壳",
+      "displayLabel": "Harness",
+      "firstSeen": 2024.0,
+      "firstSeenYm": "2024.00",
+      "era": "part-4",
+      "tier": "core",
+      "domain": "storyline",
+      "summary": "权限、HITL、trace、熔断、评测。",
+      "refs": {
+        "deckIndex": 69,
+        "deckId": "harness"
+      },
+      "source": "knowledge",
+      "storyline": "L14",
+      "showByDefault": true,
+      "degree": 12
+    },
+    {
+      "id": "human-in-the-loop",
+      "label": "Human-in-the-Loop",
+      "labelZh": "人在回路",
+      "displayLabel": "Human-in-the-Loop",
+      "firstSeen": 2024.0,
+      "firstSeenYm": "2024.00",
+      "era": "part-4",
+      "tier": "sub",
+      "domain": "storyline",
+      "summary": "改价须审批；草拟≠自动通过。",
+      "refs": {},
+      "source": "knowledge",
+      "storyline": "L14",
+      "showByDefault": true,
+      "degree": 1
+    },
+    {
+      "id": "kg-vs",
+      "label": "KG vs",
+      "labelZh": "知识图谱向量库",
+      "displayLabel": "KG vs",
+      "firstSeen": 2024.0,
+      "firstSeenYm": "2024.00",
+      "era": "part-4",
+      "tier": "sub",
+      "domain": "timeline",
+      "summary": "显式关系 vs 语义相似",
+      "refs": {
+        "deckIndex": 68,
+        "deckId": "graphrag"
+      },
+      "source": "timeline-sub",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "l3-deployment-tiers",
+      "label": "L3 Deployment Tiers",
+      "labelZh": "L1/L2/L3 落地分层",
+      "displayLabel": "L3 Deployment Tiers",
+      "firstSeen": 2024.0,
+      "firstSeenYm": "2024.00",
+      "era": "part-4",
+      "tier": "key",
+      "domain": "storyline",
+      "summary": "个人效率 vs 部门 PoC vs 生产流程。",
+      "refs": {},
+      "source": "knowledge",
+      "storyline": "L16",
+      "showByDefault": true,
+      "degree": 2
+    },
+    {
+      "id": "mcp",
+      "label": "MCP",
+      "labelZh": "模型上下文协议",
+      "displayLabel": "MCP",
+      "firstSeen": 2024.0,
+      "firstSeenYm": "2024.00",
+      "era": "part-4",
+      "tier": "core",
+      "domain": "storyline",
+      "summary": "Agent 与工具/数据源标准插头。",
+      "refs": {
+        "deckIndex": 79,
+        "deckId": "2024-mcp"
+      },
+      "source": "knowledge",
+      "storyline": "L15",
+      "showByDefault": true,
+      "degree": 13
+    },
+    {
+      "id": "multi-agent",
+      "label": "Multi-Agent",
+      "labelZh": "多智能体编排",
+      "displayLabel": "Multi-Agent",
+      "firstSeen": 2024.0,
+      "firstSeenYm": "2024.00",
+      "era": "part-4",
+      "tier": "key",
+      "domain": "timeline",
+      "summary": "**Multi-Agent** 把复杂目标拆给**多个角色/Agent** 协作（查数、写稿、审核）——区别于单 Agent 的 ReAct 循环。",
+      "refs": {
+        "deckIndex": 70,
+        "deckId": "multi-agent"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 5,
+      "showByDefault": true
+    },
+    {
+      "id": "openai-o1",
+      "label": "OpenAI o1",
+      "labelZh": "推理系列模型",
+      "displayLabel": "OpenAI o1",
+      "firstSeen": 2024.0,
+      "firstSeenYm": "2024.00",
+      "era": "part-4",
+      "tier": "key",
+      "domain": "storyline",
+      "summary": "多条件规划；非默认全场景。",
+      "refs": {
+        "deckIndex": 78,
+        "deckId": "2024-o1"
+      },
+      "source": "knowledge",
+      "storyline": "L11",
+      "showByDefault": true,
+      "degree": 3
+    },
+    {
+      "id": "rpa-vs",
+      "label": "RPA",
+      "labelZh": "固定脚本 vs 语义循环",
+      "displayLabel": "RPA",
+      "firstSeen": 2024.0,
+      "firstSeenYm": "2024.00",
+      "era": "part-4",
+      "tier": "sub",
+      "domain": "agent-工具与协议",
+      "summary": "固定脚本 vs 语义循环",
+      "refs": {
+        "deckIndex": 69,
+        "deckId": "harness"
+      },
+      "source": "timeline-sub",
+      "coverageTier": "S",
+      "degree": 3,
+      "showByDefault": true
+    },
+    {
+      "id": "skills",
+      "label": "Skills",
+      "labelZh": "能力包",
+      "displayLabel": "Skills",
+      "firstSeen": 2024.0,
+      "firstSeenYm": "2024.00",
+      "era": "part-4",
+      "tier": "key",
+      "domain": "storyline",
+      "summary": "可复用 schema+逻辑；比长 Prompt 稳。",
+      "refs": {
+        "deckIndex": 71,
+        "deckId": "skills"
+      },
+      "source": "knowledge",
+      "storyline": "L12",
+      "showByDefault": true,
+      "degree": 4
+    },
+    {
+      "id": "test-time-compute",
+      "label": "Test-time Compute",
+      "labelZh": "测试时计算",
+      "displayLabel": "Test-time Compute",
+      "firstSeen": 2024.0,
+      "firstSeenYm": "2024.00",
+      "era": "part-4",
+      "tier": "key",
+      "domain": "storyline",
+      "summary": "先想再答；更慢更贵。",
+      "refs": {},
+      "source": "knowledge",
+      "storyline": "L11",
+      "showByDefault": true,
+      "degree": 3
+    },
+    {
+      "id": "sora",
+      "label": "Sora",
+      "labelZh": "文生视频",
+      "displayLabel": "Sora",
+      "firstSeen": 2024.1666666666667,
+      "firstSeenYm": "2024.02",
+      "era": "part-4",
+      "tier": "key",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 76,
+        "deckId": "sora"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "gpt-4o",
+      "label": "GPT-4o",
+      "labelZh": "omni",
+      "displayLabel": "GPT-4o",
+      "firstSeen": 2024.4166666666667,
+      "firstSeenYm": "2024.05",
+      "era": "part-4",
+      "tier": "core",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 77,
+        "deckId": "2024-4o"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "multimodal",
+      "label": "Multimodal",
+      "labelZh": "多模态理解",
+      "displayLabel": "Multimodal",
+      "firstSeen": 2024.4166666666667,
+      "firstSeenYm": "2024.05",
+      "era": "part-4",
+      "tier": "sub",
+      "domain": "timeline",
+      "summary": "图文音统一接口",
+      "refs": {
+        "deckIndex": 77,
+        "deckId": "2024-4o"
+      },
+      "source": "timeline-sub",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "realtime-api",
+      "label": "Realtime API",
+      "labelZh": "端到端语音",
+      "displayLabel": "Realtime API",
+      "firstSeen": 2024.4166666666667,
+      "firstSeenYm": "2024.05",
+      "era": "part-4",
+      "tier": "sub",
+      "domain": "timeline",
+      "summary": "端到端语音",
+      "refs": {
+        "deckIndex": 77,
+        "deckId": "2024-4o"
+      },
+      "source": "timeline-sub",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "suno",
+      "label": "Suno",
+      "labelZh": "文生音乐",
+      "displayLabel": "Suno",
+      "firstSeen": 2024.6666666666667,
+      "firstSeenYm": "2023.20",
+      "era": "part-4",
+      "tier": "ref",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 63,
+        "deckId": "suno"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "thinking",
+      "label": "Thinking",
+      "labelZh": "模型",
+      "displayLabel": "Thinking",
+      "firstSeen": 2024.75,
+      "firstSeenYm": "2024.09",
+      "era": "part-4",
+      "tier": "sub",
+      "domain": "timeline",
+      "summary": "与 ReAct 外挂循环 可组合",
+      "refs": {},
+      "source": "timeline-sub",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "claude-code",
+      "label": "Claude Code",
+      "labelZh": "Coding Agent",
+      "displayLabel": "Claude Code",
+      "firstSeen": 2025.0,
+      "firstSeenYm": "2025.00",
+      "era": "part-4",
+      "tier": "key",
+      "domain": "产品形态",
+      "summary": "",
+      "refs": {
+        "deckIndex": 81,
+        "deckId": "claude-code"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "coverageTier": "S",
+      "degree": 6,
+      "showByDefault": true
+    },
+    {
+      "id": "deepseek-v3",
+      "label": "DeepSeek-V3",
+      "labelZh": "开源 MoE 标杆",
+      "displayLabel": "DeepSeek-V3",
+      "firstSeen": 2025.0,
+      "firstSeenYm": "2024.12",
+      "era": "part-4",
+      "tier": "ref",
+      "domain": "模型与训练",
+      "summary": "",
+      "refs": {
+        "deckIndex": 80,
+        "deckId": "deepseek-v3"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "coverageTier": "S",
+      "degree": 3,
+      "showByDefault": true
+    },
+    {
+      "id": "llama-4-qwen3-glm-4-5-等",
+      "label": "Llama 4 Qwen3 GLM-4.5",
+      "labelZh": "等",
+      "displayLabel": "Llama 4 Qwen3 GLM-4.5",
+      "firstSeen": 2025.0,
+      "firstSeenYm": "2025.00",
+      "era": "part-4",
+      "tier": "ref",
+      "domain": "模型与训练",
+      "summary": "",
+      "refs": {
+        "deckIndex": 82,
+        "deckId": "llama-4-qwen3-glm-4-5-等"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "coverageTier": "S",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "openai-o3",
+      "label": "OpenAI o3",
+      "labelZh": "",
+      "displayLabel": "OpenAI o3",
+      "firstSeen": 2025.0,
+      "firstSeenYm": "2025.00",
+      "era": "part-4",
+      "tier": "key",
+      "domain": "timeline",
+      "summary": "",
+      "refs": {
+        "deckIndex": 83,
+        "deckId": "openai-o3"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "deepseek-r1",
+      "label": "DeepSeek R1",
+      "labelZh": "开源推理模型",
+      "displayLabel": "DeepSeek R1",
+      "firstSeen": 2025.0833333333333,
+      "firstSeenYm": "2025.01",
+      "era": "part-4",
+      "tier": "key",
+      "domain": "storyline",
+      "summary": "可私有化；与 ReAct 外挂可组合。",
+      "refs": {
+        "deckIndex": 84,
+        "deckId": "2025-r1"
+      },
+      "source": "knowledge",
+      "storyline": "L11",
+      "showByDefault": true,
+      "degree": 14
+    },
+    {
+      "id": "a2a",
+      "label": "A2A",
+      "labelZh": "Agent2Agent Protocol",
+      "displayLabel": "A2A",
+      "firstSeen": 2025.3333333333333,
+      "firstSeenYm": "2025.04",
+      "era": "part-4",
+      "tier": "key",
+      "domain": "agent-工具与协议",
+      "summary": "**A2A** 让**跨组织、跨技术栈**的 Agent **对等协作**、委托子任务——与 MCP（连工具/数据）互补，服务 **Multi-Agent** 与 Agent 网格。",
+      "refs": {
+        "deckIndex": 85,
+        "deckId": "a2a"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "coverageTier": "S",
+      "degree": 12,
+      "showByDefault": true
+    },
+    {
+      "id": "manus-等通用-agent-产品",
+      "label": "Manus Agent",
+      "labelZh": "等通用产品",
+      "displayLabel": "Manus Agent",
+      "firstSeen": 2026.0,
+      "firstSeenYm": "2026.00",
+      "era": "part-4",
+      "tier": "ref",
+      "domain": "低代码-工作流与-auto-产品",
+      "summary": "",
+      "refs": {
+        "deckIndex": 87,
+        "deckId": "manus-等通用-agent-产品"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "coverageTier": "A",
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "openclaw",
+      "label": "OpenClaw",
+      "labelZh": "渠道个人助理现象",
+      "displayLabel": "OpenClaw",
+      "firstSeen": 2026.0,
+      "firstSeenYm": "2026.00",
+      "era": "part-4",
+      "tier": "key",
+      "domain": "storyline",
+      "summary": "飞书/微信 Gateway；正式写 CRM 仍 Harness+MCP。",
+      "refs": {
+        "deckIndex": 89,
+        "deckId": "2026-openclaw"
+      },
+      "source": "knowledge",
+      "storyline": "L16",
+      "showByDefault": true,
+      "degree": 14
+    },
+    {
+      "id": "osl",
+      "label": "OSL",
+      "labelZh": "本仓库语境",
+      "displayLabel": "OSL",
+      "firstSeen": 2026.0,
+      "firstSeenYm": "2026.00",
+      "era": "part-4",
+      "tier": "ref",
+      "domain": "企业数据-本体与-palantir-线",
+      "summary": "",
+      "refs": {
+        "deckIndex": 88,
+        "deckId": "osl"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "coverageTier": "A",
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "hermes-agent",
+      "label": "Hermes Agent",
+      "labelZh": "Nous Research",
+      "displayLabel": "Hermes Agent",
+      "firstSeen": 2026.1666666666667,
+      "firstSeenYm": "2026.02",
+      "era": "part-4",
+      "tier": "key",
+      "domain": "agent-工具与协议",
+      "summary": "**Hermes Agent** 是强调**持久记忆 + 从任务中自动沉淀 Skills + 7×24 自托管**的开源 Agent 运行时——常被视作 OpenClaw 之后又一轮「个人 Agent 平台」热点。",
+      "refs": {
+        "deckIndex": 90,
+        "deckId": "2026-hermes"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "coverageTier": "M",
+      "degree": 10,
+      "showByDefault": true
+    },
+    {
+      "id": "ai-pc",
+      "label": "AI PC",
+      "labelZh": "端侧推理",
+      "displayLabel": "AI PC",
+      "firstSeen": 2026.6666666666667,
+      "firstSeenYm": "2025.20",
+      "era": "part-4",
+      "tier": "ref",
+      "domain": "基础设施与治理",
+      "summary": "",
+      "refs": {
+        "deckIndex": 86,
+        "deckId": "ai-pc"
+      },
+      "source": "timeline",
+      "anchor": true,
+      "coverageTier": "A",
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "action",
+      "label": "Action",
+      "labelZh": "",
+      "displayLabel": "Action",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "企业数据-本体与-palantir-线",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 5,
+      "showByDefault": true
+    },
+    {
+      "id": "ag2",
+      "label": "AG2",
+      "labelZh": "",
+      "displayLabel": "AG2",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "agentscope",
+      "label": "AgentScope",
+      "labelZh": "",
+      "displayLabel": "AgentScope",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "assistants",
+      "label": "Assistants",
+      "labelZh": "",
+      "displayLabel": "Assistants",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "M",
+      "domain": "模型与训练",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 5,
+      "showByDefault": true
+    },
+    {
+      "id": "autoagent",
+      "label": "AutoAgent",
+      "labelZh": "",
+      "displayLabel": "AutoAgent",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "低代码-工作流与-auto-产品",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": false
+    },
+    {
+      "id": "autogen",
+      "label": "AutoGen",
+      "labelZh": "",
+      "displayLabel": "AutoGen",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "autogen-studio",
+      "label": "AutoGen Studio",
+      "labelZh": "",
+      "displayLabel": "AutoGen Studio",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "低代码-工作流与-auto-产品",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": false
+    },
+    {
+      "id": "awq",
+      "label": "AWQ",
+      "labelZh": "",
+      "displayLabel": "AWQ",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "模型与训练",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 3,
+      "showByDefault": true
+    },
+    {
+      "id": "bge-reranker",
+      "label": "bge-reranker",
+      "labelZh": "",
+      "displayLabel": "bge-reranker",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "M",
+      "domain": "rag-与知识工程",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 3,
+      "showByDefault": true
+    },
+    {
+      "id": "bisheng",
+      "label": "Bisheng",
+      "labelZh": "",
+      "displayLabel": "Bisheng",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "低代码-工作流与-auto-产品",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 3,
+      "showByDefault": true
+    },
+    {
+      "id": "bm25",
+      "label": "BM25",
+      "labelZh": "",
+      "displayLabel": "BM25",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "M",
+      "domain": "rag-与知识工程",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "chatglm",
+      "label": "ChatGLM",
+      "labelZh": "",
+      "displayLabel": "ChatGLM",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "模型与训练",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "chatgpt-actions",
+      "label": "ChatGPT",
+      "labelZh": "",
+      "displayLabel": "ChatGPT",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "产品形态",
+      "summary": "",
+      "refs": {
+        "deckIndex": 44,
+        "deckId": "2022-chatgpt"
+      },
+      "source": "coverage",
+      "degree": 3,
+      "showByDefault": true
+    },
+    {
+      "id": "chroma",
+      "label": "Chroma",
+      "labelZh": "",
+      "displayLabel": "Chroma",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 6,
+      "showByDefault": true
+    },
+    {
+      "id": "claude-tool-use",
+      "label": "Claude",
+      "labelZh": "",
+      "displayLabel": "Claude",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "产品形态",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 3,
+      "showByDefault": true
+    },
+    {
+      "id": "cli-agent",
+      "label": "CLI Agent",
+      "labelZh": "",
+      "displayLabel": "CLI Agent",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "产品形态",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "coder",
+      "label": "Coder",
+      "labelZh": "",
+      "displayLabel": "Coder",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "M",
+      "domain": "模型与训练",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 6,
+      "showByDefault": true
+    },
+    {
+      "id": "cody",
+      "label": "Cody",
+      "labelZh": "",
+      "displayLabel": "Cody",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "产品形态",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "cohere-rerank",
+      "label": "Cohere Rerank",
+      "labelZh": "",
+      "displayLabel": "Cohere Rerank",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "M",
+      "domain": "rag-与知识工程",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 3,
+      "showByDefault": true
+    },
+    {
+      "id": "computer-use",
+      "label": "Computer Use / GUI Agent",
+      "labelZh": "",
+      "displayLabel": "Computer Use / GUI Agent",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "coze-扣子",
+      "label": "Coze /",
+      "labelZh": "扣子",
+      "displayLabel": "Coze /",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "低代码-工作流与-auto-产品",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": false
+    },
+    {
+      "id": "crewai",
+      "label": "CrewAI",
+      "labelZh": "",
+      "displayLabel": "CrewAI",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": false
+    },
+    {
+      "id": "crm-对象模型",
+      "label": "CRM",
+      "labelZh": "对象模型",
+      "displayLabel": "CRM",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "M",
+      "domain": "企业数据-本体与-palantir-线",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "cross-encoder",
+      "label": "Cross-encoder",
+      "labelZh": "",
+      "displayLabel": "Cross-encoder",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "M",
+      "domain": "rag-与知识工程",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 3,
+      "showByDefault": true
+    },
+    {
+      "id": "csv-数据库-text-to-sql",
+      "label": "CSV/ Text-to-SQL",
+      "labelZh": "数据库",
+      "displayLabel": "CSV/ Text-to-SQL",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": false
+    },
+    {
+      "id": "ctr",
+      "label": "CTR",
+      "labelZh": "",
+      "displayLabel": "CTR",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "基础设施与治理",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "cursor",
+      "label": "Cursor",
+      "labelZh": "",
+      "displayLabel": "Cursor",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "产品形态",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "devin-coding-agent",
+      "label": "Devin",
+      "labelZh": "",
+      "displayLabel": "Devin",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "dify",
+      "label": "Dify",
+      "labelZh": "",
+      "displayLabel": "Dify",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "低代码-工作流与-auto-产品",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": false
+    },
+    {
+      "id": "dspy",
+      "label": "DSPy",
+      "labelZh": "",
+      "displayLabel": "DSPy",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": false
+    },
+    {
+      "id": "faiss",
+      "label": "FAISS",
+      "labelZh": "",
+      "displayLabel": "FAISS",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 6,
+      "showByDefault": true
+    },
+    {
+      "id": "fastgpt",
+      "label": "FastGPT",
+      "labelZh": "",
+      "displayLabel": "FastGPT",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "低代码-工作流与-auto-产品",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 3,
+      "showByDefault": true
+    },
+    {
+      "id": "few-shot-zero-shot",
+      "label": "Few-shot / Zero-shot",
+      "labelZh": "",
+      "displayLabel": "Few-shot / Zero-shot",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "M",
+      "domain": "llm-使用层",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "flowise",
+      "label": "Flowise",
+      "labelZh": "",
+      "displayLabel": "Flowise",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "低代码-工作流与-auto-产品",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": false
+    },
+    {
+      "id": "github-copilot",
+      "label": "GitHub Copilot",
+      "labelZh": "",
+      "displayLabel": "GitHub Copilot",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "产品形态",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": false
+    },
+    {
+      "id": "gotham",
+      "label": "Gotham",
+      "labelZh": "",
+      "displayLabel": "Gotham",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "企业数据-本体与-palantir-线",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 5,
+      "showByDefault": true
+    },
+    {
+      "id": "gptq",
+      "label": "GPTQ",
+      "labelZh": "",
+      "displayLabel": "GPTQ",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "模型与训练",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 3,
+      "showByDefault": true
+    },
+    {
+      "id": "gpts",
+      "label": "GPTs",
+      "labelZh": "",
+      "displayLabel": "GPTs",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "guardrails",
+      "label": "Guardrails",
+      "labelZh": "",
+      "displayLabel": "Guardrails",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "基础设施与治理",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "haystack",
+      "label": "Haystack",
+      "labelZh": "",
+      "displayLabel": "Haystack",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "haystack-pipelines",
+      "label": "Haystack Pipelines",
+      "labelZh": "",
+      "displayLabel": "Haystack Pipelines",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "hyde",
+      "label": "HyDE",
+      "labelZh": "",
+      "displayLabel": "HyDE",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "int4",
+      "label": "INT4",
+      "labelZh": "",
+      "displayLabel": "INT4",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "模型与训练",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 3,
+      "showByDefault": true
+    },
+    {
+      "id": "janus",
+      "label": "Janus",
+      "labelZh": "",
+      "displayLabel": "Janus",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "M",
+      "domain": "模型与训练",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 6,
+      "showByDefault": true
+    },
+    {
+      "id": "json-mode",
+      "label": "JSON mode",
+      "labelZh": "",
+      "displayLabel": "JSON mode",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "llm-使用层",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "json-schema-工具描述",
+      "label": "JSON Schema",
+      "labelZh": "工具描述",
+      "displayLabel": "JSON Schema",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "M",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "kimi-app",
+      "label": "Kimi App",
+      "labelZh": "",
+      "displayLabel": "Kimi App",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "产品形态",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "kimi-长上下文",
+      "label": "Kimi",
+      "labelZh": "长上下文",
+      "displayLabel": "Kimi",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "模型与训练",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "l1",
+      "label": "L1",
+      "labelZh": "",
+      "displayLabel": "L1",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "M",
+      "domain": "基础设施与治理",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 3,
+      "showByDefault": true
+    },
+    {
+      "id": "l1-l2-l3",
+      "label": "L1/L2/L3",
+      "labelZh": "",
+      "displayLabel": "L1/L2/L3",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "M",
+      "domain": "基础设施与治理",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 3,
+      "showByDefault": true
+    },
+    {
+      "id": "l2",
+      "label": "L2",
+      "labelZh": "",
+      "displayLabel": "L2",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "M",
+      "domain": "基础设施与治理",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 3,
+      "showByDefault": true
+    },
+    {
+      "id": "l3-落地分层",
+      "label": "L3",
+      "labelZh": "落地分层",
+      "displayLabel": "L3",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "M",
+      "domain": "基础设施与治理",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 3,
+      "showByDefault": true
+    },
+    {
+      "id": "langchain",
+      "label": "LangChain",
+      "labelZh": "",
+      "displayLabel": "LangChain",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "langfuse-langsmith",
+      "label": "LangSmith",
+      "labelZh": "观测",
+      "displayLabel": "LangSmith",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "基础设施与治理",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": false
+    },
+    {
+      "id": "langgraph",
+      "label": "LangGraph",
+      "labelZh": "",
+      "displayLabel": "LangGraph",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": false
+    },
+    {
+      "id": "lcel",
+      "label": "LCEL",
+      "labelZh": "",
+      "displayLabel": "LCEL",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "link",
+      "label": "Link",
+      "labelZh": "",
+      "displayLabel": "Link",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "企业数据-本体与-palantir-线",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 5,
+      "showByDefault": true
+    },
+    {
+      "id": "llama-guard",
+      "label": "Llama Guard",
+      "labelZh": "",
+      "displayLabel": "Llama Guard",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "基础设施与治理",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "llamaindex",
+      "label": "LlamaIndex",
+      "labelZh": "",
+      "displayLabel": "LlamaIndex",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "llamaindex-agents",
+      "label": "LlamaIndex Agents",
+      "labelZh": "",
+      "displayLabel": "LlamaIndex Agents",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "llm-as-judge",
+      "label": "LLM-as-judge",
+      "labelZh": "",
+      "displayLabel": "LLM-as-judge",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "lora-qlora",
+      "label": "LoRA/QLoRA",
+      "labelZh": "",
+      "displayLabel": "LoRA/QLoRA",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "模型与训练",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": false
+    },
+    {
+      "id": "m365",
+      "label": "M365",
+      "labelZh": "",
+      "displayLabel": "M365",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "产品形态",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "make-ai-节点",
+      "label": "Make + AI",
+      "labelZh": "节点",
+      "displayLabel": "Make + AI",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "低代码-工作流与-auto-产品",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "marco-o1-等开源推理",
+      "label": "Marco-o1",
+      "labelZh": "等开源推理",
+      "displayLabel": "Marco-o1",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "推理与-thinking",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "mastra",
+      "label": "Mastra",
+      "labelZh": "",
+      "displayLabel": "Mastra",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "maxkb",
+      "label": "MaxKB",
+      "labelZh": "",
+      "displayLabel": "MaxKB",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "低代码-工作流与-auto-产品",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 3,
+      "showByDefault": true
+    },
+    {
+      "id": "metagpt",
+      "label": "MetaGPT",
+      "labelZh": "",
+      "displayLabel": "MetaGPT",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": false
+    },
+    {
+      "id": "milvus",
+      "label": "Milvus",
+      "labelZh": "",
+      "displayLabel": "Milvus",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 6,
+      "showByDefault": true
+    },
+    {
+      "id": "mixtral",
+      "label": "Mixtral",
+      "labelZh": "",
+      "displayLabel": "Mixtral",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "模型与训练",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 3,
+      "showByDefault": true
+    },
+    {
+      "id": "modelscope-agent",
+      "label": "Agent",
+      "labelZh": "",
+      "displayLabel": "Agent",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "moonshot",
+      "label": "Moonshot",
+      "labelZh": "",
+      "displayLabel": "Moonshot",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "模型与训练",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "multi-query",
+      "label": "Multi-query",
+      "labelZh": "",
+      "displayLabel": "Multi-query",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "mycin",
+      "label": "MYCIN",
+      "labelZh": "",
+      "displayLabel": "MYCIN",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "基础设施与治理",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "n8n",
+      "label": "n8n",
+      "labelZh": "",
+      "displayLabel": "n8n",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "低代码-工作流与-auto-产品",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "o1",
+      "label": "o1",
+      "labelZh": "",
+      "displayLabel": "o1",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "M",
+      "domain": "模型与训练",
+      "summary": "",
+      "refs": {
+        "deckIndex": 78,
+        "deckId": "2024-o1"
+      },
+      "source": "coverage",
+      "degree": 5,
+      "showByDefault": true
+    },
+    {
+      "id": "o3",
+      "label": "o3",
+      "labelZh": "推理系列",
+      "displayLabel": "o3",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "M",
+      "domain": "推理与-thinking",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 6,
+      "showByDefault": true
+    },
+    {
+      "id": "object",
+      "label": "Object",
+      "labelZh": "",
+      "displayLabel": "Object",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "企业数据-本体与-palantir-线",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 5,
+      "showByDefault": true
+    },
+    {
+      "id": "ollama",
+      "label": "Ollama",
+      "labelZh": "",
+      "displayLabel": "Ollama",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "基础设施与治理",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": false
+    },
+    {
+      "id": "openai-agents-sdk",
+      "label": "OpenAI Agents SDK",
+      "labelZh": "",
+      "displayLabel": "OpenAI Agents SDK",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "openai-assistants-api",
+      "label": "OpenAI Assistants API",
+      "labelZh": "",
+      "displayLabel": "OpenAI Assistants API",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "openclaw-本地-gateway",
+      "label": "OpenClaw Gateway",
+      "labelZh": "本地",
+      "displayLabel": "OpenClaw Gateway",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "产品形态",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "pdf",
+      "label": "PDF",
+      "labelZh": "",
+      "displayLabel": "PDF",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": false
+    },
+    {
+      "id": "pgvector",
+      "label": "pgvector",
+      "labelZh": "",
+      "displayLabel": "pgvector",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 6,
+      "showByDefault": true
+    },
+    {
+      "id": "pii-脱敏",
+      "label": "PII/",
+      "labelZh": "脱敏",
+      "displayLabel": "PII/",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "llm-使用层",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": false
+    },
+    {
+      "id": "pinecone",
+      "label": "Pinecone",
+      "labelZh": "",
+      "displayLabel": "Pinecone",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 6,
+      "showByDefault": true
+    },
+    {
+      "id": "prompt-injection",
+      "label": "Prompt Injection",
+      "labelZh": "",
+      "displayLabel": "Prompt Injection",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "llm-使用层",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": false
+    },
+    {
+      "id": "pydantic-ai",
+      "label": "Pydantic AI",
+      "labelZh": "",
+      "displayLabel": "Pydantic AI",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "qdrant",
+      "label": "Qdrant",
+      "labelZh": "",
+      "displayLabel": "Qdrant",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 6,
+      "showByDefault": true
+    },
+    {
+      "id": "query-rewriting",
+      "label": "Query Rewriting",
+      "labelZh": "",
+      "displayLabel": "Query Rewriting",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "qwen-通义",
+      "label": "Qwen",
+      "labelZh": "通义",
+      "displayLabel": "Qwen",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "模型与训练",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "qwq",
+      "label": "QwQ",
+      "labelZh": "",
+      "displayLabel": "QwQ",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "推理与-thinking",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "r1-r1-distill",
+      "label": "R1/R1-Distill",
+      "labelZh": "",
+      "displayLabel": "R1/R1-Distill",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "M",
+      "domain": "模型与训练",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 7,
+      "showByDefault": true
+    },
+    {
+      "id": "ragas",
+      "label": "RAGAS",
+      "labelZh": "评测",
+      "displayLabel": "RAGAS",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "ragflow",
+      "label": "Ragflow",
+      "labelZh": "",
+      "displayLabel": "Ragflow",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "低代码-工作流与-auto-产品",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 3,
+      "showByDefault": true
+    },
+    {
+      "id": "responses-api",
+      "label": "API",
+      "labelZh": "闭源",
+      "displayLabel": "API",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "M",
+      "domain": "模型与训练",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 12,
+      "showByDefault": true
+    },
+    {
+      "id": "rl-蒸馏链",
+      "label": "RL",
+      "labelZh": "蒸馏链",
+      "displayLabel": "RL",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "M",
+      "domain": "推理与-thinking",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "runnable",
+      "label": "Runnable",
+      "labelZh": "",
+      "displayLabel": "Runnable",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "runs",
+      "label": "runs",
+      "labelZh": "",
+      "displayLabel": "runs",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "semantic-kernel",
+      "label": "Semantic Kernel",
+      "labelZh": "",
+      "displayLabel": "Semantic Kernel",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": false
+    },
+    {
+      "id": "sglang-推理服务",
+      "label": "SGLang",
+      "labelZh": "推理服务",
+      "displayLabel": "SGLang",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "基础设施与治理",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "smolagents",
+      "label": "smolagents",
+      "labelZh": "",
+      "displayLabel": "smolagents",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "structured-output",
+      "label": "Structured Output",
+      "labelZh": "",
+      "displayLabel": "Structured Output",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "llm-使用层",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "swarm",
+      "label": "Swarm",
+      "labelZh": "",
+      "displayLabel": "Swarm",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "system-user-assistant",
+      "label": "Assistant",
+      "labelZh": "消息",
+      "displayLabel": "Assistant",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "M",
+      "domain": "llm-使用层",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": true
+    },
+    {
+      "id": "tgi",
+      "label": "TGI",
+      "labelZh": "",
+      "displayLabel": "TGI",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "基础设施与治理",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "threads",
+      "label": "threads",
+      "labelZh": "",
+      "displayLabel": "threads",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "top-p",
+      "label": "top-p",
+      "labelZh": "",
+      "displayLabel": "top-p",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "llm-使用层",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "v2-5",
+      "label": "V2.5",
+      "labelZh": "",
+      "displayLabel": "V2.5",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "M",
+      "domain": "模型与训练",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 6,
+      "showByDefault": true
+    },
+    {
+      "id": "v3",
+      "label": "V3",
+      "labelZh": "",
+      "displayLabel": "V3",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "M",
+      "domain": "模型与训练",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 7,
+      "showByDefault": true
+    },
+    {
+      "id": "vercel-ai-sdk",
+      "label": "Vercel AI SDK",
+      "labelZh": "",
+      "displayLabel": "Vercel AI SDK",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 1,
+      "showByDefault": true
+    },
+    {
+      "id": "vllm",
+      "label": "vLLM",
+      "labelZh": "",
+      "displayLabel": "vLLM",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "基础设施与治理",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "weaviate",
+      "label": "Weaviate",
+      "labelZh": "",
+      "displayLabel": "Weaviate",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 6,
+      "showByDefault": true
+    },
+    {
+      "id": "windsurf",
+      "label": "Windsurf",
+      "labelZh": "",
+      "displayLabel": "Windsurf",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "产品形态",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "workflow",
+      "label": "Workflow",
+      "labelZh": "",
+      "displayLabel": "Workflow",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "zapier",
+      "label": "Zapier",
+      "labelZh": "",
+      "displayLabel": "Zapier",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "低代码-工作流与-auto-产品",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 2,
+      "showByDefault": true
+    },
+    {
+      "id": "测试时计算-test-time-compute",
+      "label": "Test-time compute",
+      "labelZh": "测试时计算",
+      "displayLabel": "Test-time compute",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "推理与-thinking",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": false
+    },
+    {
+      "id": "知识图谱-kg",
+      "label": "KG",
+      "labelZh": "知识图谱",
+      "displayLabel": "KG",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "企业数据-本体与-palantir-线",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 0,
+      "showByDefault": false
+    },
+    {
+      "id": "量化-int8",
+      "label": "INT8",
+      "labelZh": "量化",
+      "displayLabel": "INT8",
+      "firstSeen": null,
+      "firstSeenYm": null,
+      "era": null,
+      "tier": "coverage",
+      "coverageTier": "A",
+      "domain": "模型与训练",
+      "summary": "",
+      "refs": {},
+      "source": "coverage",
+      "degree": 3,
+      "showByDefault": true
+    }
+  ],
+  "edges": [
+    {
+      "from": "symbolic-ai",
+      "to": "artificial-intelligence",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "knowledge-base",
+      "to": "expert-system",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "certainty-factor",
+      "to": "expert-system",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "rule-explosion",
+      "to": "expert-system",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "expert-system",
+      "to": "symbolic-ai",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "符号主义 Symbolic AI（◆ 1956）"
+    },
+    {
+      "from": "dmn",
+      "to": "rule-engine",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "feature-engineering",
+      "to": "machine-learning",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "learning-to",
+      "to": "web-search",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "cnn",
+      "to": "deep-learning",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "gpu",
+      "to": "deep-learning",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "skip-gram-cbow",
+      "to": "word2vec",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "attention-bahdanau",
+      "to": "sequence-to-sequence",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "aip-agent",
+      "to": "palantir-foundry",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "monte-carlo",
+      "to": "alphago",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "self-attention",
+      "to": "transformer",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "zero-shot",
+      "to": "gpt-2",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "chinchilla-optimal",
+      "to": "scaling-laws",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "api",
+      "to": "gpt-3",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "gpt-3",
+      "to": "t5",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "Transformer · GPT-1/2 · Scaling Laws"
+    },
+    {
+      "from": "gpt-3",
+      "to": "gpt-1",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "Transformer · GPT-1/2 · Scaling Laws"
+    },
+    {
+      "from": "gpt-3",
+      "to": "scaling-laws",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "Transformer · GPT-1/2 · Scaling Laws"
+    },
+    {
+      "from": "gpt-3",
+      "to": "transformer",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "Transformer · GPT-1/2 · Scaling Laws"
+    },
+    {
+      "from": "clip",
+      "to": "t5",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "Transformer · 对比学习 · 大规模图文数据"
+    },
+    {
+      "from": "clip",
+      "to": "transformer",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "Transformer · 对比学习 · 大规模图文数据"
+    },
+    {
+      "from": "dall-e",
+      "to": "transformer",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "GPT 系 Transformer · VAE 思想"
+    },
+    {
+      "from": "moe-mixture",
+      "to": "switch-transformer",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "dpo-orpo",
+      "to": "rlhf",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "constitutional-ai",
+      "to": "rlhf",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "rlhf",
+      "to": "dpo-orpo",
+      "type": "leads_to",
+      "source": "timeline",
+      "label": "ChatGPT · InstructGPT · **DPO**（简化版对齐）· **Constitutional AI** · **RAI** 治理"
+    },
+    {
+      "from": "rlhf",
+      "to": "constitutional-ai",
+      "type": "leads_to",
+      "source": "timeline",
+      "label": "ChatGPT · InstructGPT · **DPO**（简化版对齐）· **Constitutional AI** · **RAI** 治理"
+    },
+    {
+      "from": "zero-shot-cot",
+      "to": "chain-of-thought",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "chain-of-thought",
+      "to": "zero-shot-cot",
+      "type": "leads_to",
+      "source": "timeline",
+      "label": "**ToT** · **Zero-shot CoT** · o1/R1（内化推理）"
+    },
+    {
+      "from": "chain-of-thought",
+      "to": "zero-shot",
+      "type": "leads_to",
+      "source": "timeline",
+      "label": "**ToT** · **Zero-shot CoT** · o1/R1（内化推理）"
+    },
+    {
+      "from": "stable-diffusion",
+      "to": "vae",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "**VAE**（图像压到潜空间）· **Diffusion/DDPM**（逐步去噪）· **CLIP**（文本条件）— 见 **附录 A 生成链**"
+    },
+    {
+      "from": "stable-diffusion",
+      "to": "diffusion-models",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "**VAE**（图像压到潜空间）· **Diffusion/DDPM**（逐步去噪）· **CLIP**（文本条件）— 见 **附录 A 生成链**"
+    },
+    {
+      "from": "stable-diffusion",
+      "to": "clip",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "**VAE**（图像压到潜空间）· **Diffusion/DDPM**（逐步去噪）· **CLIP**（文本条件）— 见 **附录 A 生成链**"
+    },
+    {
+      "from": "stable-diffusion",
+      "to": "lora",
+      "type": "leads_to",
+      "source": "timeline",
+      "label": "SDXL · SD3 · **FLUX** · LoRA 风格模型 · ControlNet"
+    },
+    {
+      "from": "stable-diffusion",
+      "to": "dall-e-2",
+      "type": "parallel",
+      "source": "timeline",
+      "label": "**DALL·E**（Transformer + dVAE，闭源路线）"
+    },
+    {
+      "from": "stable-diffusion",
+      "to": "dall-e",
+      "type": "parallel",
+      "source": "timeline",
+      "label": "**DALL·E**（Transformer + dVAE，闭源路线）"
+    },
+    {
+      "from": "token-bpe",
+      "to": "prompt-engineering",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "temperature-top-p",
+      "to": "prompt-engineering",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "tree-of-thoughts",
+      "to": "chain-of-thought",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "Chain-of-Thought（CoT）"
+    },
+    {
+      "from": "grounding-citation",
+      "to": "幻觉-hallucination",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "open-weights",
+      "to": "llama",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "tool-calling",
+      "to": "function-calling",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "code-interpreter",
+      "to": "function-calling",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "Function Calling / 工具执行"
+    },
+    {
+      "from": "agentic-rag",
+      "to": "graphrag",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "kg-vs",
+      "to": "graphrag",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "rpa-vs",
+      "to": "harness",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "harness",
+      "to": "rpa-vs",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "Agent · Tool Calling · **Sandbox**（执行隔离）· **RAI** 治理要求"
+    },
+    {
+      "from": "harness",
+      "to": "aip-agent",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "Agent · Tool Calling · **Sandbox**（执行隔离）· **RAI** 治理要求"
+    },
+    {
+      "from": "harness",
+      "to": "agent",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "Agent · Tool Calling · **Sandbox**（执行隔离）· **RAI** 治理要求"
+    },
+    {
+      "from": "harness",
+      "to": "autogpt",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "Agent · Tool Calling · **Sandbox**（执行隔离）· **RAI** 治理要求"
+    },
+    {
+      "from": "multi-agent",
+      "to": "function-calling",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "单 Agent（ReAct）· Function Calling · 编排框架"
+    },
+    {
+      "from": "multi-agent",
+      "to": "aip-agent",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "单 Agent（ReAct）· Function Calling · 编排框架"
+    },
+    {
+      "from": "multi-agent",
+      "to": "agent",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "单 Agent（ReAct）· Function Calling · 编排框架"
+    },
+    {
+      "from": "multi-agent",
+      "to": "autogpt",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "单 Agent（ReAct）· Function Calling · 编排框架"
+    },
+    {
+      "from": "multimodal",
+      "to": "gpt-4o",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "realtime-api",
+      "to": "gpt-4o",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "thinking",
+      "to": "openai-o1",
+      "type": "part_of",
+      "source": "timeline-sub",
+      "label": "子概念"
+    },
+    {
+      "from": "mcp",
+      "to": "function-calling",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "Function Calling · Agent 循环"
+    },
+    {
+      "from": "mcp",
+      "to": "aip-agent",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "Function Calling · Agent 循环"
+    },
+    {
+      "from": "mcp",
+      "to": "agent",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "Function Calling · Agent 循环"
+    },
+    {
+      "from": "mcp",
+      "to": "autogpt",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "Function Calling · Agent 循环"
+    },
+    {
+      "from": "mcp",
+      "to": "skills",
+      "type": "leads_to",
+      "source": "timeline",
+      "label": "Skills · **A2A** · OpenClaw/Hermes Gateway 集成"
+    },
+    {
+      "from": "mcp",
+      "to": "aip-agent",
+      "type": "parallel",
+      "source": "timeline",
+      "label": "MCP = **Agent↔工具/数据**；A2A = **Agent↔Agent** 委托"
+    },
+    {
+      "from": "mcp",
+      "to": "agent",
+      "type": "parallel",
+      "source": "timeline",
+      "label": "MCP = **Agent↔工具/数据**；A2A = **Agent↔Agent** 委托"
+    },
+    {
+      "from": "mcp",
+      "to": "autogpt",
+      "type": "parallel",
+      "source": "timeline",
+      "label": "MCP = **Agent↔工具/数据**；A2A = **Agent↔Agent** 委托"
+    },
+    {
+      "from": "deepseek-r1",
+      "to": "zero-shot-cot",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "CoT/Thinking 范式 · **Knowledge Distillation（2015）** · RL 对齐思想"
+    },
+    {
+      "from": "deepseek-r1",
+      "to": "knowledge-distillation",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "CoT/Thinking 范式 · **Knowledge Distillation（2015）** · RL 对齐思想"
+    },
+    {
+      "from": "deepseek-r1",
+      "to": "thinking",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "CoT/Thinking 范式 · **Knowledge Distillation（2015）** · RL 对齐思想"
+    },
+    {
+      "from": "a2a",
+      "to": "claude-code",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "Agent · MCP（常并存 · MCP 管「Agent↔工具」，A2A 管「Agent↔Agent」）"
+    },
+    {
+      "from": "a2a",
+      "to": "aip-agent",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "Agent · MCP（常并存 · MCP 管「Agent↔工具」，A2A 管「Agent↔Agent」）"
+    },
+    {
+      "from": "a2a",
+      "to": "agent",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "Agent · MCP（常并存 · MCP 管「Agent↔工具」，A2A 管「Agent↔Agent」）"
+    },
+    {
+      "from": "a2a",
+      "to": "autogpt",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "Agent · MCP（常并存 · MCP 管「Agent↔工具」，A2A 管「Agent↔Agent」）"
+    },
+    {
+      "from": "a2a",
+      "to": "multi-agent",
+      "type": "leads_to",
+      "source": "timeline",
+      "label": "Multi-Agent 生产编排 · 企业 Agent 网格 · Agent Card 发现机制"
+    },
+    {
+      "from": "a2a",
+      "to": "aip-agent",
+      "type": "leads_to",
+      "source": "timeline",
+      "label": "Multi-Agent 生产编排 · 企业 Agent 网格 · Agent Card 发现机制"
+    },
+    {
+      "from": "a2a",
+      "to": "agent",
+      "type": "leads_to",
+      "source": "timeline",
+      "label": "Multi-Agent 生产编排 · 企业 Agent 网格 · Agent Card 发现机制"
+    },
+    {
+      "from": "a2a",
+      "to": "autogpt",
+      "type": "leads_to",
+      "source": "timeline",
+      "label": "Multi-Agent 生产编排 · 企业 Agent 网格 · Agent Card 发现机制"
+    },
+    {
+      "from": "a2a",
+      "to": "claude-code",
+      "type": "parallel",
+      "source": "timeline",
+      "label": "MCP = **Agent↔工具/数据**（stdio/HTTP 连 Server）；A2A = **Agent↔Agent**（HTTP + Agent Ca"
+    },
+    {
+      "from": "a2a",
+      "to": "aip-agent",
+      "type": "parallel",
+      "source": "timeline",
+      "label": "MCP = **Agent↔工具/数据**（stdio/HTTP 连 Server）；A2A = **Agent↔Agent**（HTTP + Agent Ca"
+    },
+    {
+      "from": "a2a",
+      "to": "agent",
+      "type": "parallel",
+      "source": "timeline",
+      "label": "MCP = **Agent↔工具/数据**（stdio/HTTP 连 Server）；A2A = **Agent↔Agent**（HTTP + Agent Ca"
+    },
+    {
+      "from": "a2a",
+      "to": "autogpt",
+      "type": "parallel",
+      "source": "timeline",
+      "label": "MCP = **Agent↔工具/数据**（stdio/HTTP 连 Server）；A2A = **Agent↔Agent**（HTTP + Agent Ca"
+    },
+    {
+      "from": "openclaw",
+      "to": "function-calling",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "LLM API · Function Calling/Agent · MCP/Skills 思想 · 多渠道 Bot"
+    },
+    {
+      "from": "openclaw",
+      "to": "claude-code",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "LLM API · Function Calling/Agent · MCP/Skills 思想 · 多渠道 Bot"
+    },
+    {
+      "from": "openclaw",
+      "to": "mcp",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "LLM API · Function Calling/Agent · MCP/Skills 思想 · 多渠道 Bot"
+    },
+    {
+      "from": "openclaw",
+      "to": "skills",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "LLM API · Function Calling/Agent · MCP/Skills 思想 · 多渠道 Bot"
+    },
+    {
+      "from": "openclaw",
+      "to": "aip-agent",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "LLM API · Function Calling/Agent · MCP/Skills 思想 · 多渠道 Bot"
+    },
+    {
+      "from": "openclaw",
+      "to": "agent",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "LLM API · Function Calling/Agent · MCP/Skills 思想 · 多渠道 Bot"
+    },
+    {
+      "from": "openclaw",
+      "to": "harness",
+      "type": "leads_to",
+      "source": "timeline",
+      "label": "**Hermes Agent**（2026，见下）· 企业 **Harness** 对照需求"
+    },
+    {
+      "from": "openclaw",
+      "to": "aip-agent",
+      "type": "leads_to",
+      "source": "timeline",
+      "label": "**Hermes Agent**（2026，见下）· 企业 **Harness** 对照需求"
+    },
+    {
+      "from": "openclaw",
+      "to": "agent",
+      "type": "leads_to",
+      "source": "timeline",
+      "label": "**Hermes Agent**（2026，见下）· 企业 **Harness** 对照需求"
+    },
+    {
+      "from": "openclaw",
+      "to": "autogpt",
+      "type": "leads_to",
+      "source": "timeline",
+      "label": "**Hermes Agent**（2026，见下）· 企业 **Harness** 对照需求"
+    },
+    {
+      "from": "hermes-agent",
+      "to": "mcp",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "OpenClaw 等**渠道 Agent 现象**（证明需求）· MCP（可作 Server）· 多模型 API"
+    },
+    {
+      "from": "hermes-agent",
+      "to": "openclaw",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "OpenClaw 等**渠道 Agent 现象**（证明需求）· MCP（可作 Server）· 多模型 API"
+    },
+    {
+      "from": "hermes-agent",
+      "to": "aip-agent",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "OpenClaw 等**渠道 Agent 现象**（证明需求）· MCP（可作 Server）· 多模型 API"
+    },
+    {
+      "from": "hermes-agent",
+      "to": "agent",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "OpenClaw 等**渠道 Agent 现象**（证明需求）· MCP（可作 Server）· 多模型 API"
+    },
+    {
+      "from": "hermes-agent",
+      "to": "autogpt",
+      "type": "depends_on",
+      "source": "timeline",
+      "label": "OpenClaw 等**渠道 Agent 现象**（证明需求）· MCP（可作 Server）· 多模型 API"
+    },
+    {
+      "from": "hermes-agent",
+      "to": "aip-agent",
+      "type": "leads_to",
+      "source": "timeline",
+      "label": "云厂商一键模板（如 Lighthouse）· 「Tier 3 运行时 Agent」讨论"
+    },
+    {
+      "from": "hermes-agent",
+      "to": "agent",
+      "type": "leads_to",
+      "source": "timeline",
+      "label": "云厂商一键模板（如 Lighthouse）· 「Tier 3 运行时 Agent」讨论"
+    },
+    {
+      "from": "hermes-agent",
+      "to": "autogpt",
+      "type": "leads_to",
+      "source": "timeline",
+      "label": "云厂商一键模板（如 Lighthouse）· 「Tier 3 运行时 Agent」讨论"
+    },
+    {
+      "from": "gpt-3",
+      "to": "o1",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "gpt-3",
+      "to": "o3",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "gpt-3",
+      "to": "chatgpt",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "gpt-3",
+      "to": "assistants",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "gpt-3",
+      "to": "responses-api",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "o1",
+      "to": "o3",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "o1",
+      "to": "chatgpt",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "o1",
+      "to": "assistants",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "o1",
+      "to": "responses-api",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "o3",
+      "to": "chatgpt",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "o3",
+      "to": "assistants",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "o3",
+      "to": "responses-api",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "chatgpt",
+      "to": "assistants",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "chatgpt",
+      "to": "responses-api",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "assistants",
+      "to": "responses-api",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "claude-code",
+      "to": "constitutional-ai",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "llama-4-qwen3-glm-4-5-等",
+      "to": "llama",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "deepseek-r1",
+      "to": "v3",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "deepseek-r1",
+      "to": "r1-r1-distill",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "deepseek-r1",
+      "to": "v2-5",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "deepseek-r1",
+      "to": "coder",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "deepseek-r1",
+      "to": "janus",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "deepseek-r1",
+      "to": "responses-api",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "v3",
+      "to": "r1-r1-distill",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "v3",
+      "to": "deepseek-r1",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "v3",
+      "to": "v2-5",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "v3",
+      "to": "coder",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "v3",
+      "to": "janus",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "v3",
+      "to": "responses-api",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "r1-r1-distill",
+      "to": "deepseek-r1",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "r1-r1-distill",
+      "to": "v2-5",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "r1-r1-distill",
+      "to": "coder",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "r1-r1-distill",
+      "to": "janus",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "r1-r1-distill",
+      "to": "responses-api",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "v2-5",
+      "to": "coder",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "v2-5",
+      "to": "janus",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "v2-5",
+      "to": "responses-api",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "coder",
+      "to": "janus",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "coder",
+      "to": "responses-api",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "janus",
+      "to": "responses-api",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "kimi-长上下文",
+      "to": "moonshot",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "llama-4-qwen3-glm-4-5-等",
+      "to": "chatglm",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "mistral-7b",
+      "to": "mixtral",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "mistral-7b",
+      "to": "deepseek-v3",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "mixtral",
+      "to": "deepseek-v3",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "open-weights",
+      "to": "responses-api",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "rlhf",
+      "to": "dpo-orpo",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "rlhf",
+      "to": "sft",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "dpo-orpo",
+      "to": "sft",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "sft",
+      "to": "dpo-orpo",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "量化-int8",
+      "to": "int4",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "量化-int8",
+      "to": "gptq",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "量化-int8",
+      "to": "awq",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "int4",
+      "to": "gptq",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "int4",
+      "to": "awq",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "gptq",
+      "to": "awq",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "deepseek-v3",
+      "to": "mixtral",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "palantir-foundry",
+      "to": "gotham",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "palantir-foundry",
+      "to": "aip-agent",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "palantir-foundry",
+      "to": "object",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "palantir-foundry",
+      "to": "link",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "palantir-foundry",
+      "to": "action",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "gotham",
+      "to": "aip-agent",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "gotham",
+      "to": "object",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "gotham",
+      "to": "link",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "gotham",
+      "to": "action",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "aip-agent",
+      "to": "object",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "aip-agent",
+      "to": "link",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "aip-agent",
+      "to": "action",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "object",
+      "to": "link",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "object",
+      "to": "action",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "link",
+      "to": "action",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "context-window",
+      "to": "kimi-长上下文",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "temperature-top-p",
+      "to": "top-p",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "structured-output",
+      "to": "json-mode",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "pinecone",
+      "to": "milvus",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "pinecone",
+      "to": "qdrant",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "pinecone",
+      "to": "weaviate",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "pinecone",
+      "to": "chroma",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "pinecone",
+      "to": "pgvector",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "pinecone",
+      "to": "faiss",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "milvus",
+      "to": "qdrant",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "milvus",
+      "to": "weaviate",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "milvus",
+      "to": "chroma",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "milvus",
+      "to": "pgvector",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "milvus",
+      "to": "faiss",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "qdrant",
+      "to": "weaviate",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "qdrant",
+      "to": "chroma",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "qdrant",
+      "to": "pgvector",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "qdrant",
+      "to": "faiss",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "weaviate",
+      "to": "chroma",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "weaviate",
+      "to": "pgvector",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "weaviate",
+      "to": "faiss",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "chroma",
+      "to": "pgvector",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "chroma",
+      "to": "faiss",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "pgvector",
+      "to": "faiss",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "bm25",
+      "to": "hybrid-search",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "rerank-cross-encoder",
+      "to": "cross-encoder",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "rerank-cross-encoder",
+      "to": "bge-reranker",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "rerank-cross-encoder",
+      "to": "cohere-rerank",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "cross-encoder",
+      "to": "bge-reranker",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "cross-encoder",
+      "to": "cohere-rerank",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "bge-reranker",
+      "to": "cohere-rerank",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "query-rewriting",
+      "to": "hyde",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "query-rewriting",
+      "to": "multi-query",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "hyde",
+      "to": "multi-query",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "ragas",
+      "to": "llm-as-judge",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "openai-assistants-api",
+      "to": "threads",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "openai-assistants-api",
+      "to": "runs",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "threads",
+      "to": "runs",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "openai-agents-sdk",
+      "to": "swarm",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "claude-tool-use",
+      "to": "computer-use",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "autogen",
+      "to": "ag2",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "langchain",
+      "to": "lcel",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "langchain",
+      "to": "runnable",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "lcel",
+      "to": "runnable",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "llamaindex",
+      "to": "llamaindex-agents",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "llamaindex",
+      "to": "workflow",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "llamaindex-agents",
+      "to": "workflow",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "haystack",
+      "to": "haystack-pipelines",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "haystack",
+      "to": "hermes-agent",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "haystack-pipelines",
+      "to": "hermes-agent",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "pydantic-ai",
+      "to": "smolagents",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "vercel-ai-sdk",
+      "to": "mastra",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "agentscope",
+      "to": "modelscope-agent",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "rpa-vs",
+      "to": "modelscope-agent",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "devin-coding-agent",
+      "to": "claude-code",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "gpts",
+      "to": "chatgpt-actions",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "openai-o1",
+      "to": "o3",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "deepseek-r1",
+      "to": "rl-蒸馏链",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "qwq",
+      "to": "marco-o1-等开源推理",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "ragflow",
+      "to": "fastgpt",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "ragflow",
+      "to": "maxkb",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "ragflow",
+      "to": "bisheng",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "fastgpt",
+      "to": "maxkb",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "fastgpt",
+      "to": "bisheng",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "maxkb",
+      "to": "bisheng",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "n8n",
+      "to": "zapier",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "n8n",
+      "to": "make-ai-节点",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "zapier",
+      "to": "make-ai-节点",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "chatgpt-actions",
+      "to": "claude-tool-use",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "chatgpt-actions",
+      "to": "gemini",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "claude-tool-use",
+      "to": "gemini",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "microsoft-copilot",
+      "to": "m365",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "cursor",
+      "to": "windsurf",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "cursor",
+      "to": "cody",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "windsurf",
+      "to": "cody",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "claude-code",
+      "to": "cli-agent",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "qwen-通义",
+      "to": "kimi-app",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "openclaw",
+      "to": "openclaw-本地-gateway",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "vllm",
+      "to": "tgi",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "vllm",
+      "to": "sglang-推理服务",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "tgi",
+      "to": "sglang-推理服务",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "guardrails",
+      "to": "llama-guard",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "l1-l2-l3",
+      "to": "l1",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "l1-l2-l3",
+      "to": "l2",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "l1-l2-l3",
+      "to": "l3-落地分层",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "l1",
+      "to": "l2",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "l1",
+      "to": "l3-落地分层",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "l2",
+      "to": "l3-落地分层",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "expert-system",
+      "to": "mycin",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "cnn",
+      "to": "deep-learning",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "learning-to",
+      "to": "ctr",
+      "type": "related",
+      "source": "coverage-row",
+      "label": "同域索引"
+    },
+    {
+      "from": "business-digitalization",
+      "to": "expert-system",
+      "type": "leads_to",
+      "source": "knowledge",
+      "label": "数据在系统里但仍靠人搬"
+    },
+    {
+      "from": "expert-system",
+      "to": "rule-engine",
+      "type": "part_of",
+      "source": "knowledge",
+      "label": "规则引擎落地"
+    },
+    {
+      "from": "expert-system",
+      "to": "machine-learning",
+      "type": "leads_to",
+      "source": "knowledge",
+      "label": "规则写不完→从数据学"
+    },
+    {
+      "from": "machine-learning",
+      "to": "web-search",
+      "type": "related",
+      "source": "knowledge",
+      "label": "搜索/推荐第一批后台 AI"
+    },
+    {
+      "from": "machine-learning",
+      "to": "deep-learning",
+      "type": "leads_to",
+      "source": "knowledge",
+      "label": "表示学习突破"
+    },
+    {
+      "from": "deep-learning",
+      "to": "embedding",
+      "type": "leads_to",
+      "source": "knowledge",
+      "label": "稠密向量表示"
+    },
+    {
+      "from": "embedding",
+      "to": "transformer",
+      "type": "leads_to",
+      "source": "knowledge",
+      "label": "通向统一语言核心"
+    },
+    {
+      "from": "transformer",
+      "to": "scaling-laws",
+      "type": "related",
+      "source": "knowledge",
+      "label": "规模可预测"
+    },
+    {
+      "from": "transformer",
+      "to": "gpt-3",
+      "type": "leads_to",
+      "source": "knowledge",
+      "label": "预训练+续写路线"
+    },
+    {
+      "from": "gpt-3",
+      "to": "in-context-learning",
+      "type": "part_of",
+      "source": "knowledge",
+      "label": "Few-shot 在 Prompt"
+    },
+    {
+      "from": "gpt-3",
+      "to": "open-weights",
+      "type": "parallel",
+      "source": "knowledge",
+      "label": "API vs 开源权重"
+    },
+    {
+      "from": "gpt-3",
+      "to": "sft",
+      "type": "leads_to",
+      "source": "knowledge",
+      "label": "行为飘→要对齐"
+    },
+    {
+      "from": "sft",
+      "to": "rlhf",
+      "type": "parallel",
+      "source": "knowledge",
+      "label": "SFT + RLHF/DPO"
+    },
+    {
+      "from": "rlhf",
+      "to": "chatgpt",
+      "type": "leads_to",
+      "source": "knowledge",
+      "label": "对齐产品化"
+    },
+    {
+      "from": "chatgpt",
+      "to": "token",
+      "type": "leads_to",
+      "source": "knowledge",
+      "label": "进入使用层"
+    },
+    {
+      "from": "token",
+      "to": "context-window",
+      "type": "related",
+      "source": "knowledge",
+      "label": "共享上下文预算"
+    },
+    {
+      "from": "context-window",
+      "to": "prompt-engineering",
+      "type": "related",
+      "source": "knowledge",
+      "label": "装进模型的信息设计"
+    },
+    {
+      "from": "prompt-engineering",
+      "to": "context-engineering",
+      "type": "leads_to",
+      "source": "knowledge",
+      "label": "工程化升级版 L13"
+    },
+    {
+      "from": "chatgpt",
+      "to": "hallucination",
+      "type": "related",
+      "source": "knowledge",
+      "label": "无企业私有政策"
+    },
+    {
+      "from": "hallucination",
+      "to": "rag",
+      "type": "leads_to",
+      "source": "knowledge",
+      "label": "必须有据"
+    },
+    {
+      "from": "hallucination",
+      "to": "function-calling",
+      "type": "leads_to",
+      "source": "knowledge",
+      "label": "必须可验证"
+    },
+    {
+      "from": "embedding",
+      "to": "rag",
+      "type": "depends_on",
+      "source": "knowledge",
+      "label": "索引与提问同模型"
+    },
+    {
+      "from": "rag",
+      "to": "chunking",
+      "type": "part_of",
+      "source": "knowledge",
+      "label": "切片"
+    },
+    {
+      "from": "rag",
+      "to": "hybrid-search",
+      "type": "part_of",
+      "source": "knowledge",
+      "label": "BM25+向量"
+    },
+    {
+      "from": "rag",
+      "to": "rerank",
+      "type": "part_of",
+      "source": "knowledge",
+      "label": "精排"
+    },
+    {
+      "from": "rag",
+      "to": "citation-grounding",
+      "type": "part_of",
+      "source": "knowledge",
+      "label": "强制引用"
+    },
+    {
+      "from": "context-window",
+      "to": "rag",
+      "type": "depends_on",
+      "source": "knowledge",
+      "label": "片段+工具占预算"
+    },
+    {
+      "from": "rag",
+      "to": "function-calling",
+      "type": "leads_to",
+      "source": "knowledge",
+      "label": "知道≠能办"
+    },
+    {
+      "from": "function-calling",
+      "to": "agent",
+      "type": "leads_to",
+      "source": "knowledge",
+      "label": "多步与状态"
+    },
+    {
+      "from": "agent",
+      "to": "react",
+      "type": "part_of",
+      "source": "knowledge",
+      "label": "Thought-Action-Obs"
+    },
+    {
+      "from": "rag",
+      "to": "function-calling",
+      "type": "parallel",
+      "source": "knowledge",
+      "label": "文档 vs API 常并用"
+    },
+    {
+      "from": "react",
+      "to": "test-time-compute",
+      "type": "parallel",
+      "source": "knowledge",
+      "label": "外挂循环 vs 内化推理"
+    },
+    {
+      "from": "test-time-compute",
+      "to": "openai-o1",
+      "type": "part_of",
+      "source": "knowledge",
+      "label": "o 系列"
+    },
+    {
+      "from": "test-time-compute",
+      "to": "deepseek-r1",
+      "type": "part_of",
+      "source": "knowledge",
+      "label": "R1 开源推理"
+    },
+    {
+      "from": "agent",
+      "to": "deepseek-r1",
+      "type": "related",
+      "source": "knowledge",
+      "label": "Planner R1 + 小模型执行"
+    },
+    {
+      "from": "agent",
+      "to": "skills",
+      "type": "leads_to",
+      "source": "knowledge",
+      "label": "能力包复用"
+    },
+    {
+      "from": "skills",
+      "to": "mcp",
+      "type": "related",
+      "source": "knowledge",
+      "label": "能力单元 vs 连接层"
+    },
+    {
+      "from": "agent",
+      "to": "harness",
+      "type": "depends_on",
+      "source": "knowledge",
+      "label": "无 Harness 勿谈投产"
+    },
+    {
+      "from": "harness",
+      "to": "human-in-the-loop",
+      "type": "part_of",
+      "source": "knowledge",
+      "label": "改价须人批"
+    },
+    {
+      "from": "harness",
+      "to": "mcp",
+      "type": "related",
+      "source": "knowledge",
+      "label": "MCP 不含审批"
+    },
+    {
+      "from": "rule-engine",
+      "to": "harness",
+      "type": "parallel",
+      "source": "knowledge",
+      "label": "规则与 LLM 并存"
+    },
+    {
+      "from": "context-engineering",
+      "to": "rag",
+      "type": "depends_on",
+      "source": "knowledge",
+      "label": "编排检索片段"
+    },
+    {
+      "from": "context-engineering",
+      "to": "function-calling",
+      "type": "depends_on",
+      "source": "knowledge",
+      "label": "编排工具返回"
+    },
+    {
+      "from": "mcp",
+      "to": "openclaw",
+      "type": "related",
+      "source": "knowledge",
+      "label": "渠道个人助理现象"
+    },
+    {
+      "from": "harness",
+      "to": "l3-deployment-tiers",
+      "type": "leads_to",
+      "source": "knowledge",
+      "label": "治理分层"
+    },
+    {
+      "from": "openclaw",
+      "to": "l3-deployment-tiers",
+      "type": "related",
+      "source": "knowledge",
+      "label": "个人效率 vs 生产流程"
+    },
+    {
+      "from": "expert-system",
+      "to": "harness",
+      "type": "related",
+      "source": "knowledge",
+      "label": "可解释审批仍重要"
+    },
+    {
+      "from": "web-search",
+      "to": "rag",
+      "type": "related",
+      "source": "knowledge",
+      "label": "检索思想一脉"
+    },
+    {
+      "from": "scaling-laws",
+      "to": "gpt-3",
+      "type": "depends_on",
+      "source": "knowledge",
+      "label": "规模前提"
+    }
+  ],
+  "stats": {
+    "nodes": 252,
+    "edges": 313,
+    "withDeck": 117
+  }
+}

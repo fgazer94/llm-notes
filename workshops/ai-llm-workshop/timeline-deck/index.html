@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1920, initial-scale=1">
+<title>AI / LLM Concept Timeline · 概念年表</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --vw-deep: #002733;
+  --vw-green: #008C82;
+  --vw-neon: #C2FE06;
+  --vw-paper: #FFFFFF;
+  --vw-tint: #F2F7F7;
+  --vw-tint-cyan: #E6F4F3;
+  --vw-border: #CCD3D6;
+  --vw-muted: #4C6870;
+  --font: "Helvetica Neue", "Noto Sans SC", Arial, sans-serif;
+  --header-h: 52px;
+  --footer-h: 44px;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 100%; height: 100%; overflow: hidden;
+  background: #001820;
+  font-family: var(--font);
+  -webkit-font-smoothing: antialiased;
+}
+/* 16:9 全屏舞台（PPT 感） */
+#stage {
+  position: absolute;
+  top: 50%; left: 50%;
+  width: 100vw;
+  height: 56.25vw; /* 16:9 */
+  max-height: 100vh;
+  max-width: 177.78vh;
+  transform: translate(-50%, -50%);
+  background: var(--vw-paper);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 0 80px rgba(0,0,0,.45);
+}
+
+/* ── Header ── */
+.hdr {
+  flex: 0 0 var(--header-h);
+  background: var(--vw-deep);
+  color: var(--vw-paper);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2.5vw;
+  font-size: 11px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.hdr-title { font-weight: 500; font-size: 12px; letter-spacing: .04em; text-transform: none; }
+.hdr-meta { color: rgba(255,255,255,.55); font-size: 10px; }
+
+/* ── Main ── */
+.main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 26% 1fr;
+  min-height: 0;
+}
+
+/* ── Left spine ── */
+.spine {
+  position: relative;
+  background: var(--vw-tint);
+  border-right: 1px solid var(--vw-border);
+  overflow: hidden;
+}
+.spine svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.spine-path-bg {
+  fill: none;
+  stroke: var(--vw-border);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.spine-path-active {
+  fill: none;
+  stroke: var(--vw-green);
+  stroke-width: 3;
+  stroke-linecap: round;
+  transition: stroke-dashoffset .45s ease, opacity .35s ease;
+}
+.spine-nodes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.node {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 12%;
+  transform: translateY(-50%);
+  transition: opacity .35s ease, transform .35s ease;
+  pointer-events: auto;
+  cursor: pointer;
+}
+.node-dot {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  background: var(--vw-border);
+  border: 2px solid var(--vw-paper);
+  flex-shrink: 0;
+  transition: background .35s, box-shadow .35s, transform .35s;
+}
+.node.active .node-dot {
+  width: 14px; height: 14px;
+  background: var(--vw-green);
+  box-shadow: 0 0 0 4px rgba(0,140,130,.22);
+}
+.node-year {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--vw-muted);
+  transition: color .35s, font-weight .35s;
+  white-space: nowrap;
+}
+.node.active .node-year {
+  color: var(--vw-deep);
+  font-weight: 700;
+  font-size: 12px;
+}
+.node-label {
+  font-size: 9px;
+  color: var(--vw-muted);
+  opacity: 0;
+  max-width: 0;
+  overflow: hidden;
+  transition: opacity .35s, max-width .35s;
+}
+.node.active .node-label {
+  opacity: 1;
+  max-width: 120px;
+}
+
+/* ── Right scroll ── */
+.scroll {
+  overflow-y: auto;
+  overflow-x: hidden;
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+  background: var(--vw-paper);
+}
+.scroll::-webkit-scrollbar { width: 4px; }
+.scroll::-webkit-scrollbar-thumb { background: var(--vw-border); border-radius: 2px; }
+
+.epoch {
+  min-height: 100%;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  padding: 4vh 4vw 4vh 3.5vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-bottom: 1px solid var(--vw-border);
+}
+.epoch.cover {
+  background: var(--vw-deep);
+  color: var(--vw-paper);
+  text-align: center;
+  align-items: center;
+}
+.epoch.cover .kicker { color: rgba(255,255,255,.5); }
+.epoch.cover .title-en { color: var(--vw-paper); }
+.epoch.cover .title-zh { color: var(--vw-green); }
+.epoch.cover .hint { color: rgba(255,255,255,.45); margin-top: 3vh; font-size: 13px; }
+.epoch.cover .legend { display: flex; gap: 24px; margin-top: 4vh; font-size: 11px; color: rgba(255,255,255,.6); }
+.epoch.cover .legend span::before {
+  content: '◆'; color: var(--vw-neon); margin-right: 6px;
+}
+
+.kicker {
+  font-size: 11px;
+  color: var(--vw-muted);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  margin-bottom: 1.2vh;
+}
+.kicker .badge {
+  display: inline-block;
+  background: var(--vw-tint-cyan);
+  color: var(--vw-green);
+  padding: 2px 8px;
+  border-radius: 2px;
+  font-weight: 600;
+  margin-right: 8px;
+  letter-spacing: .04em;
+}
+.title-en {
+  font-size: clamp(28px, 3.2vw, 42px);
+  font-weight: 300;
+  color: var(--vw-deep);
+  line-height: 1.15;
+  letter-spacing: -.02em;
+  margin-bottom: .4vh;
+}
+.title-zh {
+  font-size: clamp(16px, 1.6vw, 22px);
+  font-weight: 500;
+  color: var(--vw-green);
+  margin-bottom: 2.5vh;
+}
+.body-zh {
+  font-size: clamp(14px, 1.25vw, 17px);
+  line-height: 1.55;
+  color: var(--vw-deep);
+  max-width: 52em;
+  margin-bottom: 2vh;
+}
+.body-en {
+  font-size: clamp(13px, 1.1vw, 15px);
+  line-height: 1.5;
+  color: var(--vw-muted);
+  max-width: 52em;
+  padding: 1.6vh 1.4vw;
+  background: var(--vw-tint);
+  border-left: 3px solid var(--vw-green);
+  margin-bottom: 2.5vh;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  max-width: 900px;
+  margin-bottom: 2vh;
+}
+.card {
+  background: var(--vw-tint-cyan);
+  border: 1px solid var(--vw-border);
+  padding: 1.2vh 1vw;
+  border-radius: 2px;
+}
+.card-label {
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  color: var(--vw-green);
+  font-weight: 600;
+  margin-bottom: .6vh;
+}
+.card-text {
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--vw-deep);
+}
+.figure {
+  max-width: min(480px, 90%);
+  margin-top: 1vh;
+}
+.figure img {
+  width: 100%;
+  max-height: 22vh;
+  object-fit: contain;
+  border: 1px solid var(--vw-border);
+  border-radius: 2px;
+  background: var(--vw-tint);
+}
+
+/* ── Footer ── */
+.ftr {
+  flex: 0 0 var(--footer-h);
+  background: var(--vw-deep);
+  color: rgba(255,255,255,.55);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2.5vw;
+  font-size: 10px;
+}
+.ftr-progress {
+  color: var(--vw-green);
+  font-weight: 600;
+}
+.ftr-hint kbd {
+  display: inline-block;
+  border: 1px solid rgba(255,255,255,.25);
+  padding: 1px 6px;
+  border-radius: 2px;
+  margin: 0 2px;
+  font-family: inherit;
+}
+
+/* ── Anim ── */
+[data-anim] { opacity: 0; transform: translateY(14px); }
+[data-anim].shown { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  [data-anim] { opacity: 1 !important; transform: none !important; }
+  .scroll { scroll-behavior: auto; }
+}
+.deprecation-banner {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 9999;
+  background: #002733; color: #C2FE06; font-size: 12px; padding: 8px 16px;
+  text-align: center; border-bottom: 1px solid rgba(194,254,6,.35);
+}
+.deprecation-banner a { color: #fff; font-weight: 600; }
+</style>
+</head>
+<body>
+<p class="deprecation-banner" role="status">
+  v0 弧线对照页 · 当前主线请用
+  <a href="prototype-dial-v2.html">prototype-dial-v2.html</a>
+  （表盘滚轮 + 演讲者 <kbd>S</kbd>）
+</p>
+
+<div id="stage">
+  <header class="hdr">
+    <div class="hdr-title">AI / LLM Concept Timeline · 概念年表</div>
+    <div class="hdr-meta">Workshop · VW Visual · Milestone Deck</div>
+  </header>
+
+  <div class="main">
+    <aside class="spine" id="spine">
+      <svg id="spine-svg" preserveAspectRatio="none">
+        <path id="path-bg" class="spine-path-bg"/>
+        <path id="path-active" class="spine-path-active"/>
+      </svg>
+      <div class="spine-nodes" id="spine-nodes"></div>
+    </aside>
+
+    <main class="scroll" id="scroll"></main>
+  </div>
+
+  <footer class="ftr">
+    <span id="ftr-label">Cover</span>
+    <span class="ftr-progress" id="ftr-progress">01 / 18</span>
+    <span class="ftr-hint"><kbd>↑</kbd><kbd>↓</kbd> scroll · <kbd>PgUp</kbd><kbd>PgDn</kbd> epoch</span>
+  </footer>
+</div>
+
+<script type="application/json" id="epochs-data">
+[
+  {"id":"cover","year":"","label":"Start","type":"cover","titleEn":"AI / LLM Concept Timeline","titleZh":"人工智能 · 大语言模型 · 概念年表","zh":"1956—2026 · 17 个里程碑 · 纵览概念出现的时间、背景与解决的问题。","en":"Seventeen milestones from symbolic AI to OpenClaw — when concepts emerged, why, and what problems they solved.","bg":"","problem":"","source":"","img":""},
+  {"id":"1956","year":"1956","label":"AI","type":"milestone","titleEn":"Artificial Intelligence","titleZh":"人工智能 · 学科命名","zh":"Dartmouth 会议首次提出「Artificial Intelligence」——用形式化规则与逻辑探索机器推理，开启符号主义 AI 时代。","en":"The Dartmouth Workshop named the field: formal rules and logic to emulate reasoning — the birth of symbolic AI.","bg":"二战后算力提升；数学家探索「机器能否思考」","problem":"将人类推理形式化并用计算机实现","source":"Dartmouth Summer Research Project on AI (1956)","img":""},
+  {"id":"1976","year":"1976","label":"Expert","type":"milestone","titleEn":"Expert System / MYCIN","titleZh":"专家系统","zh":"把领域专家经验编码为 IF-THEN 规则，在窄域（如医学诊断）实现可解释决策；规则写不完、难维护，为后来机器学习埋下伏笔。","en":"Domain knowledge as explicit IF-THEN rules — auditable but unmaintainable at scale, paving the way for learning from data.","bg":"符号 AI 试图固化专家经验","problem":"窄域可解释决策 vs 规则爆炸","source":"MYCIN / Rule-based Expert Systems (1976)","img":""},
+  {"id":"2012","year":"2012","label":"AlexNet","type":"milestone","titleEn":"Deep Learning / AlexNet","titleZh":"深度学习复兴","zh":"GPU 训练深层 CNN 在 ImageNet 上取得突破，终结手工特征时代，深度学习成为视觉与后续 NLP 的基础。","en":"GPU-trained CNNs on ImageNet ended hand-crafted features — deep learning became the foundation for vision and later NLP.","bg":"ImageNet 大规模标注数据 + GPU 算力","problem":"手工特征触及天花板","source":"ImageNet Classification with Deep CNNs (2012)","img":""},
+  {"id":"2013","year":"2013","label":"Word2Vec","type":"milestone","titleEn":"Word2Vec / Embeddings","titleZh":"词向量 · 表示学习","zh":"词语映射为稠密向量，语义相似度可计算——为 RAG 中的 Embedding 检索奠定直觉基础。","en":"Dense word vectors capture semantic similarity — the intuition behind modern embedding-based retrieval (RAG).","bg":"NLP 需要可计算的语义表示","problem":"one-hot 无法表达词语关系","source":"Efficient Estimation of Word Representations (2013)","img":"../ppt/reference-assets/curated/llm-universe/C3-1-embedding.png"},
+  {"id":"2017","year":"2017","label":"Transformer","type":"milestone","titleEn":"Transformer","titleZh":"Attention Is All You Need","zh":"Self-Attention 取代 RNN，实现并行训练与长程依赖——几乎所有现代 LLM、ViT 与扩散 Transformer 的骨架。","en":"Self-attention replaced RNNs for parallel training and long-range dependencies — the backbone of modern LLMs.","bg":"序列建模需要并行与长上下文","problem":"RNN 慢、长程依赖难","source":"Attention Is All You Need (2017)","img":""},
+  {"id":"2018","year":"2018","label":"BERT/GPT","type":"milestone","titleEn":"BERT & GPT-1","titleZh":"预训练范式 · 理解 vs 生成","zh":"BERT（Encoder）擅长「读懂」；GPT（Decoder）擅长「续写」——预训练 + 微调 / 提示成为主流路线。","en":"BERT (encoder) for understanding; GPT (decoder) for generation — pre-training became the dominant paradigm.","bg":"Transfer learning 在 NLP 成熟","problem":"一任务一模型不可扩展","source":"BERT (2018); Generative Pre-Training (2018)","img":"../ppt/reference-assets/curated/llm-universe/C1-1-GPT_series.png"},
+  {"id":"2020-gpt3","year":"2020","label":"GPT-3","type":"milestone","titleEn":"GPT-3 & Scaling Laws","titleZh":"大语言模型 · 缩放定律","zh":"175B 级模型 + Few-shot In-context Learning：一个 API 多种任务；Scaling Law 给出算力/数据/参数的可预测收益。","en":"GPT-3 and scaling laws: one model, many tasks via in-context learning — power-law gains from compute, data, and parameters.","bg":"算力与数据规模化","problem":"能否继续 scale、企业如何集成","source":"Language Models are Few-Shot Learners (2020); Scaling Laws (2020)","img":"../ppt/reference-assets/curated/llm-universe/C1-1-Scaling_law.png"},
+  {"id":"2020-rag","year":"2020","label":"RAG","type":"milestone","titleEn":"RAG","titleZh":"检索增强生成","zh":"生成前先检索外部知识并 conditioning——解决 LLM 知识截止与幻觉，成为企业价目/制度问答的核心模式。","en":"Retrieve then generate — grounds LLM outputs in external knowledge; core pattern for enterprise document Q&A.","bg":"LLM 不知企业私有文档","problem":"幻觉、知识截止、不可引用","source":"Retrieval-Augmented Generation (Lewis et al., 2020)","img":"../ppt/reference-assets/curated/llm-universe/C1-2-RAG.png"},
+  {"id":"2022-chatgpt","year":"2022","label":"ChatGPT","type":"milestone","titleEn":"RLHF & ChatGPT","titleZh":"对齐 · 消费级破圈","zh":"SFT + RLHF 让模型听指令；ChatGPT 对话产品让「人人可用」——企业评估 LLM 的起点。","en":"SFT + RLHF for instruction following; ChatGPT made LLMs consumer-ready — the enterprise evaluation starting gun.","bg":"基座模型不会听指令","problem":"有用、无害、人人可用","source":"InstructGPT (2022); ChatGPT launch (2022-11)","img":"../ppt/reference-assets/curated/llm-universe/C1-1-ChatGPT.png"},
+  {"id":"2022-react","year":"2022","label":"ReAct","type":"milestone","titleEn":"ReAct","titleZh":"Reason + Act","zh":"Thought → Action → Observation 交替循环，根据工具返回再决策——Agent 工程栈的核心模式。","en":"Interleaved reasoning and tool use (Thought-Action-Observation) — the core loop of LLM agents.","bg":"单次 Chat 无法多步办事","problem":"多步目标 + 工具选择","source":"ReAct (Yao et al., 2022)","img":"../ppt/reference-assets/curated/so-large-lm/agent.png"},
+  {"id":"2023-gpt4","year":"2023","label":"GPT-4/Llama","type":"milestone","titleEn":"GPT-4 & Open Weights","titleZh":"闭源 Frontier + 开源权重","zh":"GPT-4 树立能力标杆；Meta Llama 开源权重浪潮——企业面临 API vs 私有化两条路线。","en":"GPT-4 set the frontier bar; Meta Llama sparked open weights — API vs on-prem became the enterprise fork.","bg":"闭源能力 vs 数据主权","problem":"合规、成本、可控性","source":"GPT-4 Technical Report (2023); LLaMA (2023)","img":"../ppt/reference-assets/curated/so-large-lm/llama-3-arch.png"},
+  {"id":"2023-tools","year":"2023","label":"Tools","type":"milestone","titleEn":"Function Calling","titleZh":"工具调用","zh":"模型输出结构化 JSON 调用外部 API——从「说」到「调系统」（CRM、工单、价目查询）。","en":"Structured tool calls (JSON schema) — from language to systems: CRM, tickets, price books.","bg":"RAG 只读文档，不能写回系统","problem":"LLM 与业务 API 桥接","source":"OpenAI Function Calling API (2023-06)","img":"../ppt/reference-assets/curated/so-large-lm/tool.png"},
+  {"id":"2024-4o","year":"2024","label":"GPT-4o","type":"milestone","titleEn":"GPT-4o · Omni","titleZh":"原生多模态","zh":"文本、视觉、语音统一模型与低延迟实时对话——LLM 从「能写」扩展到「能看能听」。","en":"Unified text, vision, and voice with realtime dialogue — LLMs beyond text generation.","bg":"多模态产品化竞争","problem":"单一文本接口不够","source":"OpenAI GPT-4o (2024-05)","img":""},
+  {"id":"2024-o1","year":"2024","label":"o1","type":"milestone","titleEn":"Reasoning Models / o1","titleZh":"推理模型 · 测试时计算","zh":"内化长链推理（Test-time Compute）——更慢更贵，适合多条件规划与复杂研判；与 ReAct 外挂循环可组合。","en":"Test-time compute for internal chain-of-thought — slower, costlier, better for multi-constraint planning.","bg":"CoT 提示不够稳定","problem":"复杂推理产品化","source":"OpenAI o1 System Card (2024)","img":"../ppt/reference-assets/curated/hands-on-llm/reasoning.png"},
+  {"id":"2024-mcp","year":"2024","label":"MCP","type":"milestone","titleEn":"Model Context Protocol","titleZh":"工具连接标准协议","zh":"LLM 应用与工具/数据源之间的「USB-C」——少 N 套定制适配器；Skills 是能力包，MCP 是连线标准。","en":"A USB-C for tools and data sources — standard plugs instead of N custom integrations; complements Skills.","bg":"每个工具一套集成","problem":"N×M 适配灾难","source":"Anthropic MCP Specification (2024-11)","img":""},
+  {"id":"2025-r1","year":"2025","label":"DeepSeek-R1","type":"milestone","titleEn":"DeepSeek-R1","titleZh":"开源推理链","zh":"RL 训练长推理链 + 开源权重 + 蒸馏到小模型——Thinking 能力可私有化部署与评测。","en":"RL-trained reasoning chains as open weights with distillation — privatizable thinking models.","bg":"o1 闭源；企业需可审计推理","problem":"复杂研判进内网","source":"DeepSeek-R1 Technical Report (2025-01)","img":"../ppt/reference-assets/curated/hands-on-llm/bonus_reasoning2.png"},
+  {"id":"2026-openclaw","year":"2025—26","label":"OpenClaw","type":"milestone","titleEn":"OpenClaw Phenomenon","titleZh":"个人 IM 助理 · 养龙虾","zh":"Gateway + 飞书/微信渠道 + Skills 的个人助理现象——与企业 Harness + MCP 正式集成形成对照。","en":"Personal assistants in IM (Feishu/WeChat) via local Gateway — contrast with enterprise Harness + MCP.","bg":"2025–2026 中文圈 IM Agent 热潮","problem":"个人效率 vs 生产写库","source":"OpenClaw open-source project (2025–2026)","img":"../ppt/reference-assets/curated/openclaw/pixel-lobster.svg"}
+]
+</script>
+
+<script src="assets/motion.min.js"></script>
+<script>
+(function () {
+  const EPOCHS = JSON.parse(document.getElementById('epochs-data').textContent);
+  const scroll = document.getElementById('scroll');
+  const spineNodes = document.getElementById('spine-nodes');
+  const pathBg = document.getElementById('path-bg');
+  const pathActive = document.getElementById('path-active');
+  const ftrLabel = document.getElementById('ftr-label');
+  const ftrProgress = document.getElementById('ftr-progress');
+  let activeIndex = 0;
+
+  /* ── Build epochs ── */
+  EPOCHS.forEach((ep, i) => {
+    if (ep.type === 'cover') {
+      scroll.insertAdjacentHTML('beforeend', `
+        <section class="epoch cover" data-index="${i}" id="epoch-${i}">
+          <div data-anim><p class="kicker">1956 — 2026 · ◆ Milestone Timeline</p></div>
+          <h1 class="title-en" data-anim>${ep.titleEn}</h1>
+          <p class="title-zh" data-anim>${ep.titleZh}</p>
+          <p class="hint" data-anim>Scroll ↓ · 17 milestones · 块对照 中文 / EN</p>
+          <div class="legend" data-anim><span>◆ Milestone</span><span>★ Key</span></div>
+        </section>`);
+      return;
+    }
+    const fig = ep.img ? `<figure class="figure" data-anim><img src="${ep.img}" alt="${ep.titleEn}" loading="lazy"/></figure>` : '';
+    scroll.insertAdjacentHTML('beforeend', `
+      <section class="epoch" data-index="${i}" id="epoch-${i}">
+        <div class="kicker" data-anim><span class="badge">◆</span>${ep.year} · ${ep.label}</div>
+        <h2 class="title-en" data-anim>${ep.titleEn}</h2>
+        <p class="title-zh" data-anim>${ep.titleZh}</p>
+        <p class="body-zh" data-anim>${ep.zh}</p>
+        <p class="body-en" data-anim><strong>EN</strong> · ${ep.en}</p>
+        <div class="cards" data-anim>
+          <div class="card"><div class="card-label">背景</div><div class="card-text">${ep.bg}</div></div>
+          <div class="card"><div class="card-label">解决的问题</div><div class="card-text">${ep.problem}</div></div>
+          <div class="card"><div class="card-label">论文 / 来源</div><div class="card-text">${ep.source}</div></div>
+        </div>
+        ${fig}
+      </section>`);
+  });
+
+  /* ── Spine nodes (skip cover in visual density — still listed) ── */
+  EPOCHS.forEach((ep, i) => {
+    const el = document.createElement('div');
+    el.className = 'node' + (i === 0 ? ' active' : '');
+    el.dataset.index = i;
+    el.innerHTML = `<span class="node-dot"></span><span class="node-year">${ep.year || '·'}</span><span class="node-label">${ep.label || ''}</span>`;
+    el.addEventListener('click', () => scrollToIndex(i));
+    spineNodes.appendChild(el);
+  });
+
+  function layoutSpine() {
+    const h = document.querySelector('.spine').clientHeight;
+    const w = document.querySelector('.spine').clientWidth;
+    const pad = h * 0.06;
+    const cx = w * 0.38;
+    const bulge = w * 0.12;
+    const d = `M ${cx} ${pad} Q ${cx + bulge} ${h * 0.5} ${cx} ${h - pad}`;
+    pathBg.setAttribute('d', d);
+    pathActive.setAttribute('d', d);
+    const len = pathBg.getTotalLength();
+    pathBg.setAttribute('stroke-dasharray', len);
+    pathActive.setAttribute('stroke-dasharray', len);
+    pathActive.setAttribute('stroke-dashoffset', len);
+    pathBg.dataset.len = len;
+
+    const nodes = spineNodes.querySelectorAll('.node');
+    const n = nodes.length;
+    nodes.forEach((node, i) => {
+      const t = n > 1 ? i / (n - 1) : 0.5;
+      const pt = pathBg.getPointAtLength(t * len);
+      node.style.top = `${(pt.y / h) * 100}%`;
+      node.style.paddingLeft = `${((pt.x + 16) / w) * 100}%`;
+    });
+    updateSpineActive(activeIndex);
+  }
+
+  function updateSpineActive(idx) {
+    activeIndex = idx;
+    const nodes = spineNodes.querySelectorAll('.node');
+    nodes.forEach((node, i) => {
+      const dist = Math.abs(i - idx);
+      let op = 1;
+      if (dist === 0) op = 1;
+      else if (dist === 1) op = 0.55;
+      else if (dist === 2) op = 0.3;
+      else op = 0.12;
+      node.style.opacity = op;
+      node.classList.toggle('active', i === idx);
+    });
+    const len = +pathBg.dataset.len || pathBg.getTotalLength();
+    const t = nodes.length > 1 ? idx / (nodes.length - 1) : 0;
+    const showLen = t * len;
+    pathActive.setAttribute('stroke-dashoffset', len - showLen);
+
+    const ep = EPOCHS[idx];
+    ftrLabel.textContent = ep.titleEn || ep.label;
+    ftrProgress.textContent = `${String(idx + 1).padStart(2, '0')} / ${String(EPOCHS.length).padStart(2, '0')}`;
+  }
+
+  function scrollToIndex(i) {
+    const el = document.getElementById('epoch-' + i);
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  /* ── IntersectionObserver ── */
+  const sections = scroll.querySelectorAll('.epoch');
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting && entry.intersectionRatio >= 0.45) {
+        const idx = +entry.target.dataset.index;
+        updateSpineActive(idx);
+        animateEpoch(entry.target);
+      }
+    });
+  }, { root: scroll, threshold: [0.45, 0.6] });
+  sections.forEach(s => io.observe(s));
+
+  function animateEpoch(section) {
+    if (section.dataset.animated) return;
+    section.dataset.animated = '1';
+    const els = section.querySelectorAll('[data-anim]');
+    if (window.Motion && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      els.forEach((el, i) => {
+        Motion.animate(el, { opacity: [0, 1], y: [14, 0] }, { delay: i * 0.07, duration: 0.45, easing: [.22, 1, .36, 1] });
+      });
+    } else {
+      els.forEach(el => el.classList.add('shown'));
+    }
+  }
+
+  /* ── Keyboard ── */
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowDown' || e.key === 'PageDown' || e.key === ' ') {
+      e.preventDefault();
+      scrollToIndex(Math.min(activeIndex + 1, EPOCHS.length - 1));
+    } else if (e.key === 'ArrowUp' || e.key === 'PageUp') {
+      e.preventDefault();
+      scrollToIndex(Math.max(activeIndex - 1, 0));
+    }
+  });
+
+  window.addEventListener('resize', layoutSpine);
+  layoutSpine();
+  animateEpoch(sections[0]);
+})();
+</script>
+</body>
+</html>

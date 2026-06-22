@@ -1,0 +1,357 @@
+# Workshop 主页主线 · 概念节点（手工真源）
+# 英文 label 必填；中文仅 labelZh，不单独建节点
+
+version: 1
+scope: storyline-main
+nodes:
+  # --- P0–P3 前史铺垫（STORYLINE §6）---
+  - id: business-digitalization
+    label: Business Digitalization
+    labelZh: 业务计算机化
+    era: part-0
+    firstSeenYm: "1990.00"
+    tier: ref
+    storyline: P0
+    summary: CRM/ERP/邮件里已有数据，人仍在系统间搬运。
+
+  - id: expert-system
+    label: Expert System
+    labelZh: 专家系统
+    era: part-0
+    firstSeenYm: "1976.00"
+    tier: core
+    storyline: P1
+    deckId: "1976"
+    summary: IF-THEN 可解释；规则写不完 → ML。
+
+  - id: rule-engine
+    label: Rule Engine
+    labelZh: 规则引擎
+    era: part-0
+    firstSeenYm: "1985.00"
+    tier: key
+    storyline: P1
+    deckId: rule-engine
+    summary: DMN/BRM；与 LLM 并存，改费率仍走规则+Harness。
+
+  - id: machine-learning
+    label: Machine Learning
+    labelZh: 统计机器学习
+    era: part-0
+    firstSeenYm: "1995.00"
+    tier: key
+    storyline: P2
+    deckId: machine-learning
+    summary: 一任务一模型烟囱；逼出通用语言核心。
+
+  - id: web-search
+    label: Web Search
+    labelZh: 搜索排序
+    era: part-0
+    firstSeenYm: "1998.00"
+    tier: key
+    storyline: P2
+    deckId: web-search
+    summary: 第一批「用户觉得聪明」的后台 AI。
+
+  - id: deep-learning
+    label: Deep Learning
+    labelZh: 深度学习
+    era: part-1
+    firstSeenYm: "2012.00"
+    tier: key
+    storyline: P3
+    deckId: "2012"
+    summary: 表示学习突破；一句带过，为 Embedding/RAG 铺垫。
+
+  - id: embedding
+    label: Embedding
+    labelZh: 向量表示
+    era: part-1
+    firstSeenYm: "2013.00"
+    tier: key
+    storyline: P3
+    deckId: word2vec
+    summary: 语义相似检索地基；索引与提问须同一模型。
+
+  # --- L1–L16 LLM 主线（STORYLINE §7）---
+  - id: transformer
+    label: Transformer
+    labelZh: 注意力架构
+    era: part-2
+    firstSeenYm: "2017.06"
+    tier: core
+    storyline: L1
+    deckId: "2017"
+    summary: 一个语言核心；BERT 读懂 / GPT 续写。
+
+  - id: scaling-laws
+    label: Scaling Laws
+    labelZh: 缩放定律
+    era: part-2
+    firstSeenYm: "2020.01"
+    tier: key
+    storyline: L1
+    deckId: "2020-scaling"
+    summary: 规模带来可预测能力提升。
+
+  - id: gpt-3
+    label: GPT-3
+    labelZh: 大模型规模化
+    era: part-2
+    firstSeenYm: "2020.05"
+    tier: core
+    storyline: L2
+    deckId: "2020-gpt3"
+    summary: 一个 API 多种任务；In-context / Few-shot。
+
+  - id: in-context-learning
+    label: In-Context Learning
+    labelZh: 上下文学习
+    era: part-2
+    firstSeenYm: "2020.05"
+    tier: sub
+    storyline: L2
+    summary: Prompt 内给例子，不改权重。
+
+  - id: open-weights
+    label: Open Weights
+    labelZh: 开源权重
+    era: part-2
+    firstSeenYm: "2023.00"
+    tier: key
+    storyline: L2
+    summary: Llama/Qwen/DeepSeek；多数企业先买 API。
+
+  - id: sft
+    label: SFT
+    labelZh: 监督微调
+    era: part-2
+    firstSeenYm: "2022.00"
+    tier: key
+    storyline: L3
+    summary: 听指令、守格式。
+
+  - id: rlhf
+    label: RLHF
+    labelZh: 人类反馈强化学习
+    era: part-2
+    firstSeenYm: "2022.00"
+    tier: key
+    storyline: L3
+    summary: 对齐偏好；与 DPO 并列路线。
+
+  - id: chatgpt
+    label: ChatGPT
+    labelZh: 对话式产品破圈
+    era: part-3
+    firstSeenYm: "2022.11"
+    tier: core
+    storyline: L3
+    deckId: "2022-chatgpt"
+    summary: 对齐模型 + 产品化；组织从可选变必选。
+
+  - id: token
+    label: Token
+    labelZh: 词元与计费
+    era: part-3
+    firstSeenYm: "2022.00"
+    tier: key
+    storyline: L4
+    summary: 计价、上下文上限、中文成本。
+
+  - id: context-window
+    label: Context Window
+    labelZh: 上下文窗口
+    era: part-3
+    firstSeenYm: "2022.00"
+    tier: key
+    storyline: L4
+    summary: 价目+邮件+工具返回共享预算。
+
+  - id: prompt-engineering
+    label: Prompt Engineering
+    labelZh: 提示工程
+    era: part-3
+    firstSeenYm: "2022.00"
+    tier: key
+    storyline: L4
+    summary: 角色/任务/约束/示例/输出格式。
+
+  - id: hallucination
+    label: Hallucination
+    labelZh: 幻觉
+    era: part-3
+    firstSeenYm: "2022.00"
+    tier: key
+    storyline: L5
+    summary: 知识截止、无引用不可审计。
+
+  - id: rag
+    label: RAG
+    labelZh: 检索增强生成
+    era: part-3
+    firstSeenYm: "2020.00"
+    tier: core
+    storyline: L7
+    deckId: "2020-rag"
+    summary: 先检索再答；制度价目不在训练语料。
+
+  - id: chunking
+    label: Chunking
+    labelZh: 文档分块
+    era: part-3
+    firstSeenYm: "2022.00"
+    tier: sub
+    storyline: L7
+    summary: 切片策略影响召回质量。
+
+  - id: hybrid-search
+    label: Hybrid Search
+    labelZh: 混合检索
+    era: part-3
+    firstSeenYm: "2022.00"
+    tier: sub
+    storyline: L7
+    summary: BM25 + 向量召回。
+
+  - id: rerank
+    label: Rerank
+    labelZh: 重排序
+    era: part-3
+    firstSeenYm: "2022.00"
+    tier: sub
+    storyline: L7
+    summary: 召回≠答对；Cross-encoder 精排。
+
+  - id: citation-grounding
+    label: Citation Grounding
+    labelZh: 引用与有据
+    era: part-3
+    firstSeenYm: "2022.00"
+    tier: key
+    storyline: L7
+    summary: 生成必须附章节引用。
+
+  - id: function-calling
+    label: Function Calling
+    labelZh: 工具调用
+    era: part-3
+    firstSeenYm: "2023.00"
+    tier: core
+    storyline: L9
+    deckId: "2023-tools"
+    summary: JSON schema 调 CRM/价目 API。
+
+  - id: agent
+    label: Agent
+    labelZh: 智能体
+    era: part-3
+    firstSeenYm: "2023.00"
+    tier: core
+    storyline: L10
+    summary: 多步循环 + 记忆/working state。
+
+  - id: react
+    label: ReAct
+    labelZh: 推理与行动交替
+    era: part-3
+    firstSeenYm: "2022.00"
+    tier: core
+    storyline: L10
+    deckId: "2022-react"
+    summary: Reason → Act → Observation 循环。
+
+  - id: test-time-compute
+    label: Test-time Compute
+    labelZh: 测试时计算
+    era: part-4
+    firstSeenYm: "2024.00"
+    tier: key
+    storyline: L11
+    summary: 先想再答；更慢更贵。
+
+  - id: openai-o1
+    label: OpenAI o1
+    labelZh: 推理系列模型
+    era: part-4
+    firstSeenYm: "2024.00"
+    tier: key
+    storyline: L11
+    deckId: "2024-o1"
+    summary: 多条件规划；非默认全场景。
+
+  - id: deepseek-r1
+    label: DeepSeek R1
+    labelZh: 开源推理模型
+    era: part-4
+    firstSeenYm: "2025.01"
+    tier: key
+    storyline: L11
+    deckId: "2025-r1"
+    summary: 可私有化；与 ReAct 外挂可组合。
+
+  - id: skills
+    label: Skills
+    labelZh: 能力包
+    era: part-4
+    firstSeenYm: "2024.00"
+    tier: key
+    storyline: L12
+    summary: 可复用 schema+逻辑；比长 Prompt 稳。
+
+  - id: context-engineering
+    label: Context Engineering
+    labelZh: 上下文工程
+    era: part-4
+    firstSeenYm: "2024.00"
+    tier: key
+    storyline: L13
+    summary: 编排 RAG+工具+记忆+输出协议。
+
+  - id: harness
+    label: Harness
+    labelZh: 运行外壳
+    era: part-4
+    firstSeenYm: "2024.00"
+    tier: core
+    storyline: L14
+    summary: 权限、HITL、trace、熔断、评测。
+
+  - id: human-in-the-loop
+    label: Human-in-the-Loop
+    labelZh: 人在回路
+    era: part-4
+    firstSeenYm: "2024.00"
+    tier: sub
+    storyline: L14
+    summary: 改价须审批；草拟≠自动通过。
+
+  - id: mcp
+    label: MCP
+    labelZh: 模型上下文协议
+    era: part-4
+    firstSeenYm: "2024.00"
+    tier: core
+    storyline: L15
+    deckId: "2024-mcp"
+    summary: Agent 与工具/数据源标准插头。
+
+  - id: openclaw
+    label: OpenClaw
+    labelZh: 渠道个人助理现象
+    era: part-4
+    firstSeenYm: "2026.00"
+    tier: key
+    storyline: L16
+    deckId: "2026-openclaw"
+    summary: 飞书/微信 Gateway；正式写 CRM 仍 Harness+MCP。
+
+  - id: l3-deployment-tiers
+    label: L3 Deployment Tiers
+    labelZh: L1/L2/L3 落地分层
+    era: part-4
+    firstSeenYm: "2024.00"
+    tier: key
+    storyline: L16
+    summary: 个人效率 vs 部门 PoC vs 生产流程。

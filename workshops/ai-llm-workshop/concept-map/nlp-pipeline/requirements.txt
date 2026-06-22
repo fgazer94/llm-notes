@@ -1,0 +1,6 @@
+# Optional (pipeline runs on stdlib only; install for richer NLP later)
+# pip install -r requirements.txt
+scikit-learn>=1.3
+yake>=0.4.8
+beautifulsoup4>=4.12
+requests>=2.31

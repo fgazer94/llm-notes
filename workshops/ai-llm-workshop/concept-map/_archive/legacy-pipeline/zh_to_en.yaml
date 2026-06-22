@@ -1,0 +1,110 @@
+# Chinese concept labels → English keyword (graph `label` / `displayLabel`)
+# 同一事物：英文在此、中文进 labelZh，不拆成两个节点
+
+特征工程: Feature Engineering
+搜索排序: Learning to Rank
+GPU 训练: GPU Training
+训练: Training
+生成链（简）: Generation Pipeline (brief)
+对话产品化: Chat Productization
+Agent 热潮: Agent Boom
+规划器+执行器: Plan-and-Execute
+自我批判重试: Reflexion
+token 预算: Token Budget
+中国大模型元年: China LLM Wave (2023)
+中国文生图: China Text-to-Image Wave
+安全与治理: Safety and Governance
+推理基础设施: Inference Infrastructure
+幻觉: Hallucination
+开源权重: Open Weights
+开源: Open Source
+主数据: Master Data
+企业版: Enterprise Edition
+企业选型: Enterprise Vendor Selection
+何时用: When to Use
+元器: Tencent Yuanqi
+千帆: Baidu Qianfan
+百炼: Alibaba Bailian
+全参微调: Full Fine-Tuning
+删除同步: Deletion Sync
+双塔: Dual-Tower Embedding
+合规: Compliance
+多模态: Multimodal
+安全护栏: Safety Guardrails
+延迟: Latency
+成本: Cost
+成本归因: Cost Attribution
+扫描件: Scanned Documents
+按标题: Heading-based Chunking
+推荐: Recommendation
+插件: Plugins
+操作语义: Operational Semantics
+数据产品 语境: OSL Data Product Context
+数据编织: Data Fabric
+文心: Ernie (Wenxin)
+文档向量: Document Vectors
+文档质量: Document Quality
+本地跑开源权重: Local Open-Weight Inference
+朴素: Naive RAG
+机器学习: Machine Learning
+权限过滤: Permission Filtering
+测试时计算: Test-time Compute
+深度学习: Deep Learning
+湖仓: Lakehouse
+百度千帆: Baidu Qianfan
+腾讯元器: Tencent Yuanqi
+知识截止: Knowledge Cutoff
+私有化部署: Private Deployment
+等保: MLPS Compliance
+索引刷新: Index Refresh
+红队: Red Teaming
+结构化对象关系: Structured Object Relations
+自信错误: Confident Errors
+蒸馏: Distillation
+行业监管: Industry Regulation
+表格: Tables (in RAG)
+规则引擎: Rule Engine
+计费: Billing
+语义切: Semantic Chunking
+豆包: Doubao
+越狱: Jailbreak
+越狱测试: Jailbreak Testing
+通义: Qwen (Tongyi)
+重嵌入: Re-embedding
+量化: Quantization
+钉钉: DingTalk
+长上下文: Long Context
+预训练: Pre-training
+领域微调: Domain Fine-Tuning
+飞书: Feishu
+高级: Advanced RAG
+黄金集: Golden Eval Set
+L3 落地分层: L3 Deployment Tiers
+o3 推理系列: OpenAI o3 Reasoning Series
+闭源 API: Closed API
+开源权重 vs 闭源 API: Open vs Closed API
+评测 RAGAS: RAGAS Evaluation
+RL 蒸馏链: RL Distillation Chain
+SGLang 推理服务: SGLang Inference Serving
+Assistant 消息: System User Assistant Messages
+CRM 对象模型: CRM Object Model
+CSV/数据库 Text-to-SQL: CSV Database Text-to-SQL
+JSON Schema 工具描述: JSON Schema Tool Description
+Kimi 长上下文: Kimi Long Context
+LangSmith 观测: LangSmith Observability
+Make + AI 节点: Make plus AI Nodes
+Marco-o1 等开源推理: Marco-o1 Open Reasoning
+OpenClaw 本地 Gateway: OpenClaw Local Gateway
+PII/脱敏: PII Redaction
+Qwen 通义: Qwen Tongyi
+知识图谱 KG: Knowledge Graph
+量化 INT8: Quantization INT8
+企业微信 智能助手: WeCom Smart Assistant
+微信渠道: WeChat Channel
+Manus 等通用 Agent 产品: Manus-style General Agents
+Llama 4、Qwen3、GLM-4.5 等: Llama 4 Qwen3 GLM-4.5 Family
+Coze / 扣子: Coze
+幻觉 Hallucination: Hallucination
+测试时计算 Test-time compute: Test-time Compute
+Agent 热潮: Agent Boom
+token 预算: Token Budget

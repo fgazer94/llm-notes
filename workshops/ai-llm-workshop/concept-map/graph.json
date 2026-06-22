@@ -1,0 +1,3898 @@
+{
+  "version": 3,
+  "source": "graph.json",
+  "labelPolicy": "en-primary: label/displayLabel=English; labelZh=Chinese",
+  "description": "Storyline + Appendix D + key-noun coverage + orgs",
+  "nodes": [
+    {
+      "id": "1956",
+      "label": "Artificial Intelligence",
+      "labelZh": "人工智能 · 学科命名",
+      "displayLabel": "Artificial Intelligence",
+      "era": "part-0",
+      "firstSeenYm": "1956.08",
+      "tier": "core",
+      "appendixD": true,
+      "summary": "Symbolic AI is born: explicit rules and logic, not learning from data—yet.",
+      "firstSeen": 1956.6666666666667,
+      "deckId": "artificial-intelligence",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "artificial-intelligence",
+        "deckIndex": 1,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "1976",
+      "label": "Expert System",
+      "labelZh": "专家系统",
+      "displayLabel": "Expert System",
+      "era": "part-0",
+      "firstSeenYm": "1976.00",
+      "tier": "core",
+      "appendixD": true,
+      "summary": "Codify expert therapy as IF-THEN rules—every decision auditable until the rule base explodes (AI winter).",
+      "firstSeen": 1976.0
+    },
+    {
+      "id": "expert-system",
+      "label": "Expert System",
+      "labelZh": "专家系统",
+      "era": "part-0",
+      "firstSeenYm": "1976.00",
+      "tier": "core",
+      "storyline": "P1",
+      "summary": "IF-THEN 可解释；规则写不完 → ML。",
+      "displayLabel": "Expert System",
+      "firstSeen": 1976.0,
+      "deckId": "expert-system",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "expert-system",
+        "deckIndex": 3,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "rule-engine",
+      "label": "Rule Engine",
+      "labelZh": "规则引擎",
+      "era": "part-0",
+      "firstSeenYm": "1985.00",
+      "tier": "key",
+      "storyline": "P1",
+      "summary": "DMN/BRM；与 LLM 并存，改费率仍走规则+Harness。",
+      "displayLabel": "Rule Engine",
+      "firstSeen": 1985.0
+    },
+    {
+      "id": "machine-learning",
+      "label": "Machine Learning",
+      "labelZh": "统计机器学习",
+      "era": "part-0",
+      "firstSeenYm": "1995.00",
+      "tier": "key",
+      "storyline": "P2",
+      "summary": "一任务一模型烟囱；逼出通用语言核心。",
+      "displayLabel": "Machine Learning",
+      "firstSeen": 1995.0,
+      "deckId": "machine-learning",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "machine-learning",
+        "deckIndex": 5,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "deep-learning",
+      "label": "Deep Learning",
+      "labelZh": "深度学习",
+      "era": "part-1",
+      "firstSeenYm": "2012.00",
+      "tier": "key",
+      "storyline": "P3",
+      "summary": "表示学习突破；一句带过，为 Embedding/RAG 铺垫。",
+      "displayLabel": "Deep Learning",
+      "firstSeen": 2012.0
+    },
+    {
+      "id": "2012",
+      "label": "Deep Learning",
+      "labelZh": "深度学习复兴",
+      "displayLabel": "Deep Learning",
+      "era": "part-1",
+      "firstSeenYm": "2012.09",
+      "tier": "core",
+      "appendixD": true,
+      "summary": "Deep CNNs on ImageNet ended the hand-feature era—and made GPU scale a competitive moat.",
+      "firstSeen": 2012.75,
+      "deckId": "deep-learning",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "deep-learning",
+        "deckIndex": 12,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "embedding",
+      "label": "Embedding",
+      "labelZh": "向量表示",
+      "era": "part-1",
+      "firstSeenYm": "2013.00",
+      "tier": "key",
+      "storyline": "P3",
+      "summary": "语义相似检索地基；索引与提问须同一模型。",
+      "displayLabel": "Embedding",
+      "firstSeen": 2013.0
+    },
+    {
+      "id": "2013",
+      "label": "Word Embeddings",
+      "labelZh": "词向量",
+      "displayLabel": "Word Embeddings",
+      "era": "part-1",
+      "firstSeenYm": "2013.01",
+      "tier": "core",
+      "appendixD": true,
+      "summary": "Dense word vectors capture analogy and similarity—the intuition behind embedding retrieval in RAG.",
+      "firstSeen": 2013.0833333333333,
+      "deckId": "word2vec",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "word2vec",
+        "deckIndex": 14,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "2015",
+      "label": "Knowledge Distillation",
+      "labelZh": "知识蒸馏",
+      "displayLabel": "Knowledge Distillation",
+      "era": "part-1",
+      "firstSeenYm": "2015.00",
+      "tier": "core",
+      "appendixD": true,
+      "summary": "Distillation compresses a teacher's softened outputs into a student—capacity transfer, not just smaller weights.",
+      "firstSeen": 2015.0,
+      "deckId": "knowledge-distillation",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "knowledge-distillation",
+        "deckIndex": 18,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "2017",
+      "label": "Transformer",
+      "labelZh": "Transformer",
+      "displayLabel": "Transformer",
+      "era": "part-2",
+      "firstSeenYm": "2017.06",
+      "tier": "core",
+      "appendixD": true,
+      "summary": "Self-attention replaced RNNs—parallel training and long-range dependencies; backbone of modern LLMs, ViT, and diffusion Transformers.",
+      "firstSeen": 2017.5
+    },
+    {
+      "id": "transformer",
+      "label": "Transformer",
+      "labelZh": "注意力架构",
+      "era": "part-2",
+      "firstSeenYm": "2017.06",
+      "tier": "core",
+      "storyline": "L1",
+      "summary": "一个语言核心；BERT 读懂 / GPT 续写。",
+      "displayLabel": "Transformer",
+      "firstSeen": 2017.5,
+      "deckId": "transformer",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "transformer",
+        "deckIndex": 21,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "rag",
+      "label": "RAG",
+      "labelZh": "检索增强生成",
+      "era": "part-3",
+      "firstSeenYm": "2020.00",
+      "tier": "core",
+      "storyline": "L7",
+      "summary": "先检索再答；制度价目不在训练语料。",
+      "displayLabel": "RAG",
+      "firstSeen": 2020.0,
+      "deckId": "rag",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "rag",
+        "deckIndex": 31,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "2020-scaling",
+      "label": "Scaling Laws",
+      "labelZh": "缩放定律",
+      "displayLabel": "Scaling Laws",
+      "era": "part-2",
+      "firstSeenYm": "2020.01",
+      "tier": "core",
+      "appendixD": true,
+      "summary": "Scaling laws predict LM loss from parameters, data, and compute—fueling 'bigger generally helps' investment (later refined by Chinchilla).",
+      "firstSeen": 2020.0833333333333
+    },
+    {
+      "id": "scaling-laws",
+      "label": "Scaling Laws",
+      "labelZh": "缩放定律",
+      "era": "part-2",
+      "firstSeenYm": "2020.01",
+      "tier": "key",
+      "storyline": "L1",
+      "summary": "规模带来可预测能力提升。",
+      "displayLabel": "Scaling Laws",
+      "firstSeen": 2020.0833333333333,
+      "deckId": "scaling-laws",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "scaling-laws",
+        "deckIndex": 29,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "llm",
+      "label": "LLM",
+      "labelZh": "大语言模型",
+      "displayLabel": "LLM",
+      "era": "part-2",
+      "firstSeenYm": "2020.04",
+      "tier": "core",
+      "appendixD": true,
+      "storyline": "L2",
+      "summary": "LLM = Transformer + large pre-training + general interface; GPT-3 is the inflection instance.",
+      "firstSeen": 2020.3333333333333,
+      "deckId": "llm",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "llm",
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "2020-gpt3",
+      "label": "GPT-3",
+      "labelZh": "GPT-3 规模化破圈",
+      "displayLabel": "GPT-3",
+      "era": "part-2",
+      "firstSeenYm": "2020.05",
+      "tier": "core",
+      "appendixD": true,
+      "summary": "GPT-3 showed few-shot in-context learning at scale—'one model, many tasks' via API became an industry template.",
+      "firstSeen": 2020.4166666666667
+    },
+    {
+      "id": "gpt-3",
+      "label": "GPT-3",
+      "labelZh": "大模型规模化",
+      "era": "part-2",
+      "firstSeenYm": "2020.05",
+      "tier": "core",
+      "storyline": "L2",
+      "summary": "一个 API 多种任务；In-context / Few-shot。",
+      "displayLabel": "GPT-3",
+      "firstSeen": 2020.4166666666667,
+      "deckId": "gpt-3",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "gpt-3",
+        "deckIndex": 30,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "in-context-learning",
+      "label": "In-Context Learning",
+      "labelZh": "上下文学习",
+      "era": "part-2",
+      "firstSeenYm": "2020.05",
+      "tier": "sub",
+      "storyline": "L2",
+      "summary": "Prompt 内给例子，不改权重。",
+      "displayLabel": "In-Context Learning",
+      "firstSeen": 2020.4166666666667
+    },
+    {
+      "id": "2020-rag",
+      "label": "RAG",
+      "labelZh": "检索增强生成",
+      "displayLabel": "RAG",
+      "era": "part-2",
+      "firstSeenYm": "2020.10",
+      "tier": "core",
+      "appendixD": true,
+      "summary": "Retrieve then generate—ground outputs in external knowledge to fight hallucination and knowledge cutoff.",
+      "firstSeen": 2020.8333333333333
+    },
+    {
+      "id": "2021-clip",
+      "label": "CLIP",
+      "labelZh": "图文统一嵌入",
+      "displayLabel": "CLIP",
+      "era": "part-2",
+      "firstSeenYm": "2021.01",
+      "tier": "core",
+      "appendixD": true,
+      "summary": "CLIP aligns image and text in one embedding space—the bedrock for multimodal LLMs and Stable Diffusion prompts.",
+      "firstSeen": 2021.0833333333333,
+      "deckId": "clip",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "clip",
+        "deckIndex": 34,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "chunking",
+      "label": "Chunking",
+      "labelZh": "文档分块",
+      "era": "part-3",
+      "firstSeenYm": "2022.00",
+      "tier": "sub",
+      "storyline": "L7",
+      "summary": "切片策略影响召回质量。",
+      "displayLabel": "Chunking",
+      "firstSeen": 2022.0
+    },
+    {
+      "id": "citation-grounding",
+      "label": "Citation Grounding",
+      "labelZh": "引用与有据",
+      "era": "part-3",
+      "firstSeenYm": "2022.00",
+      "tier": "key",
+      "storyline": "L7",
+      "summary": "生成必须附章节引用。",
+      "displayLabel": "Citation Grounding",
+      "firstSeen": 2022.0
+    },
+    {
+      "id": "context-window",
+      "label": "Context Window",
+      "labelZh": "上下文窗口",
+      "era": "part-3",
+      "firstSeenYm": "2022.00",
+      "tier": "key",
+      "storyline": "L4",
+      "summary": "价目+邮件+工具返回共享预算。",
+      "displayLabel": "Context Window",
+      "firstSeen": 2022.0
+    },
+    {
+      "id": "hallucination",
+      "label": "Hallucination",
+      "labelZh": "幻觉",
+      "era": "part-3",
+      "firstSeenYm": "2022.00",
+      "tier": "key",
+      "storyline": "L5",
+      "summary": "知识截止、无引用不可审计。",
+      "displayLabel": "Hallucination",
+      "firstSeen": 2022.0,
+      "deckId": "幻觉-hallucination",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "幻觉-hallucination",
+        "deckIndex": 55,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "hybrid-search",
+      "label": "Hybrid Search",
+      "labelZh": "混合检索",
+      "era": "part-3",
+      "firstSeenYm": "2022.00",
+      "tier": "sub",
+      "storyline": "L7",
+      "summary": "BM25 + 向量召回。",
+      "displayLabel": "Hybrid Search",
+      "firstSeen": 2022.0
+    },
+    {
+      "id": "prompt-engineering",
+      "label": "Prompt Engineering",
+      "labelZh": "提示工程",
+      "era": "part-3",
+      "firstSeenYm": "2023.00",
+      "tier": "key",
+      "storyline": "L4",
+      "summary": "清晰具体 · 上下文 · 格式/示例 · 迭代 refine。",
+      "displayLabel": "Prompt Engineering",
+      "firstSeen": 2023.0,
+      "deckId": "prompt-engineering",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "prompt-engineering",
+        "deckIndex": 51,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "react",
+      "label": "ReAct",
+      "labelZh": "推理与行动交替",
+      "era": "part-3",
+      "firstSeenYm": "2022.00",
+      "tier": "core",
+      "storyline": "L10",
+      "summary": "Reason → Act → Observation 循环。",
+      "displayLabel": "ReAct",
+      "firstSeen": 2022.0,
+      "deckId": "react",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "react",
+        "deckIndex": 43,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "rerank",
+      "label": "Rerank",
+      "labelZh": "重排序",
+      "era": "part-3",
+      "firstSeenYm": "2022.00",
+      "tier": "sub",
+      "storyline": "L7",
+      "summary": "召回≠答对；Cross-encoder 精排。",
+      "displayLabel": "Rerank",
+      "firstSeen": 2022.0
+    },
+    {
+      "id": "rlhf",
+      "label": "RLHF",
+      "labelZh": "人类反馈强化学习",
+      "era": "part-2",
+      "firstSeenYm": "2022.00",
+      "tier": "key",
+      "storyline": "L3",
+      "summary": "对齐偏好；与 DPO、Constitutional AI 并列路线。",
+      "displayLabel": "RLHF",
+      "firstSeen": 2022.0,
+      "deckId": "rlhf",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "rlhf",
+        "deckIndex": 38,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "sft",
+      "label": "SFT",
+      "labelZh": "监督微调",
+      "era": "part-2",
+      "firstSeenYm": "2022.00",
+      "tier": "key",
+      "storyline": "L3",
+      "summary": "听指令、守格式。",
+      "displayLabel": "SFT",
+      "firstSeen": 2022.0
+    },
+    {
+      "id": "token",
+      "label": "Token",
+      "labelZh": "词元与计费",
+      "era": "part-3",
+      "firstSeenYm": "2022.00",
+      "tier": "key",
+      "storyline": "L4",
+      "summary": "计价、上下文上限、中文成本。",
+      "displayLabel": "Token",
+      "firstSeen": 2022.0
+    },
+    {
+      "id": "2022-cot",
+      "label": "Chain-of-Thought",
+      "labelZh": "思维链",
+      "displayLabel": "Chain-of-Thought",
+      "era": "part-3",
+      "firstSeenYm": "2022.01",
+      "tier": "core",
+      "appendixD": true,
+      "summary": "Chain-of-thought prompting surfaces intermediate steps—boosting math and logic before models internalize thinking (o1/R1).",
+      "firstSeen": 2022.0833333333333
+    },
+    {
+      "id": "2022-sd",
+      "label": "Stable Diffusion",
+      "labelZh": "开源文生图",
+      "displayLabel": "Stable Diffusion",
+      "era": "part-3",
+      "firstSeenYm": "2022.08",
+      "tier": "core",
+      "appendixD": true,
+      "summary": "Latent diffusion with CLIP text conditioning—open, local, fine-tunable image generation at scale.",
+      "firstSeen": 2022.6666666666667,
+      "deckId": "stable-diffusion",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "stable-diffusion",
+        "deckIndex": 41,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "2022-react",
+      "label": "ReAct",
+      "labelZh": "Reason + Act",
+      "displayLabel": "ReAct",
+      "era": "part-3",
+      "firstSeenYm": "2022.10",
+      "tier": "core",
+      "appendixD": true,
+      "summary": "TAO loop; LLM+Tools→MCP/local code; Function Calling 前置。",
+      "firstSeen": 2022.8333333333333
+    },
+    {
+      "id": "2022-chatgpt",
+      "label": "ChatGPT",
+      "labelZh": "消费破圈 · 现代段起点",
+      "displayLabel": "ChatGPT",
+      "era": "part-3",
+      "firstSeenYm": "2022.11",
+      "tier": "core",
+      "appendixD": true,
+      "summary": "产品时刻：Chat UI + 免费试用 → 消费破圈；对齐见 RLHF 页。",
+      "firstSeen": 2022.9166666666667
+    },
+    {
+      "id": "chatgpt",
+      "label": "ChatGPT",
+      "labelZh": "对话式产品破圈",
+      "era": "part-3",
+      "firstSeenYm": "2022.11",
+      "tier": "core",
+      "storyline": "L3",
+      "summary": "对齐模型 + 产品化；组织从可选变必选。",
+      "displayLabel": "ChatGPT",
+      "firstSeen": 2022.9166666666667,
+      "deckId": "chatgpt",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "chatgpt",
+        "deckIndex": 44,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "agent",
+      "label": "Agent",
+      "labelZh": "智能体",
+      "era": "part-3",
+      "firstSeenYm": "2023.00",
+      "tier": "core",
+      "storyline": "L10",
+      "summary": "多步循环 + 记忆/working state。",
+      "displayLabel": "Agent",
+      "firstSeen": 2023.0
+    },
+    {
+      "id": "function-calling",
+      "label": "Function Calling",
+      "labelZh": "工具调用",
+      "era": "part-3",
+      "firstSeenYm": "2023.00",
+      "tier": "core",
+      "storyline": "L9",
+      "summary": "JSON schema 调 CRM/价目 API。",
+      "displayLabel": "Function Calling",
+      "firstSeen": 2023.0,
+      "deckId": "function-calling",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "function-calling",
+        "deckIndex": 58,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "open-weights",
+      "label": "Open Weights",
+      "labelZh": "开源权重",
+      "era": "part-2",
+      "firstSeenYm": "2023.00",
+      "tier": "key",
+      "storyline": "L2",
+      "summary": "Llama/Qwen/DeepSeek；多数企业先买 API。",
+      "displayLabel": "Open Weights",
+      "firstSeen": 2023.0
+    },
+    {
+      "id": "2023-gpt4",
+      "label": "GPT-4",
+      "labelZh": "Frontier 闭源",
+      "displayLabel": "GPT-4",
+      "era": "part-3",
+      "firstSeenYm": "2023.03",
+      "tier": "core",
+      "appendixD": true,
+      "summary": "GPT-4 raised the frontier ceiling; Meta Llama sparked open weights—API vs self-host becomes a strategy fork.",
+      "firstSeen": 2023.25,
+      "deckId": "gpt-4",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "gpt-4",
+        "deckIndex": 57,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "2023-tools",
+      "label": "Function Calling",
+      "labelZh": "工具调用",
+      "displayLabel": "Function Calling",
+      "era": "part-3",
+      "firstSeenYm": "2023.06",
+      "tier": "core",
+      "appendixD": true,
+      "summary": "Structured tool calls bridge language models to business systems—CRMs, tickets, databases.",
+      "firstSeen": 2023.5
+    },
+    {
+      "id": "2023-sandbox",
+      "label": "Agent Sandbox",
+      "labelZh": "代码沙箱",
+      "displayLabel": "Agent Sandbox",
+      "era": "part-3",
+      "firstSeenYm": "2023.07",
+      "tier": "core",
+      "appendixD": true,
+      "summary": "Sandboxes isolate code execution—timeouts, quotas, and egress control so agents can act safely.",
+      "firstSeen": 2023.5833333333333,
+      "deckId": "code-interpreter",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "code-interpreter",
+        "deckIndex": 59,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "context-engineering",
+      "label": "Context Engineering",
+      "labelZh": "上下文工程",
+      "era": "part-4",
+      "firstSeenYm": "2024.07",
+      "tier": "key",
+      "storyline": "L13",
+      "summary": "Write/Select/Compress/Isolate · RAG+工具+记忆编排。",
+      "displayLabel": "Context Engineering",
+      "firstSeen": 2024.07,
+      "deckId": "context-engineering",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "context-engineering",
+        "deckIndex": 74,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "harness",
+      "label": "Harness",
+      "labelZh": "运行外壳",
+      "era": "part-4",
+      "firstSeenYm": "2024.08",
+      "tier": "core",
+      "storyline": "L14",
+      "summary": "三层栈顶 · 约束/反馈/验证/基础设施 · HITL/trace。",
+      "displayLabel": "Harness",
+      "firstSeen": 2024.08,
+      "deckId": "harness",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "harness",
+        "deckIndex": 75,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "human-in-the-loop",
+      "label": "Human-in-the-Loop",
+      "labelZh": "人在回路",
+      "era": "part-4",
+      "firstSeenYm": "2024.00",
+      "tier": "sub",
+      "storyline": "L14",
+      "summary": "改价须审批；草拟≠自动通过。",
+      "displayLabel": "Human-in-the-Loop",
+      "firstSeen": 2024.0
+    },
+    {
+      "id": "l3-deployment-tiers",
+      "label": "L3 Deployment Tiers",
+      "labelZh": "L1/L2/L3 落地分层",
+      "era": "part-4",
+      "firstSeenYm": "2024.00",
+      "tier": "key",
+      "storyline": "L16",
+      "summary": "个人效率 vs 部门 PoC vs 生产流程。",
+      "displayLabel": "L3 Deployment Tiers",
+      "firstSeen": 2024.0
+    },
+    {
+      "id": "mcp",
+      "label": "MCP",
+      "labelZh": "模型上下文协议",
+      "era": "part-4",
+      "firstSeenYm": "2024.00",
+      "tier": "core",
+      "storyline": "L15",
+      "summary": "Agent 与工具/数据源标准插头。",
+      "displayLabel": "MCP",
+      "firstSeen": 2024.0,
+      "deckId": "mcp",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "mcp",
+        "deckIndex": 79,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "openai-o1",
+      "label": "OpenAI o1",
+      "labelZh": "推理系列模型",
+      "era": "part-4",
+      "firstSeenYm": "2024.00",
+      "tier": "key",
+      "storyline": "L11",
+      "summary": "多条件规划；非默认全场景。",
+      "displayLabel": "OpenAI o1",
+      "firstSeen": 2024.0,
+      "deckId": "openai-o1",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "openai-o1",
+        "deckIndex": 76,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "skills",
+      "label": "Skills",
+      "labelZh": "能力包",
+      "era": "part-4",
+      "firstSeenYm": "2024.00",
+      "tier": "key",
+      "storyline": "L12",
+      "summary": "可复用 schema+逻辑；比长 Prompt 稳。",
+      "displayLabel": "Skills",
+      "firstSeen": 2024.0,
+      "deckId": "skills",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "skills",
+        "deckIndex": 78,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "test-time-compute",
+      "label": "Test-time Compute",
+      "labelZh": "测试时计算",
+      "era": "part-4",
+      "firstSeenYm": "2024.00",
+      "tier": "key",
+      "storyline": "L11",
+      "summary": "先想再答；更慢更贵。",
+      "displayLabel": "Test-time Compute",
+      "firstSeen": 2024.0
+    },
+    {
+      "id": "2024-4o",
+      "label": "GPT-4o",
+      "labelZh": "原生多模态",
+      "displayLabel": "GPT-4o",
+      "era": "part-4",
+      "firstSeenYm": "2024.05",
+      "tier": "core",
+      "appendixD": true,
+      "summary": "GPT-4o unifies text, vision, and voice with low-latency realtime dialogue—omni modality in one product.",
+      "firstSeen": 2024.4166666666667,
+      "deckId": "gpt-4o",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "gpt-4o",
+        "deckIndex": 70,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "2024-o1",
+      "label": "Reasoning Models",
+      "labelZh": "推理模型",
+      "displayLabel": "Reasoning Models",
+      "era": "part-4",
+      "firstSeenYm": "2024.09",
+      "tier": "core",
+      "appendixD": true,
+      "summary": "Test-time compute internalizes long chain-of-thought—trading latency and cost for harder reasoning.",
+      "firstSeen": 2024.75
+    },
+    {
+      "id": "2024-mcp",
+      "label": "Model Context Protocol",
+      "labelZh": "工具连接协议",
+      "displayLabel": "Model Context Protocol",
+      "era": "part-4",
+      "firstSeenYm": "2024.11",
+      "tier": "core",
+      "appendixD": true,
+      "summary": "MCP standardizes how LLM apps discover and call tools—fewer bespoke integrations per vendor pair.",
+      "firstSeen": 2024.9166666666667
+    },
+    {
+      "id": "2025-r1",
+      "label": "DeepSeek-R1",
+      "labelZh": "开源推理链",
+      "displayLabel": "DeepSeek-R1",
+      "era": "part-4",
+      "firstSeenYm": "2025.01",
+      "tier": "core",
+      "appendixD": true,
+      "summary": "RL-trained reasoning chains ship as open weights—with distillation to small models for private deployment.",
+      "firstSeen": 2025.0833333333333
+    },
+    {
+      "id": "deepseek-r1",
+      "label": "DeepSeek R1",
+      "labelZh": "开源推理模型",
+      "era": "part-4",
+      "firstSeenYm": "2025.01",
+      "tier": "key",
+      "storyline": "L11",
+      "summary": "可私有化；与 ReAct 外挂可组合。",
+      "displayLabel": "DeepSeek R1",
+      "firstSeen": 2025.0833333333333,
+      "deckId": "deepseek-r1",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "deepseek-r1",
+        "deckIndex": 81,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "openclaw",
+      "label": "OpenClaw",
+      "labelZh": "渠道个人助理现象",
+      "era": "part-4",
+      "firstSeenYm": "2026.00",
+      "tier": "key",
+      "storyline": "L16",
+      "summary": "飞书/微信 Gateway；正式写 CRM 仍 Harness+MCP。",
+      "displayLabel": "OpenClaw",
+      "firstSeen": 2026.0,
+      "deckId": "openclaw",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "openclaw",
+        "deckIndex": 88,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "2026-openclaw",
+      "label": "OpenClaw",
+      "labelZh": "个人 IM 助理",
+      "displayLabel": "OpenClaw",
+      "era": "part-4",
+      "firstSeenYm": "2026.01",
+      "tier": "core",
+      "appendixD": true,
+      "summary": "Personal IM assistants via self-hosted gateway and skills—contrast with enterprise Harness + MCP integrations.",
+      "firstSeen": 2026.0833333333333
+    },
+    {
+      "id": "2026-hermes",
+      "label": "Hermes Agent",
+      "labelZh": "持久记忆 Agent",
+      "displayLabel": "Hermes Agent",
+      "era": "part-4",
+      "firstSeenYm": "2026.02",
+      "tier": "core",
+      "appendixD": true,
+      "summary": "Hermes emphasizes persistent memory, skill compounding, and always-on self-hosting—Tier-3 runtime agent discourse.",
+      "firstSeen": 2026.1666666666667,
+      "deckId": "hermes-agent",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "hermes-agent",
+        "deckIndex": 89,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "a2a",
+      "label": "A2A",
+      "labelZh": "A2A",
+      "displayLabel": "A2A",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "firstSeenYm": "2025.04",
+      "firstSeen": 2025.3333333333333,
+      "era": "part-4",
+      "deckId": "a2a",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "a2a",
+        "deckIndex": 85,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "ag2",
+      "label": "AG2",
+      "labelZh": "AG2",
+      "displayLabel": "AG2",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": ""
+    },
+    {
+      "id": "agentic-rag",
+      "label": "Agentic RAG",
+      "labelZh": "代理式 RAG",
+      "displayLabel": "Agentic RAG",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": "",
+      "firstSeenYm": "2023.00",
+      "firstSeen": 2023.0,
+      "era": "part-3",
+      "deckId": "rag-产业化",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "rag-产业化",
+        "deckIndex": 52,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "alibaba",
+      "label": "Alibaba Cloud",
+      "labelZh": "阿里云",
+      "displayLabel": "Alibaba Cloud",
+      "tier": "org",
+      "summary": ""
+    },
+    {
+      "id": "anthropic",
+      "label": "Anthropic",
+      "labelZh": "Anthropic",
+      "displayLabel": "Anthropic",
+      "tier": "org",
+      "summary": ""
+    },
+    {
+      "id": "autogen",
+      "label": "AutoGen",
+      "labelZh": "AutoGen",
+      "displayLabel": "AutoGen",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": ""
+    },
+    {
+      "id": "baidu",
+      "label": "Baidu",
+      "labelZh": "百度",
+      "displayLabel": "Baidu",
+      "tier": "org",
+      "summary": ""
+    },
+    {
+      "id": "chain-of-thought",
+      "label": "Chain-of-Thought",
+      "labelZh": "思维链 CoT",
+      "displayLabel": "Chain-of-Thought",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "llm-使用层",
+      "summary": "",
+      "firstSeenYm": "2022.01",
+      "firstSeen": 2022.0833333333333,
+      "era": "part-3",
+      "deckId": "chain-of-thought",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "chain-of-thought",
+        "deckIndex": 39,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "chatglm",
+      "label": "ChatGLM",
+      "labelZh": "ChatGLM",
+      "displayLabel": "ChatGLM",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "模型与训练",
+      "summary": ""
+    },
+    {
+      "id": "chroma",
+      "label": "Chroma",
+      "labelZh": "Chroma",
+      "displayLabel": "Chroma",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": ""
+    },
+    {
+      "id": "claude",
+      "label": "Claude",
+      "labelZh": "Claude",
+      "displayLabel": "Claude",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "模型与训练",
+      "summary": ""
+    },
+    {
+      "id": "claude-code",
+      "label": "Claude Code",
+      "labelZh": "Claude Code",
+      "displayLabel": "Claude Code",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "产品形态",
+      "summary": "",
+      "firstSeenYm": "2025.02",
+      "firstSeen": 2025.1666666666667,
+      "era": "part-4",
+      "deckId": "claude-code",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "claude-code",
+        "deckIndex": 83,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "claude-tool",
+      "label": "Claude Tool Use",
+      "labelZh": "Claude 工具调用",
+      "displayLabel": "Claude Tool Use",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": ""
+    },
+    {
+      "id": "computer-use",
+      "label": "Computer Use",
+      "labelZh": "计算机使用",
+      "displayLabel": "Computer Use",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": ""
+    },
+    {
+      "id": "constitutional-ai",
+      "label": "Constitutional AI",
+      "labelZh": "宪法 AI",
+      "displayLabel": "Constitutional AI",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "模型与训练",
+      "summary": "宪法原则 + RLAIF；Claude 对齐主线；与 RLHF 并行。",
+      "firstSeenYm": "2022.12",
+      "firstSeen": 2022.12,
+      "era": "part-3",
+      "deckId": "constitutional-ai",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "constitutional-ai",
+        "deckIndex": 37,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "coze",
+      "label": "Coze",
+      "labelZh": "扣子",
+      "displayLabel": "Coze",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "低代码-工作流与-auto-产品",
+      "summary": ""
+    },
+    {
+      "id": "crewai",
+      "label": "CrewAI",
+      "labelZh": "CrewAI",
+      "displayLabel": "CrewAI",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "firstSeenYm": "2024.06",
+      "firstSeen": 2024.5,
+      "era": "part-4",
+      "deckId": "multi-agent",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "multi-agent",
+        "deckIndex": 73,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "cursor",
+      "label": "Cursor",
+      "labelZh": "Cursor",
+      "displayLabel": "Cursor",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "产品形态",
+      "summary": ""
+    },
+    {
+      "id": "deepseek",
+      "label": "DeepSeek",
+      "labelZh": "深度求索",
+      "displayLabel": "DeepSeek",
+      "tier": "org",
+      "summary": ""
+    },
+    {
+      "id": "deepseek-v3",
+      "label": "DeepSeek-V3",
+      "labelZh": "DeepSeek V3",
+      "displayLabel": "DeepSeek-V3",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "模型与训练",
+      "summary": "",
+      "firstSeenYm": "2024.12",
+      "firstSeen": 2025.0,
+      "era": "part-4",
+      "deckId": "deepseek-v3",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "deepseek-v3",
+        "deckIndex": 80,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "dify",
+      "label": "Dify",
+      "labelZh": "Dify",
+      "displayLabel": "Dify",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "低代码-工作流与-auto-产品",
+      "summary": "",
+      "firstSeenYm": "2024.02",
+      "firstSeen": 2024.1666666666667,
+      "era": "part-4",
+      "deckId": "dify",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "dify",
+        "deckIndex": 65,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "faiss",
+      "label": "FAISS",
+      "labelZh": "FAISS",
+      "displayLabel": "FAISS",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": ""
+    },
+    {
+      "id": "gemini",
+      "label": "Gemini 1.5",
+      "labelZh": "Google 全栈 AI",
+      "displayLabel": "Gemini",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "模型与训练",
+      "summary": "Workspace + Cloud 生态嵌入；长上下文多模态。",
+      "firstSeenYm": "2023.12",
+      "firstSeen": 2023.12,
+      "era": "part-3",
+      "deckId": "gemini",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "gemini",
+        "deckIndex": 48,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "github-copilot",
+      "label": "GitHub Copilot",
+      "labelZh": "GitHub Copilot",
+      "displayLabel": "GitHub Copilot",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "产品形态",
+      "summary": "",
+      "firstSeenYm": "2023.00",
+      "firstSeen": 2023.0,
+      "era": "part-3",
+      "deckId": "microsoft-copilot",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "microsoft-copilot",
+        "deckIndex": 49,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "glm",
+      "label": "GLM",
+      "labelZh": "智谱 GLM",
+      "displayLabel": "GLM",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "模型与训练",
+      "summary": ""
+    },
+    {
+      "id": "google",
+      "label": "Google",
+      "labelZh": "谷歌",
+      "displayLabel": "Google",
+      "tier": "org",
+      "summary": ""
+    },
+    {
+      "id": "graphrag",
+      "label": "GraphRAG",
+      "labelZh": "GraphRAG",
+      "displayLabel": "GraphRAG",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "企业数据-本体与-palantir-线",
+      "summary": "",
+      "firstSeenYm": "2024.04",
+      "firstSeen": 2024.3333333333333,
+      "era": "part-4",
+      "deckId": "graphrag",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "graphrag",
+        "deckIndex": 68,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "hyde",
+      "label": "HyDE",
+      "labelZh": "HyDE",
+      "displayLabel": "HyDE",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": ""
+    },
+    {
+      "id": "kg",
+      "label": "Knowledge Graph",
+      "labelZh": "知识图谱",
+      "displayLabel": "Knowledge Graph",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "企业数据-本体与-palantir-线",
+      "summary": "",
+      "firstSeenYm": "1995.00",
+      "firstSeen": 1995.0,
+      "era": "part-0",
+      "deckId": "knowledge-graph",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "knowledge-graph",
+        "deckIndex": 4,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "langchain",
+      "label": "LangChain",
+      "labelZh": "LangChain",
+      "displayLabel": "LangChain",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": ""
+    },
+    {
+      "id": "langfuse",
+      "label": "Langfuse",
+      "labelZh": "Langfuse",
+      "displayLabel": "Langfuse",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "基础设施与治理",
+      "summary": ""
+    },
+    {
+      "id": "langgraph",
+      "label": "LangGraph",
+      "labelZh": "LangGraph",
+      "displayLabel": "LangGraph",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": "",
+      "firstSeenYm": "2024.06",
+      "firstSeen": 2024.5,
+      "era": "part-4",
+      "deckId": "agent-框架成熟化",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "agent-框架成熟化",
+        "deckIndex": 71,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "langsmith",
+      "label": "Langsmith",
+      "labelZh": "观测",
+      "displayLabel": "Langsmith",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "基础设施与治理",
+      "summary": ""
+    },
+    {
+      "id": "llama",
+      "label": "Llama 2",
+      "labelZh": "Llama 2",
+      "displayLabel": "Llama 2",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "模型与训练",
+      "summary": "",
+      "firstSeenYm": "2023.02",
+      "firstSeen": 2023.1666666666667,
+      "era": "part-3",
+      "deckId": "llama",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "llama",
+        "deckIndex": 56,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "llamaindex",
+      "label": "LlamaIndex",
+      "labelZh": "LlamaIndex",
+      "displayLabel": "LlamaIndex",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": ""
+    },
+    {
+      "id": "llamaindex-agents",
+      "label": "LlamaIndex Agents",
+      "labelZh": "LlamaIndex Agents",
+      "displayLabel": "LlamaIndex Agents",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": ""
+    },
+    {
+      "id": "lora-qlora",
+      "label": "LoRA / QLoRA",
+      "labelZh": "LoRA/QLoRA",
+      "displayLabel": "LoRA / QLoRA",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "模型与训练",
+      "summary": "冻结 Transformer + 低秩 adapter · 对照 Full FT / RAG。",
+      "firstSeenYm": "2021.00",
+      "firstSeen": 2021.0,
+      "era": "part-2",
+      "deckId": "lora",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "lora",
+        "deckIndex": 33,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "microsoft",
+      "label": "Microsoft",
+      "labelZh": "微软",
+      "displayLabel": "Microsoft",
+      "tier": "org",
+      "summary": ""
+    },
+    {
+      "id": "milvus",
+      "label": "Milvus",
+      "labelZh": "Milvus",
+      "displayLabel": "Milvus",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": ""
+    },
+    {
+      "id": "mistral",
+      "label": "Mistral",
+      "labelZh": "Mistral",
+      "displayLabel": "Mistral",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "模型与训练",
+      "summary": ""
+    },
+    {
+      "id": "mixtral",
+      "label": "Mixtral",
+      "labelZh": "Mixtral",
+      "displayLabel": "Mixtral",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "模型与训练",
+      "summary": ""
+    },
+    {
+      "id": "moe",
+      "label": "MoE",
+      "labelZh": "MoE",
+      "displayLabel": "MoE",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "模型与训练",
+      "summary": "",
+      "firstSeenYm": "2021.01",
+      "firstSeen": 2021.0833333333333,
+      "era": "part-2",
+      "deckId": "switch-transformer",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "switch-transformer",
+        "deckIndex": 36,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "multi-query",
+      "label": "Multi-Query",
+      "labelZh": "多查询",
+      "displayLabel": "Multi-Query",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": ""
+    },
+    {
+      "id": "ollama",
+      "label": "Ollama",
+      "labelZh": "Ollama",
+      "displayLabel": "Ollama",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "基础设施与治理",
+      "summary": ""
+    },
+    {
+      "id": "ontology",
+      "label": "Ontology",
+      "labelZh": "企业本体",
+      "displayLabel": "Ontology",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "企业数据-本体与-palantir-线",
+      "summary": "",
+      "firstSeenYm": "2004.02",
+      "firstSeen": 2004.1666666666667,
+      "era": "part-0",
+      "deckId": "owl-web-ontology-language",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "owl-web-ontology-language",
+        "deckIndex": 8,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "openai",
+      "label": "OpenAI",
+      "labelZh": "OpenAI",
+      "displayLabel": "OpenAI",
+      "tier": "org",
+      "summary": ""
+    },
+    {
+      "id": "openai-agents",
+      "label": "OpenAI Agents SDK",
+      "labelZh": "Agents SDK",
+      "displayLabel": "OpenAI Agents SDK",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": ""
+    },
+    {
+      "id": "openai-assistants",
+      "label": "OpenAI Assistants API",
+      "labelZh": "Assistants API",
+      "displayLabel": "OpenAI Assistants API",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": ""
+    },
+    {
+      "id": "palantir-foundry",
+      "label": "Palantir Foundry",
+      "labelZh": "Palantir Foundry",
+      "displayLabel": "Palantir Foundry",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "企业数据-本体与-palantir-线",
+      "summary": "",
+      "firstSeenYm": "2003.05",
+      "firstSeen": 2003.4166666666667,
+      "era": "part-0",
+      "deckId": "palantir",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "palantir",
+        "deckIndex": 7,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "perplexity",
+      "label": "Perplexity",
+      "labelZh": "Perplexity",
+      "displayLabel": "Perplexity",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "产品形态",
+      "summary": "",
+      "firstSeenYm": "2023.00",
+      "firstSeen": 2023.0,
+      "era": "part-3",
+      "deckId": "perplexity",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "perplexity",
+        "deckIndex": 50,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "pgvector",
+      "label": "pgvector",
+      "labelZh": "pgvector",
+      "displayLabel": "pgvector",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": ""
+    },
+    {
+      "id": "pinecone",
+      "label": "Pinecone",
+      "labelZh": "Pinecone",
+      "displayLabel": "Pinecone",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": ""
+    },
+    {
+      "id": "plan-and-execute",
+      "label": "Plan-and-Execute",
+      "labelZh": "规划-执行",
+      "displayLabel": "Plan-and-Execute",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "agent-工具与协议",
+      "summary": ""
+    },
+    {
+      "id": "qdrant",
+      "label": "Qdrant",
+      "labelZh": "Qdrant",
+      "displayLabel": "Qdrant",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": ""
+    },
+    {
+      "id": "query-rewriting",
+      "label": "Query Rewriting",
+      "labelZh": "查询改写",
+      "displayLabel": "Query Rewriting",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": ""
+    },
+    {
+      "id": "qwen",
+      "label": "Qwen",
+      "labelZh": "通义千问",
+      "displayLabel": "Qwen",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "模型与训练",
+      "summary": ""
+    },
+    {
+      "id": "ragas",
+      "label": "RAGAS",
+      "labelZh": "RAGAS",
+      "displayLabel": "RAGAS",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": ""
+    },
+    {
+      "id": "sglang",
+      "label": "Sglang",
+      "labelZh": "推理服务",
+      "displayLabel": "Sglang",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "基础设施与治理",
+      "summary": "",
+      "firstSeenYm": "2023.09",
+      "firstSeen": 2023.75,
+      "era": "part-3",
+      "deckId": "推理基础设施",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "推理基础设施",
+        "deckIndex": 62,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "tgi",
+      "label": "TGI",
+      "labelZh": "TGI",
+      "displayLabel": "TGI",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "基础设施与治理",
+      "summary": ""
+    },
+    {
+      "id": "vllm",
+      "label": "vLLM",
+      "labelZh": "vLLM",
+      "displayLabel": "vLLM",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "基础设施与治理",
+      "summary": ""
+    },
+    {
+      "id": "weaviate",
+      "label": "Weaviate",
+      "labelZh": "Weaviate",
+      "displayLabel": "Weaviate",
+      "tier": "coverage",
+      "coverageTier": "S",
+      "domain": "rag-与知识工程",
+      "summary": ""
+    },
+    {
+      "id": "eliza",
+      "label": "ELIZA",
+      "labelZh": "对话程序原型",
+      "displayLabel": "ELIZA",
+      "era": "part-0",
+      "firstSeenYm": "1966.00",
+      "firstSeen": 1966.0,
+      "tier": "ref",
+      "storyline": "deck-sync",
+      "summary": "Users felt understood by a trivial script; the ELIZA effect warns us about anthropomorphism.",
+      "deckId": "eliza",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "eliza",
+        "deckIndex": 2,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "web-search",
+      "label": "Web Search",
+      "labelZh": "搜索排序",
+      "displayLabel": "Web Search",
+      "era": "part-0",
+      "firstSeenYm": "1998.00",
+      "firstSeen": 1998.0,
+      "tier": "key",
+      "storyline": "deck-sync",
+      "summary": "Rank billions of pages—users experienced AI as search before chatbots.",
+      "deckId": "web-search",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "web-search",
+        "deckIndex": 6,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "recommendation",
+      "label": "Recommendation",
+      "labelZh": "推荐系统",
+      "displayLabel": "Recommendation",
+      "era": "part-0",
+      "firstSeenYm": "2005.00",
+      "firstSeen": 2005.0,
+      "tier": "ref",
+      "storyline": "deck-sync",
+      "summary": "Signals (watch, skip, CTR) feed a decision engine—rank, personalize, learn, adapt—not just a follow graph.",
+      "deckId": "recommendation",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "recommendation",
+        "deckIndex": 9,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "cuda",
+      "label": "CUDA",
+      "labelZh": "GPU 通用计算",
+      "displayLabel": "CUDA",
+      "era": "part-1",
+      "firstSeenYm": "2007.06",
+      "firstSeen": 2007.5,
+      "tier": "core",
+      "storyline": "deck-sync",
+      "summary": "CUDA turned graphics chips into programmable parallel computers—the compute leg of the 2012 deep learning triad.",
+      "deckId": "cuda",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "cuda",
+        "deckIndex": 10,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "imagenet",
+      "label": "ImageNet",
+      "labelZh": "大规模视觉数据集",
+      "displayLabel": "ImageNet",
+      "era": "part-1",
+      "firstSeenYm": "2009.00",
+      "firstSeen": 2009.0,
+      "tier": "core",
+      "storyline": "deck-sync",
+      "summary": "ImageNet paired WordNet's ontology with crowdsourced labels—without it, AlexNet's 2012 breakthrough could not happen.",
+      "deckId": "imagenet",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "imagenet",
+        "deckIndex": 11,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "vae",
+      "label": "VAE",
+      "labelZh": "Variational Autoencoder · 变分自编码器",
+      "displayLabel": "VAE",
+      "era": "part-1",
+      "firstSeenYm": "2013.00",
+      "firstSeen": 2013.0,
+      "tier": "core",
+      "storyline": "deck-sync",
+      "summary": "Learn probabilistic encoders/decoders for generation and representation.",
+      "deckId": "vae",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "vae",
+        "deckIndex": 13,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "rnn",
+      "label": "RNN / LSTM",
+      "labelZh": "循环神经网络",
+      "displayLabel": "RNN / LSTM",
+      "era": "part-1",
+      "firstSeenYm": "2013.06",
+      "firstSeen": 2013.5,
+      "tier": "core",
+      "storyline": "deck-sync",
+      "summary": "Recurrent nets remember prior tokens via hidden state—LSTM gates fix vanishing gradients; the seq2seq era before Transformers.",
+      "deckId": "rnn",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "rnn",
+        "deckIndex": 15,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "gan",
+      "label": "GAN",
+      "labelZh": "生成对抗网络",
+      "displayLabel": "GAN",
+      "era": "part-1",
+      "firstSeenYm": "2014.00",
+      "firstSeen": 2014.0,
+      "tier": "ref",
+      "storyline": "deck-sync",
+      "summary": "GANs made high-fidelity image generation trainable—before diffusion dominated the generative stack.",
+      "deckId": "gan",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "gan",
+        "deckIndex": 16,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "sequence-to-sequence",
+      "label": "Sequence-to-Sequence",
+      "labelZh": "编码器-解码器",
+      "displayLabel": "Sequence-to-Sequence",
+      "era": "part-1",
+      "firstSeenYm": "2014.00",
+      "firstSeen": 2014.0,
+      "tier": "ref",
+      "storyline": "deck-sync",
+      "summary": "One encoder–decoder architecture for translation, summarization, and dialogue—seq2seq before Transformers.",
+      "deckId": "sequence-to-sequence",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "sequence-to-sequence",
+        "deckIndex": 17,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "alphago",
+      "label": "AlphaGo",
+      "labelZh": "AlphaGo 战胜李世石",
+      "displayLabel": "AlphaGo",
+      "era": "part-1",
+      "firstSeenYm": "2016.03",
+      "firstSeen": 2016.25,
+      "tier": "core",
+      "storyline": "deck-sync",
+      "summary": "Deep networks + MCTS self-play mastered Go—RL and DL together shifted public expectations of AI.",
+      "deckId": "alphago",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "alphago",
+        "deckIndex": 19,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "digital-twin",
+      "label": "Digital Twin",
+      "labelZh": "数字孪生",
+      "displayLabel": "Digital Twin",
+      "era": "part-2",
+      "firstSeenYm": "2017.06",
+      "firstSeen": 2017.5,
+      "tier": "ref",
+      "storyline": "deck-sync",
+      "summary": "A sensor-fed digital model stays synchronized with its physical counterpart—simulate, monitor, and optimize without risky live experiments.",
+      "deckId": "digital-twin",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "digital-twin",
+        "deckIndex": 20,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "diffusion-models",
+      "label": "Diffusion Models",
+      "labelZh": "扩散模型 / DDPM",
+      "displayLabel": "Diffusion Models",
+      "era": "part-2",
+      "firstSeenYm": "2017.07",
+      "firstSeen": 2017.5833333333333,
+      "tier": "core",
+      "storyline": "deck-sync",
+      "summary": "Diffusion models learn iterative denoising for high-quality synthesis.",
+      "deckId": "diffusion-models",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "diffusion-models",
+        "deckIndex": 22,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "bert",
+      "label": "BERT",
+      "labelZh": "双向预训练",
+      "displayLabel": "BERT",
+      "era": "part-2",
+      "firstSeenYm": "2018.00",
+      "firstSeen": 2018.0,
+      "tier": "key",
+      "storyline": "deck-sync",
+      "summary": "BERT popularized pre-train then fine-tune for classification, QA, and extraction.",
+      "deckId": "bert",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "bert",
+        "deckIndex": 23,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "gpt-1",
+      "label": "GPT-1",
+      "labelZh": "Generative Pre-Training",
+      "displayLabel": "GPT-1",
+      "era": "part-2",
+      "firstSeenYm": "2018.00",
+      "firstSeen": 2018.0,
+      "tier": "key",
+      "storyline": "deck-sync",
+      "summary": "GPT-1 showed coherent continuation and task hints via the same Transformer decoder.",
+      "deckId": "gpt-1",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "gpt-1",
+        "deckIndex": 24,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "rai",
+      "label": "RAI",
+      "labelZh": "负责任 AI",
+      "displayLabel": "RAI",
+      "era": "part-2",
+      "firstSeenYm": "2018.00",
+      "firstSeen": 2018.0,
+      "tier": "key",
+      "storyline": "deck-sync",
+      "summary": "RAI is lifecycle governance—not a single alignment trick after pre-training.",
+      "deckId": "rai",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "rai",
+        "deckIndex": 25,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "t5",
+      "label": "T5",
+      "labelZh": "Text-to-Text Transfer Transformer",
+      "displayLabel": "T5",
+      "era": "part-2",
+      "firstSeenYm": "2019.00",
+      "firstSeen": 2019.0,
+      "tier": "ref",
+      "storyline": "deck-sync",
+      "summary": "T5 unified formats—same encoder–decoder, different string prefixes.",
+      "deckId": "t5",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "t5",
+        "deckIndex": 26,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "gpt-2",
+      "label": "GPT-2",
+      "labelZh": "GPT-2",
+      "displayLabel": "GPT-2",
+      "era": "part-2",
+      "firstSeenYm": "2019.02",
+      "firstSeen": 2019.1666666666667,
+      "tier": "key",
+      "storyline": "deck-sync",
+      "summary": "Scale language modeling—capabilities grew with parameters and data.",
+      "deckId": "gpt-2",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "gpt-2",
+        "deckIndex": 27,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "data-fabric",
+      "label": "Data Fabric",
+      "labelZh": "Data Fabric",
+      "displayLabel": "Data Fabric",
+      "era": "part-2",
+      "firstSeenYm": "2020.00",
+      "firstSeen": 2020.0,
+      "tier": "ref",
+      "storyline": "deck-sync",
+      "summary": "Data fabric masks fragmentation—discover and query without moving everything first.",
+      "deckId": "data-fabric",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "data-fabric",
+        "deckIndex": 28,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "codex",
+      "label": "Codex",
+      "labelZh": "代码 LLM 产品化",
+      "displayLabel": "Codex",
+      "era": "part-2",
+      "firstSeenYm": "2021.07",
+      "firstSeen": 2021.07,
+      "tier": "key",
+      "storyline": "deck-sync",
+      "summary": "Codex (2021) GPT-3 code fine-tune → Copilot; today vs Cursor, Claude Code, Codex CLI, Gemini Code Assist on plug-in / AI-IDE / agent lanes.",
+      "deckId": "codex",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "codex",
+        "deckIndex": 32,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "dall-e",
+      "label": "DALL·E",
+      "labelZh": "文生图 · OpenAI",
+      "displayLabel": "DALL·E",
+      "era": "part-2",
+      "firstSeenYm": "2021.01",
+      "firstSeen": 2021.0833333333333,
+      "tier": "key",
+      "storyline": "deck-sync",
+      "summary": "Map text prompts to image token sequences with autoregressive models.",
+      "deckId": "dall-e",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "dall-e",
+        "deckIndex": 35,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "whisper",
+      "label": "Whisper",
+      "labelZh": "语音识别 · ASR",
+      "displayLabel": "Whisper",
+      "era": "part-3",
+      "firstSeenYm": "2022.09",
+      "firstSeen": 2022.75,
+      "tier": "key",
+      "storyline": "deck-sync",
+      "summary": "Whisper made speech-to-text a commodity API and open-weight stack.",
+      "deckId": "whisper",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "whisper",
+        "deckIndex": 42,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "agent-热潮",
+      "label": "Agent Wave",
+      "labelZh": "自主 Agent 实验",
+      "displayLabel": "Agent Wave",
+      "era": "part-3",
+      "firstSeenYm": "2023.00",
+      "firstSeen": 2023.0,
+      "tier": "key",
+      "storyline": "deck-sync",
+      "summary": "Multi-step goals with tool use move from research tweets to product slides.",
+      "deckId": "agent-热潮",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "agent-热潮",
+        "deckIndex": 45,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "claude-2",
+      "label": "Claude 2",
+      "labelZh": "Anthropic",
+      "displayLabel": "Claude 2",
+      "era": "part-3",
+      "firstSeenYm": "2023.00",
+      "firstSeen": 2023.0,
+      "tier": "ref",
+      "storyline": "deck-sync",
+      "summary": "Anthropic pushes helpful, harmless assistants with large context windows.",
+      "deckId": "claude-2",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "claude-2",
+        "deckIndex": 46,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "dpo",
+      "label": "DPO",
+      "labelZh": "直接偏好优化",
+      "displayLabel": "DPO",
+      "era": "part-3",
+      "firstSeenYm": "2023.00",
+      "firstSeen": 2023.0,
+      "tier": "ref",
+      "storyline": "deck-sync",
+      "summary": "DPO trains on preference pairs with a cleaner objective.",
+      "deckId": "dpo",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "dpo",
+        "deckIndex": 47,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "tree-of-thoughts",
+      "label": "Tree of Thoughts",
+      "labelZh": "Tree of Thoughts",
+      "displayLabel": "Tree of Thoughts",
+      "era": "part-3",
+      "firstSeenYm": "2023.00",
+      "firstSeen": 2023.0,
+      "tier": "ref",
+      "storyline": "deck-sync",
+      "summary": "树搜索推理 · 贵/少落地 · 对照 CoT · → o1/R1。",
+      "deckId": "tree-of-thoughts",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "tree-of-thoughts",
+        "deckIndex": 53,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "中国大模型元年",
+      "label": "China LLM Wave",
+      "labelZh": "并列",
+      "displayLabel": "China LLM Wave",
+      "era": "part-3",
+      "firstSeenYm": "2023.00",
+      "firstSeen": 2023.0,
+      "tier": "ref",
+      "storyline": "deck-sync",
+      "summary": "China's LLM wave responds to ChatGPT with localized APIs and weights.",
+      "deckId": "中国大模型元年",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "中国大模型元年",
+        "deckIndex": 54,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "mistral-7b",
+      "label": "Mistral 7B",
+      "labelZh": "欧洲开源",
+      "displayLabel": "Mistral 7B",
+      "era": "part-3",
+      "firstSeenYm": "2023.09",
+      "firstSeen": 2023.75,
+      "tier": "ref",
+      "storyline": "deck-sync",
+      "summary": "Mistral challenges Llama on quality-per-dollar for self-hosters.",
+      "deckId": "mistral-7b",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "mistral-7b",
+        "deckIndex": 61,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "openai-tts",
+      "label": "OpenAI TTS",
+      "labelZh": "OpenAI TTS",
+      "displayLabel": "OpenAI TTS",
+      "era": "part-3",
+      "firstSeenYm": "2023.11",
+      "firstSeen": 2023.9166666666667,
+      "tier": "key",
+      "storyline": "deck-sync",
+      "summary": "Neural voices enable low-latency spoken assistants alongside text.",
+      "deckId": "openai-tts",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "openai-tts",
+        "deckIndex": 63,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "suno",
+      "label": "Suno",
+      "labelZh": "文生音乐",
+      "displayLabel": "Suno",
+      "era": "part-4",
+      "firstSeenYm": "2023.12",
+      "firstSeen": 2024.0,
+      "tier": "ref",
+      "storyline": "deck-sync",
+      "summary": "Generative audio extends the creative stack beyond images and video.",
+      "deckId": "suno",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "suno",
+        "deckIndex": 64,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "sora",
+      "label": "Sora",
+      "labelZh": "文生视频 · 预览",
+      "displayLabel": "Sora",
+      "era": "part-4",
+      "firstSeenYm": "2024.02",
+      "firstSeen": 2024.1666666666667,
+      "tier": "key",
+      "storyline": "deck-sync",
+      "summary": "Sora signals Hollywood-scale simulation from prompts—still evolving productization.",
+      "deckId": "sora",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "sora",
+        "deckIndex": 66,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "安全与治理",
+      "label": "Security & Governance",
+      "labelZh": "安全与治理",
+      "displayLabel": "Security & Governance",
+      "era": "part-4",
+      "firstSeenYm": "2024.03",
+      "firstSeen": 2024.25,
+      "tier": "key",
+      "storyline": "deck-sync",
+      "summary": "Security and governance programs wrap models, prompts, and tool permissions.",
+      "deckId": "安全与治理",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "安全与治理",
+        "deckIndex": 67,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "cosyvoice",
+      "label": "CosyVoice",
+      "labelZh": "开源 TTS",
+      "displayLabel": "CosyVoice",
+      "era": "part-4",
+      "firstSeenYm": "2024.05",
+      "firstSeen": 2024.4166666666667,
+      "tier": "ref",
+      "storyline": "deck-sync",
+      "summary": "CosyVoice-class models enable on-prem voice without cloud lock-in.",
+      "deckId": "cosyvoice",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "cosyvoice",
+        "deckIndex": 69,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "kling-wanxiang-kolors",
+      "label": "Kling · Wanxiang · Kolors",
+      "labelZh": "中国文生图 / 视频",
+      "displayLabel": "Kling · Wanxiang · Kolors",
+      "era": "part-4",
+      "firstSeenYm": "2024.06",
+      "firstSeen": 2024.5,
+      "tier": "key",
+      "storyline": "deck-sync",
+      "summary": "Domestic creative stacks target local language, culture, and compliance.",
+      "deckId": "kling-wanxiang-kolors",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "kling-wanxiang-kolors",
+        "deckIndex": 72,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "claude-computer-use",
+      "label": "Claude Computer Use",
+      "labelZh": "Claude Computer Use",
+      "displayLabel": "Claude Computer Use",
+      "era": "part-4",
+      "firstSeenYm": "2024.10",
+      "firstSeen": 2024.8333333333333,
+      "tier": "ref",
+      "storyline": "deck-sync",
+      "summary": "Computer use targets systems that never exposed clean integrations.",
+      "deckId": "claude-computer-use",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "claude-computer-use",
+        "deckIndex": 77,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "openai-o3",
+      "label": "OpenAI o3",
+      "labelZh": "OpenAI o3",
+      "displayLabel": "OpenAI o3",
+      "era": "part-4",
+      "firstSeenYm": "2025.01",
+      "firstSeen": 2025.0833333333333,
+      "tier": "key",
+      "storyline": "deck-sync",
+      "summary": "o3 family pushes reliability on math, code, and tool-heavy plans.",
+      "deckId": "openai-o3",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "openai-o3",
+        "deckIndex": 82,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "manus",
+      "label": "Manus",
+      "labelZh": "通用 Agent 产品",
+      "displayLabel": "Manus",
+      "era": "part-4",
+      "firstSeenYm": "2025.03",
+      "firstSeen": 2025.25,
+      "tier": "key",
+      "storyline": "deck-sync",
+      "summary": "Evaluate Manus-class claims against harness reality—not demo videos alone.",
+      "deckId": "manus",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "manus",
+        "deckIndex": 84,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "ai-pc",
+      "label": "AI PC",
+      "labelZh": "端侧推理",
+      "displayLabel": "AI PC",
+      "era": "part-4",
+      "firstSeenYm": "2025.06",
+      "firstSeen": 2025.5,
+      "tier": "ref",
+      "storyline": "deck-sync",
+      "summary": "AI PCs bundle hardware acceleration for assistants offline or hybrid.",
+      "deckId": "ai-pc",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "ai-pc",
+        "deckIndex": 87,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "dall-e-2",
+      "label": "DALL·E 2",
+      "labelZh": "DALL·E 2",
+      "displayLabel": "DALL·E 2",
+      "era": "part-3",
+      "firstSeenYm": "2022.04",
+      "firstSeen": 2022.3333333333333,
+      "tier": "key",
+      "storyline": "deck-sync",
+      "summary": "Diffusion quality jumps made text-to-image a daily creative workflow.",
+      "deckId": "dall-e-2",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "dall-e-2",
+        "deckIndex": 40,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "stable-diffusion-xl",
+      "label": "Stable Diffusion XL",
+      "labelZh": "Stable Diffusion XL",
+      "displayLabel": "Stable Diffusion XL",
+      "era": "part-3",
+      "firstSeenYm": "2023.07",
+      "firstSeen": 2023.5833333333333,
+      "tier": "key",
+      "storyline": "deck-sync",
+      "summary": "Larger open diffusion checkpoints raise quality bars for local generation.",
+      "deckId": "stable-diffusion-xl",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "stable-diffusion-xl",
+        "deckIndex": 60,
+        "deckAnchor": "primary"
+      }
+    },
+    {
+      "id": "llama-4-qwen3-glm-4-5-等",
+      "label": "Llama 4 · Qwen3 · GLM-4.5",
+      "labelZh": "Llama 4、Qwen3、GLM-4.5 等",
+      "displayLabel": "Llama 4 · Qwen3 · GLM-4.5",
+      "era": "part-4",
+      "firstSeenYm": "2025.04",
+      "firstSeen": 2025.3333333333333,
+      "tier": "ref",
+      "storyline": "deck-sync",
+      "summary": "The open model race continues with multilingual and reasoning upgrades.",
+      "deckId": "llama-4-qwen3-glm-4-5-等",
+      "deckAnchor": "primary",
+      "refs": {
+        "deckId": "llama-4-qwen3-glm-4-5-等",
+        "deckIndex": 86,
+        "deckAnchor": "primary"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "expert-system",
+      "to": "rule-engine",
+      "type": "part_of",
+      "label": "规则引擎落地",
+      "source": "storyline"
+    },
+    {
+      "from": "expert-system",
+      "to": "machine-learning",
+      "type": "leads_to",
+      "label": "规则写不完→从数据学",
+      "source": "storyline"
+    },
+    {
+      "from": "machine-learning",
+      "to": "deep-learning",
+      "type": "leads_to",
+      "label": "表示学习突破",
+      "source": "storyline"
+    },
+    {
+      "from": "deep-learning",
+      "to": "embedding",
+      "type": "leads_to",
+      "label": "稠密向量表示",
+      "source": "storyline"
+    },
+    {
+      "from": "embedding",
+      "to": "transformer",
+      "type": "leads_to",
+      "label": "通向统一语言核心",
+      "source": "storyline"
+    },
+    {
+      "from": "transformer",
+      "to": "scaling-laws",
+      "type": "related",
+      "label": "规模可预测",
+      "source": "storyline"
+    },
+    {
+      "from": "transformer",
+      "to": "gpt-3",
+      "type": "leads_to",
+      "label": "预训练+续写路线",
+      "source": "storyline"
+    },
+    {
+      "from": "gpt-3",
+      "to": "in-context-learning",
+      "type": "part_of",
+      "label": "Few-shot 在 Prompt",
+      "source": "storyline"
+    },
+    {
+      "from": "gpt-3",
+      "to": "open-weights",
+      "type": "parallel",
+      "label": "API vs 开源权重",
+      "source": "storyline"
+    },
+    {
+      "from": "gpt-3",
+      "to": "sft",
+      "type": "leads_to",
+      "label": "行为飘→要对齐",
+      "source": "storyline"
+    },
+    {
+      "from": "sft",
+      "to": "rlhf",
+      "type": "parallel",
+      "label": "SFT + RLHF/DPO",
+      "source": "storyline"
+    },
+    {
+      "from": "rlhf",
+      "to": "chatgpt",
+      "type": "leads_to",
+      "label": "对齐产品化",
+      "source": "storyline"
+    },
+    {
+      "from": "chatgpt",
+      "to": "token",
+      "type": "leads_to",
+      "label": "进入使用层",
+      "source": "storyline"
+    },
+    {
+      "from": "token",
+      "to": "context-window",
+      "type": "related",
+      "label": "共享上下文预算",
+      "source": "storyline"
+    },
+    {
+      "from": "context-window",
+      "to": "prompt-engineering",
+      "type": "related",
+      "label": "装进模型的信息设计",
+      "source": "storyline"
+    },
+    {
+      "from": "prompt-engineering",
+      "to": "context-engineering",
+      "type": "leads_to",
+      "label": "工程化升级版 L13",
+      "source": "storyline"
+    },
+    {
+      "from": "chatgpt",
+      "to": "hallucination",
+      "type": "related",
+      "label": "无企业私有政策",
+      "source": "storyline"
+    },
+    {
+      "from": "hallucination",
+      "to": "rag",
+      "type": "leads_to",
+      "label": "必须有据",
+      "source": "storyline"
+    },
+    {
+      "from": "hallucination",
+      "to": "function-calling",
+      "type": "leads_to",
+      "label": "必须可验证",
+      "source": "storyline"
+    },
+    {
+      "from": "embedding",
+      "to": "rag",
+      "type": "depends_on",
+      "label": "索引与提问同模型",
+      "source": "storyline"
+    },
+    {
+      "from": "rag",
+      "to": "chunking",
+      "type": "part_of",
+      "label": "切片",
+      "source": "storyline"
+    },
+    {
+      "from": "rag",
+      "to": "hybrid-search",
+      "type": "part_of",
+      "label": "BM25+向量",
+      "source": "storyline"
+    },
+    {
+      "from": "rag",
+      "to": "rerank",
+      "type": "part_of",
+      "label": "精排",
+      "source": "storyline"
+    },
+    {
+      "from": "rag",
+      "to": "citation-grounding",
+      "type": "part_of",
+      "label": "强制引用",
+      "source": "storyline"
+    },
+    {
+      "from": "context-window",
+      "to": "rag",
+      "type": "depends_on",
+      "label": "片段+工具占预算",
+      "source": "storyline"
+    },
+    {
+      "from": "rag",
+      "to": "function-calling",
+      "type": "leads_to",
+      "label": "知道≠能办",
+      "source": "storyline"
+    },
+    {
+      "from": "function-calling",
+      "to": "agent",
+      "type": "leads_to",
+      "label": "多步与状态",
+      "source": "storyline"
+    },
+    {
+      "from": "agent",
+      "to": "react",
+      "type": "part_of",
+      "label": "Thought-Action-Obs",
+      "source": "storyline"
+    },
+    {
+      "from": "rag",
+      "to": "function-calling",
+      "type": "parallel",
+      "label": "文档 vs API 常并用",
+      "source": "storyline"
+    },
+    {
+      "from": "react",
+      "to": "test-time-compute",
+      "type": "parallel",
+      "label": "外挂循环 vs 内化推理",
+      "source": "storyline"
+    },
+    {
+      "from": "test-time-compute",
+      "to": "openai-o1",
+      "type": "part_of",
+      "label": "o 系列",
+      "source": "storyline"
+    },
+    {
+      "from": "test-time-compute",
+      "to": "deepseek-r1",
+      "type": "part_of",
+      "label": "R1 开源推理",
+      "source": "storyline"
+    },
+    {
+      "from": "agent",
+      "to": "deepseek-r1",
+      "type": "related",
+      "label": "Planner R1 + 小模型执行",
+      "source": "storyline"
+    },
+    {
+      "from": "agent",
+      "to": "skills",
+      "type": "leads_to",
+      "label": "能力包复用",
+      "source": "storyline"
+    },
+    {
+      "from": "skills",
+      "to": "mcp",
+      "type": "related",
+      "label": "能力单元 vs 连接层",
+      "source": "storyline"
+    },
+    {
+      "from": "agent",
+      "to": "harness",
+      "type": "depends_on",
+      "label": "无 Harness 勿谈投产",
+      "source": "storyline"
+    },
+    {
+      "from": "harness",
+      "to": "human-in-the-loop",
+      "type": "part_of",
+      "label": "改价须人批",
+      "source": "storyline"
+    },
+    {
+      "from": "harness",
+      "to": "mcp",
+      "type": "related",
+      "label": "MCP 不含审批",
+      "source": "storyline"
+    },
+    {
+      "from": "rule-engine",
+      "to": "harness",
+      "type": "parallel",
+      "label": "规则与 LLM 并存",
+      "source": "storyline"
+    },
+    {
+      "from": "context-engineering",
+      "to": "rag",
+      "type": "depends_on",
+      "label": "编排检索片段",
+      "source": "storyline"
+    },
+    {
+      "from": "context-engineering",
+      "to": "function-calling",
+      "type": "depends_on",
+      "label": "编排工具返回",
+      "source": "storyline"
+    },
+    {
+      "from": "mcp",
+      "to": "openclaw",
+      "type": "related",
+      "label": "渠道个人助理现象",
+      "source": "storyline"
+    },
+    {
+      "from": "harness",
+      "to": "l3-deployment-tiers",
+      "type": "leads_to",
+      "label": "治理分层",
+      "source": "storyline"
+    },
+    {
+      "from": "openclaw",
+      "to": "l3-deployment-tiers",
+      "type": "related",
+      "label": "个人效率 vs 生产流程",
+      "source": "storyline"
+    },
+    {
+      "from": "expert-system",
+      "to": "harness",
+      "type": "related",
+      "label": "可解释审批仍重要",
+      "source": "storyline"
+    },
+    {
+      "from": "scaling-laws",
+      "to": "llm",
+      "type": "depends_on",
+      "label": "Large 为何重要",
+      "source": "storyline"
+    },
+    {
+      "from": "llm",
+      "to": "gpt-3",
+      "type": "leads_to",
+      "label": "GPT-3 破圈实例",
+      "source": "storyline"
+    },
+    {
+      "from": "transformer",
+      "to": "llm",
+      "type": "depends_on",
+      "label": "架构骨架",
+      "source": "storyline"
+    },
+    {
+      "from": "bert",
+      "to": "llm",
+      "type": "related",
+      "label": "预训练家族·理解线",
+      "source": "storyline"
+    },
+    {
+      "from": "gpt-1",
+      "to": "llm",
+      "type": "related",
+      "label": "预训练家族·生成线",
+      "source": "storyline"
+    },
+    {
+      "from": "scaling-laws",
+      "to": "gpt-3",
+      "type": "depends_on",
+      "label": "规模前提",
+      "source": "storyline"
+    },
+    {
+      "from": "expert-system",
+      "to": "1976",
+      "type": "related",
+      "label": "",
+      "source": "bridge"
+    },
+    {
+      "from": "deep-learning",
+      "to": "2012",
+      "type": "related",
+      "label": "",
+      "source": "bridge"
+    },
+    {
+      "from": "embedding",
+      "to": "2013",
+      "type": "related",
+      "label": "",
+      "source": "bridge"
+    },
+    {
+      "from": "transformer",
+      "to": "2017",
+      "type": "related",
+      "label": "",
+      "source": "bridge"
+    },
+    {
+      "from": "scaling-laws",
+      "to": "2020-scaling",
+      "type": "related",
+      "label": "",
+      "source": "bridge"
+    },
+    {
+      "from": "gpt-3",
+      "to": "2020-gpt3",
+      "type": "related",
+      "label": "",
+      "source": "bridge"
+    },
+    {
+      "from": "rag",
+      "to": "2020-rag",
+      "type": "related",
+      "label": "",
+      "source": "bridge"
+    },
+    {
+      "from": "chatgpt",
+      "to": "2022-chatgpt",
+      "type": "related",
+      "label": "",
+      "source": "bridge"
+    },
+    {
+      "from": "react",
+      "to": "2022-react",
+      "type": "related",
+      "label": "",
+      "source": "bridge"
+    },
+    {
+      "from": "function-calling",
+      "to": "2023-tools",
+      "type": "related",
+      "label": "",
+      "source": "bridge"
+    },
+    {
+      "from": "openai-o1",
+      "to": "2024-o1",
+      "type": "related",
+      "label": "",
+      "source": "bridge"
+    },
+    {
+      "from": "deepseek-r1",
+      "to": "2025-r1",
+      "type": "related",
+      "label": "",
+      "source": "bridge"
+    },
+    {
+      "from": "mcp",
+      "to": "2024-mcp",
+      "type": "related",
+      "label": "",
+      "source": "bridge"
+    },
+    {
+      "from": "openclaw",
+      "to": "2026-openclaw",
+      "type": "related",
+      "label": "",
+      "source": "bridge"
+    },
+    {
+      "from": "test-time-compute",
+      "to": "2022-cot",
+      "type": "related",
+      "label": "",
+      "source": "bridge"
+    },
+    {
+      "from": "chain-of-thought",
+      "to": "test-time-compute",
+      "type": "leads_to",
+      "label": "",
+      "source": "bridge"
+    },
+    {
+      "from": "graphrag",
+      "to": "rag",
+      "type": "parallel",
+      "label": "",
+      "source": "bridge"
+    },
+    {
+      "from": "agentic-rag",
+      "to": "rag",
+      "type": "part_of",
+      "label": "",
+      "source": "bridge"
+    },
+    {
+      "from": "langgraph",
+      "to": "agent",
+      "type": "part_of",
+      "label": "",
+      "source": "bridge"
+    },
+    {
+      "from": "crewai",
+      "to": "agent",
+      "type": "part_of",
+      "label": "",
+      "source": "bridge"
+    },
+    {
+      "from": "langchain",
+      "to": "rag",
+      "type": "related",
+      "label": "",
+      "source": "bridge"
+    },
+    {
+      "from": "llamaindex",
+      "to": "rag",
+      "type": "related",
+      "label": "",
+      "source": "bridge"
+    },
+    {
+      "from": "openai",
+      "to": "gpt-3",
+      "type": "part_of",
+      "label": "",
+      "source": "org"
+    },
+    {
+      "from": "openai",
+      "to": "chatgpt",
+      "type": "part_of",
+      "label": "",
+      "source": "org"
+    },
+    {
+      "from": "openai",
+      "to": "2020-gpt3",
+      "type": "related",
+      "label": "",
+      "source": "org"
+    },
+    {
+      "from": "openai",
+      "to": "openai-assistants",
+      "type": "part_of",
+      "label": "",
+      "source": "org"
+    },
+    {
+      "from": "openai",
+      "to": "openai-agents",
+      "type": "part_of",
+      "label": "",
+      "source": "org"
+    },
+    {
+      "from": "openai",
+      "to": "openai-o1",
+      "type": "part_of",
+      "label": "",
+      "source": "org"
+    },
+    {
+      "from": "anthropic",
+      "to": "claude",
+      "type": "part_of",
+      "label": "",
+      "source": "org"
+    },
+    {
+      "from": "anthropic",
+      "to": "claude-tool",
+      "type": "part_of",
+      "label": "",
+      "source": "org"
+    },
+    {
+      "from": "anthropic",
+      "to": "claude-code",
+      "type": "part_of",
+      "label": "",
+      "source": "org"
+    },
+    {
+      "from": "anthropic",
+      "to": "constitutional-ai",
+      "type": "part_of",
+      "label": "",
+      "source": "org"
+    },
+    {
+      "from": "anthropic",
+      "to": "skills",
+      "type": "related",
+      "label": "",
+      "source": "org"
+    },
+    {
+      "from": "google",
+      "to": "gemini",
+      "type": "part_of",
+      "label": "",
+      "source": "org"
+    },
+    {
+      "from": "alibaba",
+      "to": "qwen",
+      "type": "part_of",
+      "label": "",
+      "source": "org"
+    },
+    {
+      "from": "deepseek",
+      "to": "deepseek-v3",
+      "type": "part_of",
+      "label": "",
+      "source": "org"
+    },
+    {
+      "from": "deepseek",
+      "to": "deepseek-r1",
+      "type": "part_of",
+      "label": "",
+      "source": "org"
+    },
+    {
+      "from": "deepseek",
+      "to": "2025-r1",
+      "type": "related",
+      "label": "",
+      "source": "org"
+    },
+    {
+      "from": "pinecone",
+      "to": "milvus",
+      "type": "related",
+      "label": "",
+      "source": "cluster"
+    },
+    {
+      "from": "milvus",
+      "to": "qdrant",
+      "type": "related",
+      "label": "",
+      "source": "cluster"
+    },
+    {
+      "from": "qdrant",
+      "to": "weaviate",
+      "type": "related",
+      "label": "",
+      "source": "cluster"
+    },
+    {
+      "from": "chroma",
+      "to": "pgvector",
+      "type": "related",
+      "label": "",
+      "source": "cluster"
+    },
+    {
+      "from": "faiss",
+      "to": "embedding",
+      "type": "related",
+      "label": "",
+      "source": "cluster"
+    },
+    {
+      "from": "vllm",
+      "to": "ollama",
+      "type": "parallel",
+      "label": "",
+      "source": "cluster"
+    },
+    {
+      "from": "autogen",
+      "to": "ag2",
+      "type": "related",
+      "label": "",
+      "source": "cluster"
+    },
+    {
+      "from": "mistral",
+      "to": "mixtral",
+      "type": "related",
+      "label": "",
+      "source": "cluster"
+    },
+    {
+      "from": "a2a",
+      "to": "agent",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "a2a",
+      "to": "function-calling",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "ag2",
+      "to": "agent",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "ag2",
+      "to": "function-calling",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "agentic-rag",
+      "to": "rag",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "agentic-rag",
+      "to": "embedding",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "autogen",
+      "to": "agent",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "autogen",
+      "to": "function-calling",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "chain-of-thought",
+      "to": "rag",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "chatglm",
+      "to": "gpt-3",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "chatglm",
+      "to": "transformer",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "chroma",
+      "to": "rag",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "chroma",
+      "to": "embedding",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "claude",
+      "to": "gpt-3",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "claude",
+      "to": "transformer",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "claude-code",
+      "to": "chatgpt",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "claude-code",
+      "to": "agent",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "claude-tool",
+      "to": "agent",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "claude-tool",
+      "to": "function-calling",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "computer-use",
+      "to": "agent",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "computer-use",
+      "to": "function-calling",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "constitutional-ai",
+      "to": "gpt-3",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "constitutional-ai",
+      "to": "transformer",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "coze",
+      "to": "rag",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "coze",
+      "to": "agent",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "crewai",
+      "to": "agent",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "crewai",
+      "to": "function-calling",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "cursor",
+      "to": "chatgpt",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "cursor",
+      "to": "agent",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "deepseek-v3",
+      "to": "gpt-3",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "deepseek-v3",
+      "to": "transformer",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "dify",
+      "to": "rag",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "dify",
+      "to": "agent",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "faiss",
+      "to": "rag",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "gemini",
+      "to": "gpt-3",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "gemini",
+      "to": "transformer",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "github-copilot",
+      "to": "chatgpt",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "github-copilot",
+      "to": "agent",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "glm",
+      "to": "gpt-3",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "glm",
+      "to": "transformer",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "graphrag",
+      "to": "kg",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "graphrag",
+      "to": "rag",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "hyde",
+      "to": "rag",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "hyde",
+      "to": "embedding",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "kg",
+      "to": "rag",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "langchain",
+      "to": "embedding",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "langfuse",
+      "to": "harness",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "langfuse",
+      "to": "open-weights",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "langgraph",
+      "to": "agent",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "langgraph",
+      "to": "function-calling",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "langsmith",
+      "to": "harness",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "langsmith",
+      "to": "open-weights",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "llama",
+      "to": "gpt-3",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "llama",
+      "to": "transformer",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "llamaindex",
+      "to": "embedding",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "llamaindex-agents",
+      "to": "agent",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "llamaindex-agents",
+      "to": "function-calling",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "lora-qlora",
+      "to": "gpt-3",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "lora-qlora",
+      "to": "transformer",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "milvus",
+      "to": "rag",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "milvus",
+      "to": "embedding",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "mistral",
+      "to": "gpt-3",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "mistral",
+      "to": "transformer",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "mixtral",
+      "to": "gpt-3",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "mixtral",
+      "to": "transformer",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "moe",
+      "to": "gpt-3",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "moe",
+      "to": "transformer",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "multi-query",
+      "to": "rag",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "multi-query",
+      "to": "embedding",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "ollama",
+      "to": "harness",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "ollama",
+      "to": "open-weights",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "ontology",
+      "to": "kg",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "ontology",
+      "to": "rag",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "openai-agents",
+      "to": "agent",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "openai-agents",
+      "to": "function-calling",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "openai-assistants",
+      "to": "agent",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "openai-assistants",
+      "to": "function-calling",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "palantir-foundry",
+      "to": "kg",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "palantir-foundry",
+      "to": "rag",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "perplexity",
+      "to": "chatgpt",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "perplexity",
+      "to": "agent",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "pgvector",
+      "to": "rag",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "pgvector",
+      "to": "embedding",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "pinecone",
+      "to": "rag",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "pinecone",
+      "to": "embedding",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "plan-and-execute",
+      "to": "agent",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "plan-and-execute",
+      "to": "function-calling",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "qdrant",
+      "to": "rag",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "qdrant",
+      "to": "embedding",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "query-rewriting",
+      "to": "rag",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "query-rewriting",
+      "to": "embedding",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "qwen",
+      "to": "gpt-3",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "qwen",
+      "to": "transformer",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "ragas",
+      "to": "rag",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "ragas",
+      "to": "embedding",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "sglang",
+      "to": "harness",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "sglang",
+      "to": "open-weights",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "tgi",
+      "to": "harness",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "tgi",
+      "to": "open-weights",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "vllm",
+      "to": "harness",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "vllm",
+      "to": "open-weights",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "weaviate",
+      "to": "rag",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    },
+    {
+      "from": "weaviate",
+      "to": "embedding",
+      "type": "related",
+      "label": "keyword→hub",
+      "source": "coverage-hub"
+    }
+  ],
+  "stats": {
+    "nodes": 159,
+    "edges": 195,
+    "withDeck": 89,
+    "deckPrimaries": 89
+  },
+  "eraEnds": {
+    "part-0": 2005.99,
+    "part-1": 2016.99,
+    "part-2": 2021.99,
+    "part-3": 2023.99,
+    "part-4": 2026.99
+  },
+  "deckAnchorPolicy": "One primary node per epoch: deckId = epochs-data.json id; run enrich-graph.py for refs.deckIndex."
+}

@@ -1,0 +1,300 @@
+{
+  "version": 1,
+  "scope": "storyline-main",
+  "edges": [
+    {
+      "from": "business-digitalization",
+      "to": "expert-system",
+      "type": "leads_to",
+      "label": "数据在系统里但仍靠人搬"
+    },
+    {
+      "from": "expert-system",
+      "to": "rule-engine",
+      "type": "part_of",
+      "label": "规则引擎落地"
+    },
+    {
+      "from": "expert-system",
+      "to": "machine-learning",
+      "type": "leads_to",
+      "label": "规则写不完→从数据学"
+    },
+    {
+      "from": "machine-learning",
+      "to": "web-search",
+      "type": "related",
+      "label": "搜索/推荐第一批后台 AI"
+    },
+    {
+      "from": "machine-learning",
+      "to": "deep-learning",
+      "type": "leads_to",
+      "label": "表示学习突破"
+    },
+    {
+      "from": "deep-learning",
+      "to": "embedding",
+      "type": "leads_to",
+      "label": "稠密向量表示"
+    },
+    {
+      "from": "embedding",
+      "to": "transformer",
+      "type": "leads_to",
+      "label": "通向统一语言核心"
+    },
+    {
+      "from": "transformer",
+      "to": "scaling-laws",
+      "type": "related",
+      "label": "规模可预测"
+    },
+    {
+      "from": "transformer",
+      "to": "gpt-3",
+      "type": "leads_to",
+      "label": "预训练+续写路线"
+    },
+    {
+      "from": "gpt-3",
+      "to": "in-context-learning",
+      "type": "part_of",
+      "label": "Few-shot 在 Prompt"
+    },
+    {
+      "from": "gpt-3",
+      "to": "open-weights",
+      "type": "parallel",
+      "label": "API vs 开源权重"
+    },
+    {
+      "from": "gpt-3",
+      "to": "sft",
+      "type": "leads_to",
+      "label": "行为飘→要对齐"
+    },
+    {
+      "from": "sft",
+      "to": "rlhf",
+      "type": "parallel",
+      "label": "SFT + RLHF/DPO"
+    },
+    {
+      "from": "rlhf",
+      "to": "chatgpt",
+      "type": "leads_to",
+      "label": "对齐产品化"
+    },
+    {
+      "from": "chatgpt",
+      "to": "token",
+      "type": "leads_to",
+      "label": "进入使用层"
+    },
+    {
+      "from": "token",
+      "to": "context-window",
+      "type": "related",
+      "label": "共享上下文预算"
+    },
+    {
+      "from": "context-window",
+      "to": "prompt-engineering",
+      "type": "related",
+      "label": "装进模型的信息设计"
+    },
+    {
+      "from": "prompt-engineering",
+      "to": "context-engineering",
+      "type": "leads_to",
+      "label": "工程化升级版 L13"
+    },
+    {
+      "from": "chatgpt",
+      "to": "hallucination",
+      "type": "related",
+      "label": "无企业私有政策"
+    },
+    {
+      "from": "hallucination",
+      "to": "rag",
+      "type": "leads_to",
+      "label": "必须有据"
+    },
+    {
+      "from": "hallucination",
+      "to": "function-calling",
+      "type": "leads_to",
+      "label": "必须可验证"
+    },
+    {
+      "from": "embedding",
+      "to": "rag",
+      "type": "depends_on",
+      "label": "索引与提问同模型"
+    },
+    {
+      "from": "rag",
+      "to": "chunking",
+      "type": "part_of",
+      "label": "切片"
+    },
+    {
+      "from": "rag",
+      "to": "hybrid-search",
+      "type": "part_of",
+      "label": "BM25+向量"
+    },
+    {
+      "from": "rag",
+      "to": "rerank",
+      "type": "part_of",
+      "label": "精排"
+    },
+    {
+      "from": "rag",
+      "to": "citation-grounding",
+      "type": "part_of",
+      "label": "强制引用"
+    },
+    {
+      "from": "context-window",
+      "to": "rag",
+      "type": "depends_on",
+      "label": "片段+工具占预算"
+    },
+    {
+      "from": "rag",
+      "to": "function-calling",
+      "type": "leads_to",
+      "label": "知道≠能办"
+    },
+    {
+      "from": "function-calling",
+      "to": "agent",
+      "type": "leads_to",
+      "label": "多步与状态"
+    },
+    {
+      "from": "agent",
+      "to": "react",
+      "type": "part_of",
+      "label": "Thought-Action-Obs"
+    },
+    {
+      "from": "rag",
+      "to": "function-calling",
+      "type": "parallel",
+      "label": "文档 vs API 常并用"
+    },
+    {
+      "from": "react",
+      "to": "test-time-compute",
+      "type": "parallel",
+      "label": "外挂循环 vs 内化推理"
+    },
+    {
+      "from": "test-time-compute",
+      "to": "openai-o1",
+      "type": "part_of",
+      "label": "o 系列"
+    },
+    {
+      "from": "test-time-compute",
+      "to": "deepseek-r1",
+      "type": "part_of",
+      "label": "R1 开源推理"
+    },
+    {
+      "from": "agent",
+      "to": "deepseek-r1",
+      "type": "related",
+      "label": "Planner R1 + 小模型执行"
+    },
+    {
+      "from": "agent",
+      "to": "skills",
+      "type": "leads_to",
+      "label": "能力包复用"
+    },
+    {
+      "from": "skills",
+      "to": "mcp",
+      "type": "related",
+      "label": "能力单元 vs 连接层"
+    },
+    {
+      "from": "agent",
+      "to": "harness",
+      "type": "depends_on",
+      "label": "无 Harness 勿谈投产"
+    },
+    {
+      "from": "harness",
+      "to": "human-in-the-loop",
+      "type": "part_of",
+      "label": "改价须人批"
+    },
+    {
+      "from": "harness",
+      "to": "mcp",
+      "type": "related",
+      "label": "MCP 不含审批"
+    },
+    {
+      "from": "rule-engine",
+      "to": "harness",
+      "type": "parallel",
+      "label": "规则与 LLM 并存"
+    },
+    {
+      "from": "context-engineering",
+      "to": "rag",
+      "type": "depends_on",
+      "label": "编排检索片段"
+    },
+    {
+      "from": "context-engineering",
+      "to": "function-calling",
+      "type": "depends_on",
+      "label": "编排工具返回"
+    },
+    {
+      "from": "mcp",
+      "to": "openclaw",
+      "type": "related",
+      "label": "渠道个人助理现象"
+    },
+    {
+      "from": "harness",
+      "to": "l3-deployment-tiers",
+      "type": "leads_to",
+      "label": "治理分层"
+    },
+    {
+      "from": "openclaw",
+      "to": "l3-deployment-tiers",
+      "type": "related",
+      "label": "个人效率 vs 生产流程"
+    },
+    {
+      "from": "expert-system",
+      "to": "harness",
+      "type": "related",
+      "label": "可解释审批仍重要"
+    },
+    {
+      "from": "web-search",
+      "to": "rag",
+      "type": "related",
+      "label": "检索思想一脉"
+    },
+    {
+      "from": "scaling-laws",
+      "to": "gpt-3",
+      "type": "depends_on",
+      "label": "规模前提"
+    }
+  ]
+}

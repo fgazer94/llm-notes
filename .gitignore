@@ -1,0 +1,45 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build / cache
+build/
+dist/
+.cache/
+.chrome-cache/
+_export-test/
+export/
+
+# Large / sensitive local materials (keep local, never commit)
+*.pptx
+*.ppt
+*.key
+/secrets/
+.env
+.env.local
+
+# Logs
+*.log
+logs/
