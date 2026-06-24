@@ -1307,8 +1307,140 @@
     "tier": "core"
   },
   {
-    "id": "diffusion-models",
+    "id": "token",
     "ym": "2020.06",
+    "sub": "Token",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Token",
+    "headlineZh": "词元 · 计价单位",
+    "typeLabelEn": "Engineering · Billing",
+    "scenarioEn": "LLM price per token—~0.75 English words; Chinese costs more due to Unicode tokenization.",
+    "scenarioZh": "LLM 按 Token 计价——约 0.75 个英文单词；中文因 Unicode 编码更贵。",
+    "en": "Tokens are the atomic units LLMs read and write—pricing, context limits, and tokenization strategy all hinge on this.",
+    "zh": "词元是 LLM 读写的基本单位——计价、上下文上限、分词策略都以此为基准。",
+    "bgEn": "Byte-Pair Encoding (BPE) and subword tokenization balance vocabulary size and expressiveness.",
+    "bg": "BPE 与子词分词",
+    "problemEn": "Teams needed a consistent billing and usage model as APIs became the standard delivery.",
+    "problem": "计价 · 用量统计 · 成本预估",
+    "peopleEn": "OpenAI · HuggingFace",
+    "source": "GPT-3 API Documentation (2020)",
+    "relatedTags": [
+      "BPE",
+      "Subword",
+      "Billing"
+    ],
+    "subs": [
+      {
+        "en": "~0.75 words ≈ 1 token",
+        "zh": "约 0.75 词 ≈ 1 token"
+      },
+      {
+        "en": "Chinese denser → costlier",
+        "zh": "中文密度高 → 更贵"
+      },
+      {
+        "en": "Tokenization affects quality",
+        "zh": "分词策略影响输出质量"
+      }
+    ],
+    "chainUp": "GPT-3 · LLM API",
+    "chainOut": "→ Context Window · Prompt Engineering",
+    "notes": "<p class=\"notes-timing\"><strong>~40 sec</strong></p><p><span class=\"notes-en\"><strong>Token</strong> is LLM's atomic unit—pricing, limits, and tokenization all build on this.</span><br><span class=\"notes-zh\"><strong>词元</strong>是 LLM 的原子单位——计价、限制、分词都以此为基准。</span></p><p><span class=\"notes-en\">~0.75 English words per token; Chinese costs more due to Unicode.</span><br><span class=\"notes-zh\">约 0.75 英文词等于 1 token；中文因 Unicode 更贵。</span></p><p class=\"notes-bridge\"><span class=\"notes-en\"><em>Next →</em> 2020.07 — how many tokens fit: <strong>Context Window</strong>.</span><br><span class=\"notes-zh\"><em>下一格 →</em> 2020 年 7 月——能塞多少 token：<strong>上下文窗口</strong>。</span></p>",
+    "contentStatus": "curated",
+    "tier": "ref"
+  },
+  {
+    "id": "context-window",
+    "ym": "2020.07",
+    "sub": "Context Window",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Context Window",
+    "headlineZh": "上下文窗口",
+    "typeLabelEn": "Engineering · Architecture",
+    "scenarioEn": "GPT-3 had ~4K tokens—enough for a few paragraphs, not entire policy documents.",
+    "scenarioZh": "GPT-3 窗口约 4K token——能塞几段话，塞不完整本政策文档。",
+    "en": "Context window limits how many tokens the model sees at once—bigger windows enable longer documents, more RAG chunks, richer conversation history.",
+    "zh": "上下文窗口限制模型一次能看到多少 token——更大的窗口支持长文档、更多 RAG 片段、更丰富的对话历史。",
+    "bgEn": "Transformer self-attention O(n²) complexity made long contexts expensive; kv-cache and ring attention later eased this.",
+    "bg": "Self-Attention O(n²) · KV-cache 缓解",
+    "problemEn": "Users wanted to feed entire contracts, long reports, or full conversation history—not just snippets.",
+    "problem": "长文档 · 完整合同 · 跨会话记忆",
+    "peopleEn": "OpenAI · Anthropic",
+    "source": "GPT-3 Paper · Claude Context Window milestones",
+    "relatedTags": [
+      "KV-cache",
+      "Ring Attention",
+      "Long Context"
+    ],
+    "subs": [
+      {
+        "en": "4K → 8K → 32K → 100K → 200K",
+        "zh": "窗口增长路径"
+      },
+      {
+        "en": "Trade-off: memory, compute, latency",
+        "zh": "权衡：内存、算力、延迟"
+      },
+      {
+        "en": "RAG leverages window for chunks",
+        "zh": "RAG 用窗口塞片段"
+      }
+    ],
+    "chainUp": "Token · GPT-3",
+    "chainOut": "→ Prompt · RAG chunks",
+    "notes": "<p class=\"notes-timing\"><strong>~40 sec</strong></p><p><span class=\"notes-en\"><strong>Context Window</strong> limits what the model sees—4K → 8K → 32K → 200K tokens over years.</span><br><span class=\"notes-zh\"><strong>上下文窗口</strong>限制模型能看到什么——从 4K 增到 200K token。</span></p><p><span class=\"notes-en\">RAG fills this window with retrieved chunks; long contracts need large windows.</span><br><span class=\"notes-zh\">RAG 用这个窗口塞检索片段；长合同需要大窗口。</span></p><p class=\"notes-bridge\"><span class=\"notes-en\"><em>Next →</em> 2020.08 — how to talk to models: <strong>Prompt</strong>.</span><br><span class=\"notes-zh\"><em>下一格 →</em> 2020 年 8 月——怎么跟模型说话：<strong>Prompt</strong>。</span></p>",
+    "contentStatus": "curated",
+    "tier": "ref"
+  },
+  {
+    "id": "prompt",
+    "ym": "2020.08",
+    "sub": "Prompt",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Prompt",
+    "headlineZh": "提示词 · 模型指令",
+    "typeLabelEn": "Engineering · Interaction",
+    "scenarioEn": "Write role, task, constraints, and examples in the input—steer model behavior without code.",
+    "scenarioZh": "在输入里写角色、任务、约束、例子——不用代码就能引导模型行为。",
+    "en": "Prompt engineering: structured instructions plus examples to elicit desired outputs—human-model interface language.",
+    "zh": "提示词工程：结构化指令加例子来引导输出——人机界面的自然语言编程。",
+    "bgEn": "GPT-3 in-context learning made prompts the new control surface—replacing many fine-tunes.",
+    "bg": "GPT-3 上下文学习 · 替代微调",
+    "problemEn": "Teams needed a way to adapt model behavior quickly across tasks without retraining.",
+    "problem": "快速适配多任务 · 无需重训练",
+    "peopleEn": "OpenAI · Community",
+    "source": "Language Models are Few-Shot Learners (2020)",
+    "relatedTags": [
+      "Zero-shot",
+      "Few-shot",
+      "Chain-of-Thought"
+    ],
+    "subs": [
+      {
+        "en": "Role · Task · Constraint · Example",
+        "zh": "角色·任务·约束·示例"
+      },
+      {
+        "en": "Zero-shot → Few-shot → CoT",
+        "zh": "提示技巧演进"
+      },
+      {
+        "en": "≠ code deployment",
+        "zh": "区别于代码部署"
+      }
+    ],
+    "chainUp": "Context Window · GPT-3",
+    "chainOut": "→ Chain-of-Thought · Prompt Patterns",
+    "notes": "<p class=\"notes-timing\"><strong>~50 sec</strong></p><p><span class=\"notes-en\"><strong>Prompt</strong> is how we steer models—role, task, constraints, examples, no code.</span><br><span class=\"notes-zh\"><strong>提示词</strong>是我们引导模型的方式——角色、任务、约束、示例，不用写代码。</span></p><p><span class=\"notes-en\">From zero-shot to few-shot to chain-of-thought—prompt patterns keep evolving.</span><br><span class=\"notes-zh\">从 zero-shot 到 few-shot 到 chain-of-thought——提示模式持续进化。</span></p><p class=\"notes-bridge\"><span class=\"notes-en\"><em>Next →</em> 2020.08 — diffusion models for images (quick).</span><br><span class=\"notes-zh\"><em>下一格 →</em> 2020 年 8 月——扩散模型（快速）。</span></p>",
+    "contentStatus": "curated",
+    "tier": "ref"
+  },
+  {
+    "id": "diffusion-models",
+    "ym": "2020.08",
     "sub": "Diffusion Models",
     "type": "milestone",
     "bilingualLayout": "editorial",
@@ -1389,13 +1521,189 @@
     "chainOut": "→ VectorDB · Hybrid · GraphRAG",
     "img": "ppt/reference-assets/curated/static/ref/rag-agentic-medium.webp",
     "imgCap": "Agentic RAG — query rewrite · source routing · retrieve · relevance loop · Medium",
-    "notes": "<p class=\"notes-timing\"><strong>~1 min · ◆ Retrieve then generate</strong></p><p><span class=\"notes-en\"><strong>RAG</strong>: retrieve relevant documents, then generate—reduce hallucination, add fresh facts.</span><br><span class=\"notes-zh\"><strong>RAG</strong>：先检索相关文档，再生成——减少幻觉，加入新事实。</span></p><p><span class=\"notes-en\">Vectors meet enterprise knowledge—this bridge connects Word2Vec era to production agents.</span><br><span class=\"notes-zh\">向量遇上企业知识——这座桥把 Word2Vec 时代连到生产级 Agent。</span></p><p class=\"notes-bridge\"><span class=\"notes-en\"><em>Next →</em> 2021 — efficient adaptation: LoRA; multimodal: CLIP.</span><br><span class=\"notes-zh\"><em>下一格 →</em> 2021 年——高效适配 LoRA；多模态 CLIP。</span></p>",
+    "notes": "<p class=\"notes-timing\"><strong>~1 min · ◆ Retrieve then generate</strong></p><p><span class=\"notes-en\"><strong>RAG</strong>: retrieve relevant documents, then generate—reduce hallucination, add fresh facts.</span><br><span class=\"notes-zh\"><strong>RAG</strong>：先检索相关文档，再生成——减少幻觉，加入新事实。</span></p><p><span class=\"notes-en\">Vectors meet enterprise knowledge—this bridge connects Word2Vec era to production agents.</span><br><span class=\"notes-zh\">向量遇上企业知识——这座桥把 Word2Vec 时代连到生产级 Agent。</span></p><p class=\"notes-bridge\"><span class=\"notes-en\"><em>Next →</em> 2020.11 — before retrieval: <strong>Chunk</strong>.</span><br><span class=\"notes-zh\"><em>下一格 →</em> 2020 年 11 月——检索之前：<strong>分块</strong>。</span></p>",
     "contentStatus": "curated",
     "tier": "key"
   },
   {
+    "id": "chunk",
+    "ym": "2020.11",
+    "sub": "Chunk",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Chunk",
+    "headlineZh": "文档分块",
+    "typeLabelEn": "Engineering · RAG",
+    "scenarioEn": "Split policy PDF into 300–500 character chunks before embedding—too small loses context, too large dilutes relevance.",
+    "scenarioZh": "把政策 PDF 切成 300–500 字的块再 embedding——太小丢失上下文，太大冲淡相关性。",
+    "en": "Chunk strategy balances context preservation vs retrieval precision—overlap chunks help avoid losing information at cuts.",
+    "zh": "分块策略平衡上下文保留与检索精度——重叠块避免切缝信息丢失。",
+    "bgEn": "Documents exceed context window; naive splitting can break semantic boundaries (e.g., paragraph mid-sentence).",
+    "bg": "文档超窗口 · 粗切破坏语义",
+    "problemEn": "Teams needed a way to fit large documents into context windows while preserving meaning and enabling precise retrieval.",
+    "problem": "上下文窗口有限 · 需保留语义",
+    "peopleEn": "LangChain · Community",
+    "source": "LangChain Chunking Documentation · RAG Best Practices",
+    "relatedTags": [
+      "Overlap",
+      "Semantic Splitting",
+      "Window"
+    ],
+    "subs": [
+      {
+        "en": "Fixed-size · Semantic · Markdown-aware",
+        "zh": "固定大小 · 语义感知 · Markdown 友好"
+      },
+      {
+        "en": "Overlap avoids cut info loss",
+        "zh": "重叠避免切缝丢失"
+      },
+      {
+        "en": "Trade-off: context vs precision",
+        "zh": "权衡：上下文 vs 精度"
+      }
+    ],
+    "chainUp": "RAG",
+    "chainOut": "→ Hybrid Search · Rerank",
+    "notes": "<p class=\"notes-timing\"><strong>~40 sec</strong></p><p><span class=\"notes-en\"><strong>Chunk</strong> splits documents before embedding—size and strategy affect retrieval quality.</span><br><span class=\"notes-zh\"><strong>分块</strong>在 embedding 前切文档——大小和策略影响检索质量。</span></p><p><span class=\"notes-en\">Overlap chunks avoid losing info at cuts; semantic splitting respects paragraph boundaries.</span><br><span class=\"notes-zh\">重叠块避免切缝丢失；语义切分尊重段落边界。</span></p><p class=\"notes-bridge\"><span class=\"notes-en\"><em>Next →</em> 2020.12 — vector + keyword: <strong>Hybrid Search</strong>.</span><br><span class=\"notes-zh\"><em>下一格 →</em> 2020 年 12 月——向量+关键词：<strong>混合检索</strong>。</span></p>",
+    "contentStatus": "curated",
+    "tier": "ref"
+  },
+  {
+    "id": "hybrid-search",
+    "ym": "2020.12",
+    "sub": "Hybrid Search",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Hybrid Search",
+    "headlineZh": "混合检索",
+    "typeLabelEn": "Engineering · RAG",
+    "scenarioEn": "Combine vector similarity with keyword search (BM25)—semantic meaning plus exact term matching.",
+    "scenarioZh": "向量相似度 + 关键词搜索（BM25）——语义理解 + 精确词匹配。",
+    "en": "Hybrid search fuses vector embeddings and keyword relevance—RAG pipelines get both semantic drift and exact matches.",
+    "zh": "混合检索融合向量嵌入与关键词相关性——RAG 管线同时获得语义漂移和精确匹配。",
+    "bgEn": "Pure vector search misses exact product IDs, codes, or rare names; pure keyword misses semantic paraphrases.",
+    "bg": "纯向量漏精确词号 · 纯关键词漏语义",
+    "problemEn": "Users expected both semantic understanding (paraphrases) and exact matching (part numbers, codes) in the same search.",
+    "problem": "语义理解 + 精确匹配需求",
+    "peopleEn": "Pinecone · Weaviate · Community",
+    "source": "Hybrid Search Best Practices · VectorDB Documentation",
+    "relatedTags": [
+      "BM25",
+      "Reciprocal Rank Fusion",
+      "Vector + Keyword"
+    ],
+    "subs": [
+      {
+        "en": "Vector embeddings",
+        "zh": "向量嵌入"
+      },
+      {
+        "en": "Keyword BM25",
+        "zh": "关键词 BM25"
+      },
+      {
+        "en": "Reciprocal Rank Fusion (RRF)",
+        "zh": "倒数排名融合"
+      }
+    ],
+    "chainUp": "Chunk · RAG",
+    "chainOut": "→ Rerank",
+    "notes": "<p class=\"notes-timing\"><strong>~40 sec</strong></p><p><span class=\"notes-en\"><strong>Hybrid Search</strong> combines vector and keyword—semantic meaning plus exact matches.</span><br><span class=\"notes-zh\"><strong>混合检索</strong>结合向量和关键词——语义理解加精确匹配。</span></p><p><span class=\"notes-en\">Product IDs and codes need keyword; paraphrases need vectors—fusion gives both.</span><br><span class=\"notes-zh\">产品号需要关键词；改写需要向量——融合兼顾。</span></p><p class=\"notes-bridge\"><span class=\"notes-en\"><em>Next →</em> 2021.01 — post-retrieval precision: <strong>Rerank</strong>.</span><br><span class=\"notes-zh\"><em>下一格 →</em> 2021 年 1 月——检索后精排：<strong>重排</strong>。</span></p>",
+    "contentStatus": "curated",
+    "tier": "ref"
+  },
+  {
+    "id": "rerank",
+    "ym": "2021.01",
+    "sub": "Rerank",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Rerank",
+    "headlineZh": "重排",
+    "typeLabelEn": "Engineering · RAG",
+    "scenarioEn": "After retrieving top-50 chunks, use a smaller, specialized model to reorder and pick top-10 for the prompt.",
+    "scenarioZh": "先检索 top-50 块，再用更小的专用模型重排选出 top-10 进 prompt。",
+    "en": "Reranking refines retrieval results—a cross-encoder re-scores top candidates before feeding to the generator.",
+    "zh": "重排精炼检索结果——交叉编码器在进生成器前对候选重新打分。",
+    "bgEn": "Bi-encoders are fast but coarse; cross-encoders are accurate but slow—rerank combines strengths.",
+    "bg": "Bi-encoder 快但粗 · Cross-encoder 准但慢",
+    "problemEn": "Teams needed better precision than initial retrieval—only the most relevant chunks should enter context.",
+    "problem": "检索后需精筛上下文",
+    "peopleEn": "Cohere · Sentence-Transformers · Community",
+    "source": "Reranking Models · Sentence-Transformers Cross-Encoder",
+    "relatedTags": [
+      "Cross-encoder",
+      "Bi-encoder",
+      "Precision"
+    ],
+    "subs": [
+      {
+        "en": "Retrieve 50 → Rerank → Keep 10",
+        "zh": "检索 50 → 重排 → 留 10"
+      },
+      {
+        "en": "Cross-encoder reranker",
+        "zh": "交叉编码器重排"
+      },
+      {
+        "en": "Latency vs accuracy trade-off",
+        "zh": "延迟 vs 精度权衡"
+      }
+    ],
+    "chainUp": "Hybrid Search · Chunk",
+    "chainOut": "→ Citation",
+    "notes": "<p class=\"notes-timing\"><strong>~40 sec</strong></p><p><span class=\"notes-en\"><strong>Rerank</strong> refines retrieval results—cross-encoder re-scores candidates before generation.</span><br><span class=\"notes-zh\"><strong>重排</strong>精炼检索结果——交叉编码器在生成前重打分。</span></p><p><span class=\"notes-en\">Retrieve 50, rerank to 10—context window only gets the best matches.</span><br><span class=\"notes-zh\">检索 50、重排到 10——上下文窗口只进最匹配的。</span></p><p class=\"notes-bridge\"><span class=\"notes-en\"><em>Next →</em> 2021.02 — make answers traceable: <strong>Citation</strong>.</span><br><span class=\"notes-zh\"><em>下一格 →</em> 2021 年 2 月——答案可追溯：<strong>引用</strong>。</span></p>",
+    "contentStatus": "curated",
+    "tier": "ref"
+  },
+  {
+    "id": "citation",
+    "ym": "2021.02",
+    "sub": "Citation",
+    "type": "milestone",
+    "bilingualLayout": "editorial",
+    "headlineEn": "Citation",
+    "headlineZh": "引用 · 出处",
+    "typeLabelEn": "Engineering · Governance",
+    "scenarioEn": "Every fact in the answer cites its source chapter—compliance teams can verify claims against approved documents.",
+    "scenarioZh": "回答中每条事实标注出处章节——合规团队可对照已批准文档核查声明。",
+    "en": "Citations ground outputs in retrievable sources—users verify claims; hallucinations become obvious when uncited.",
+    "zh": "引用让输出扎根于可检索来源——用户核查声明；幻觉因无引用而显眼。",
+    "bgEn": "LLM hallucinations caused liability concerns; regulators and compliance teams demanded traceability.",
+    "bg": "幻觉责任 · 合规要求可追溯",
+    "problemEn": "Enterprises needed to trust LLM outputs in regulated work—facts must be verifiable from approved documents.",
+    "problem": "合规场景需可审计 · 事实可核查",
+    "peopleEn": "RAG community · Compliance teams",
+    "source": "RAG Best Practices · AI Governance Guidelines",
+    "relatedTags": [
+      "Grounding",
+      "Traceability",
+      "Audit"
+    ],
+    "subs": [
+      {
+        "en": "Source document · Page · Section",
+        "zh": "来源文档·页码·章节"
+      },
+      {
+        "en": "Uncited = suspicious",
+        "zh": "无引用 = 可疑"
+      },
+      {
+        "en": "Required for compliance",
+        "zh": "合规必备"
+      }
+    ],
+    "chainUp": "Rerank · RAG",
+    "chainOut": "→ LoRA · CLIP",
+    "notes": "<p class=\"notes-timing\"><strong>~40 sec</strong></p><p><span class=\"notes-en\"><strong>Citation</strong> grounds answers in sources—users verify claims; uncited content is suspicious.</span><br><span class=\"notes-zh\"><strong>引用</strong>让答案扎根于来源——用户核查声明；无引用内容可疑。</span></p><p><span class=\"notes-en\">Compliance work requires traceability—cite document, page, section.</span><br><span class=\"notes-zh\">合规工作需要可追溯——标注文档、页码、章节。</span></p><p class=\"notes-bridge\"><span class=\"notes-en\"><em>Next →</em> 2021 — efficient adaptation: LoRA; multimodal: CLIP.</span><br><span class=\"notes-zh\"><em>下一格 →</em> 2021 年——高效适配 LoRA；多模态 CLIP。</span></p>",
+    "contentStatus": "curated",
+    "tier": "ref"
+  },
+  {
     "id": "lora",
-    "ym": "2021.00",
+    "ym": "2021.03",
     "sub": "LoRA",
     "type": "milestone",
     "bilingualLayout": "editorial",

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" role="img" aria-label="GraphRAG indexing pipeline">
+  <defs>
+    <style>
+      .title { font: 700 18px system-ui, sans-serif; fill: #002733; }
+      .label { font: 600 12px system-ui, sans-serif; fill: #002733; }
+      .sub { font: 11px system-ui, sans-serif; fill: #335866; }
+      .node { fill: #f4faf9; stroke: #008C82; stroke-width: 2; }
+      .fork { fill: #e6f3f1; stroke: #002733; stroke-width: 1.5; }
+      .arrow { stroke: #008C82; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#008C82"/>
+    </marker>
+  </defs>
+  <text x="450" y="28" text-anchor="middle" class="title">GraphRAG Indexing Pipeline (Microsoft GraphRAG, MIT)</text>
+  <text x="450" y="48" text-anchor="middle" class="sub">Documents to graph + community reports for hierarchical retrieval</text>
+
+  <rect x="20" y="88" width="120" height="44" rx="8" class="node"/>
+  <text x="80" y="108" text-anchor="middle" class="label">Load</text>
+  <text x="80" y="122" text-anchor="middle" class="sub">Documents</text>
+
+  <rect x="170" y="88" width="120" height="44" rx="8" class="node"/>
+  <text x="230" y="108" text-anchor="middle" class="label">Chunk</text>
+  <text x="230" y="122" text-anchor="middle" class="sub">TextUnits</text>
+
+  <rect x="320" y="68" width="130" height="44" rx="8" class="fork"/>
+  <text x="385" y="88" text-anchor="middle" class="label">Extract Graph</text>
+  <text x="385" y="102" text-anchor="middle" class="sub">Entity / Relation</text>
+
+  <rect x="320" y="128" width="130" height="44" rx="8" class="fork"/>
+  <text x="385" y="148" text-anchor="middle" class="label">Extract Claims</text>
+
+  <rect x="320" y="188" width="130" height="44" rx="8" class="fork"/>
+  <text x="385" y="208" text-anchor="middle" class="label">Embed Chunks</text>
+
+  <rect x="490" y="68" width="150" height="44" rx="8" class="node"/>
+  <text x="565" y="88" text-anchor="middle" class="label">Detect Communities</text>
+  <text x="565" y="102" text-anchor="middle" class="sub">Leiden clustering</text>
+
+  <rect x="490" y="128" width="150" height="44" rx="8" class="fork"/>
+  <text x="565" y="148" text-anchor="middle" class="label">Embed Entities</text>
+
+  <rect x="680" y="68" width="160" height="44" rx="8" class="node"/>
+  <text x="760" y="88" text-anchor="middle" class="label">Generate Reports</text>
+  <text x="760" y="102" text-anchor="middle" class="sub">Community Summary</text>
+
+  <rect x="680" y="128" width="160" height="44" rx="8" class="node"/>
+  <text x="760" y="148" text-anchor="middle" class="label">Embed Reports</text>
+  <text x="760" y="162" text-anchor="middle" class="sub">retrieval-ready</text>
+
+  <path class="arrow" d="M140 110 H170"/>
+  <path class="arrow" d="M290 110 H320"/>
+  <path class="arrow" d="M450 90 H490"/>
+  <path class="arrow" d="M640 90 H680"/>
+
+  <text x="450" y="268" text-anchor="middle" class="label">Knowledge Model entities</text>
+  <text x="450" y="288" text-anchor="middle" class="sub">Document, TextUnit, Entity, Relationship, Community, Community Report</text>
+</svg>

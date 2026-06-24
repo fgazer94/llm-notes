@@ -1,8 +1,8 @@
 # 纵向时间轴 · Milestone Deck
 
 > **当前唯一交互主线**：[prototype-dial-v2.html](./prototype-dial-v2.html)（表盘滚轮 + epoch 正文 + 演讲者 `S` / 提词 `N`）  
-> **设计方法**：[DESIGN-METHOD.md](./DESIGN-METHOD.md) · 布局：[LAYOUT-DIAL-v2.md](./LAYOUT-DIAL-v2.md) · 规则：[EPOCH-CONTENT-PLAYBOOK.md](./EPOCH-CONTENT-PLAYBOOK.md) · 演讲者：[PRESENTER-MODE.md](./PRESENTER-MODE.md) · **全览**：[OVERVIEW-MODE.md](./OVERVIEW-MODE.md) · 交付：[DESIGN-DELIVERY.md](./DESIGN-DELIVERY.md)  
-> **v0 弧线版**（勿作彩排入口）：[index.html](./index.html) · [WIREFRAME-v1.md](./WIREFRAME-v1.md)
+> **设计方法**：[DESIGN-METHOD.md](./DESIGN-METHOD.md) · 布局：[LAYOUT-DIAL-v2.md](./LAYOUT-DIAL-v2.md) · 规则：[EPOCH-CONTENT-PLAYBOOK.md](./EPOCH-CONTENT-PLAYBOOK.md) · 演讲者：[PRESENTER-MODE.md](./PRESENTER-MODE.md) · **全览**：[OVERVIEW-MODE.md](./OVERVIEW-MODE.md)  
+> **v0 弧线版**（勿作彩排入口）：[index.html](./index.html)
 
 ## 打开 v2 原型（当前评审）
 
@@ -11,7 +11,7 @@
 **推荐**
 
 ```bash
-cd OntoAgent/docs/topics/ai-llm-workshop/timeline-deck
+cd workshops/ai-llm-workshop/timeline-deck
 ./serve-local.sh 8765
 # → http://127.0.0.1:8765/timeline-deck/prototype-dial-v2.html
 ```
@@ -19,7 +19,7 @@ cd OntoAgent/docs/topics/ai-llm-workshop/timeline-deck
 或 workshop 根目录起服务（与上等价）：
 
 ```bash
-cd OntoAgent/docs/topics/ai-llm-workshop
+cd workshops/ai-llm-workshop
 python3 -m http.server 8765
 # → http://127.0.0.1:8765/timeline-deck/prototype-dial-v2.html
 ```
@@ -50,8 +50,7 @@ python3 -m http.server 8765
 
 | 文件 | 说明 |
 |------|------|
-| [prototype-dial-v2.html](./prototype-dial-v2.html) | **当前主线**：表盘 + **90** 概念（全 `####`）editorial + 演讲者模式 |
-| [DESIGN-DELIVERY.md](./DESIGN-DELIVERY.md) | **设计交付经验**（VW 系统、四问、交付 Checklist；借鉴 web-design-engineer） |
+| [prototype-dial-v2.html](./prototype-dial-v2.html) | **当前主线**：表盘 + **98** 概念 editorial + 演讲者模式 |
 | [PRESENTER-MODE.md](./PRESENTER-MODE.md) | **演讲者模式**（`S`/`N`、双窗同步、逐字稿、`notes`） |
 | [OVERVIEW-MODE.md](./OVERVIEW-MODE.md) | **缩略图全览标准**（`O`/`Esc` · iframe 懒加载 · 复用清单） |
 | [CONCEPT-MAP-MODE.md](./CONCEPT-MAP-MODE.md) | **概念关系图**（`M`/`Esc` · `graph.json` · 双击跳转） |
@@ -64,7 +63,6 @@ python3 -m http.server 8765
 | [HTML-PPT-SKILL-EVAL.md](./HTML-PPT-SKILL-EVAL.md) | **html-ppt-skill** 布局/演讲者模式评估（vendored） |
 | [LAYOUT-DIAL-v2.md](./LAYOUT-DIAL-v2.md) | 左侧表盘布局与交互 |
 | [index.html](./index.html) | v0 弧线版（对照） |
-| [WIREFRAME-v1.md](./WIREFRAME-v1.md) | v1 线框 |
 
 ## 数据源
 
@@ -85,7 +83,7 @@ python3 -m http.server 8765
 从完整观众屏 `#stage`（**含左侧时间轴表盘** + 顶栏/底栏）截图，合并为只读 PDF：
 
 ```bash
-cd OntoAgent/docs/topics/ai-llm-workshop/timeline-deck
+cd workshops/ai-llm-workshop/timeline-deck
 chmod +x scripts/export-pdf.sh   # 首次
 ./scripts/export-pdf.sh
 # → export/AI-LLM-Concept-Timeline-YYYYMMDD.pdf
@@ -98,8 +96,9 @@ chmod +x scripts/export-pdf.sh   # 首次
 
 ## 下一步（Phase 2）
 
-- [x] **90** 条 `####` 迁入 `epochs-data.json`（editorial 统一版式）
+- [x] **98** 条 epoch 迁入 `epochs-data.json`（editorial 统一版式）
 - [x] 改年表 → `python3 build-epochs-data.py` 再生 JSON
 - [x] `parsed` 条目屏上 EN 由 `deck_screen_enrich.py` 生成（可逐条改 `SCREEN_BY_ID`）
-- [ ] 缺图里程碑补 reference-assets
+- [x] `ppt/reference-assets/` 已迁入，当前图片引用可本地加载
+- [ ] 若继续扩展条目，优先同步更新 `CONCEPT-TIMELINE.md` 与 `epochs-curated.json`，避免只改生成物
 

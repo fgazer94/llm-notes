@@ -1,8 +1,8 @@
 # AI LLM Workshop Topic
 
 > **迁移说明**：本目录从 OntoAgent（AOS）仓库迁移至 `llm-notes` 仓库（2026-06）。
-> 迁移时**未带入**：`_vendor/`（第三方仓库副本）、`_archive/`（归档迭代）、`ppt/`（旧 catalog）、客户定制 PPT、`对外演示与视觉设计规范`、timeline-deck 的 `DESIGN-DELIVERY.md` 与 `WIREFRAME-v1.md`（含客户品牌内容）。
-> 因此本目录内对这些路径的引用是**历史遗留**，在 `llm-notes` 仓内不再存在；如需查阅原文件，到 AOS 仓库 `docs/topics/ai-llm-workshop/` 下找。
+> 当前已迁入公开可用的 `ppt/reference-assets/` 作为 timeline-deck 配图素材。
+> 未带入：`_vendor/`（第三方仓库副本）、`_archive/`（归档迭代）、旧 `ppt/catalog*` 流水线、客户定制 PPT、`对外演示与视觉设计规范`、timeline-deck 的 `DESIGN-DELIVERY.md` 与 `WIREFRAME-v1.md`（含客户品牌内容）。如需查阅原文件，到 AOS 仓库 `docs/topics/ai-llm-workshop/` 下找。
 
 ## 定位
 
@@ -26,11 +26,10 @@
 | 3b | **[timeline-deck/prototype-dial-v2.html](./timeline-deck/prototype-dial-v2.html)** | **纵向时间轴（当前主线）**：表盘 · EN 屏 · **`M` 概念图** · **`O` 全览** · **`S` 讲者** · [CONCEPT-MAP-MODE](./timeline-deck/CONCEPT-MAP-MODE.md) · [OVERVIEW-MODE](./timeline-deck/OVERVIEW-MODE.md) |
 | 3c | **[concept-map/](./concept-map/)** | **概念关系图数据**（手工 `graph.json` · `M` 叠加） |
 | 3d | [timeline-deck/index.html](./timeline-deck/index.html) | v0 弧线版（**对照 / 已弃用主线**） |
-| — | `ppt/` | 旧 catalog 流水线，**已废弃** |
-| — | [`_archive/2026-05-ppt-iterations/`](./_archive/2026-05-ppt-iterations/README.md) | 已归档：v0.3–v0.5 叙事稿、文字稿、版本说明 |
-| 参考 | [`ppt/reference-assets/`](./ppt/reference-assets/) · [`ppt/OPEN-SOURCE-DECK-REFERENCES.md`](./ppt/OPEN-SOURCE-DECK-REFERENCES.md) | 图示与开源课程对照（仍可用） |
-| 评估 | [`_vendor/html-ppt-skill/`](./_vendor/html-ppt-skill/) · [`timeline-deck/HTML-PPT-SKILL-EVAL.md`](./timeline-deck/HTML-PPT-SKILL-EVAL.md) | [html-ppt-skill](https://github.com/lewislulu/html-ppt-skill) 布局 & 演讲者模式 |
-| 冻结 | `ppt/index.html`、`ppt/catalog/` | **不再维护**；新 Deck 主线确认后重建或替换 |
+| 参考 | [`ppt/reference-assets/`](./ppt/reference-assets/) | timeline-deck 图示素材（已从 AOS 迁入公开可用部分） |
+| 评估 | [`timeline-deck/HTML-PPT-SKILL-EVAL.md`](./timeline-deck/HTML-PPT-SKILL-EVAL.md) | html-ppt-skill 布局 & 演讲者模式评估；原 `_vendor/` 不在本仓 |
+| 历史 | `_archive/2026-05-ppt-iterations/` | 归档叙事稿、文字稿、版本说明；不在本仓，如需查阅回 AOS |
+| 冻结 | `ppt/index.html`、`ppt/catalog/` | 旧 catalog 流水线，**不再维护**；本仓只保留 `ppt/reference-assets/` |
 
 ---
 

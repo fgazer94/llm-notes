@@ -1,6 +1,6 @@
 # AI LLM Workshop · guizang Deck（重建版）
 
-> **2026-06**：摒弃旧 `ppt/catalog*` 流水线，**仅**按 [guizang-ppt-skill](../_vendor/guizang-ppt-skill/SKILL.md) + [STORYLINE.md](../STORYLINE.md) 重建。
+> **2026-06**：摒弃旧 `ppt/catalog*` 流水线，按 guizang-ppt-skill 风格规范 + [STORYLINE.md](../STORYLINE.md) 重建。原 `_vendor/guizang-ppt-skill/` 未迁入本仓。
 
 ## 风格
 
@@ -22,7 +22,7 @@
 ## 使用
 
 ```bash
-cd OntoAgent/docs/topics/ai-llm-workshop/ppt-guizang
+cd workshops/ai-llm-workshop/ppt-guizang
 python3 build.py
 open index.html
 ```
@@ -35,8 +35,8 @@ open index.html
 
 | 路径 | 状态 |
 |------|------|
-| `../ppt/`（catalog_v1、exhibit） | **废弃**，勿再改 |
-| `../_archive/` | 历史迭代备查 |
+| `../ppt/catalog*`、`../ppt/exhibit` | **废弃**，勿再改；本仓 `../ppt/` 仅保留 reference-assets |
+| `../_archive/` | 未迁入本仓；历史迭代到 AOS 仓库查阅 |
 
 ## 叙事与概念
 

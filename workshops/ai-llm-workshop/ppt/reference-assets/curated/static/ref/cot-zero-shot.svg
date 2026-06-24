@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" role="img" aria-label="Zero-shot Chain-of-Thought prompting">
+  <defs>
+    <style>
+      .title { font: 700 16px system-ui, sans-serif; fill: #002733; }
+      .label { font: 600 12px system-ui, sans-serif; fill: #002733; }
+      .body { font: 12px ui-monospace, monospace; fill: #002733; }
+      .hint { font: 11px system-ui, sans-serif; fill: #008C82; font-style: italic; }
+      .box { fill: #f4faf9; stroke: #008C82; stroke-width: 2; }
+      .step { fill: #e6f3f1; stroke: #002733; stroke-width: 1.5; }
+      .arrow { stroke: #008C82; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#008C82"/>
+    </marker>
+  </defs>
+  <text x="360" y="24" text-anchor="middle" class="title">CoT Zero-shot: Let's think step by step</text>
+
+  <rect x="24" y="44" width="300" height="100" rx="8" class="box"/>
+  <text x="40" y="68" class="label">Prompt (user)</text>
+  <text x="40" y="92" class="body">Q: 10 players, 7 quit,</text>
+  <text x="40" y="110" class="body">   3 left with 8 lives each?</text>
+  <text x="40" y="132" class="hint">+ Let's think step by step.</text>
+
+  <path class="arrow" d="M324 94 H360"/>
+  <rect x="360" y="44" width="336" height="180" rx="8" class="box"/>
+  <text x="376" y="68" class="label">Model output (steps then answer)</text>
+  <rect x="376" y="80" width="304" height="28" rx="6" class="step"/>
+  <text x="388" y="98" class="body">1. 3 players remain</text>
+  <rect x="376" y="116" width="304" height="28" rx="6" class="step"/>
+  <text x="388" y="134" class="body">2. 3 x 8 = 24 lives</text>
+  <rect x="376" y="152" width="304" height="28" rx="6" class="step"/>
+  <text x="388" y="170" class="body">3. Answer: 24</text>
+
+  <text x="360" y="260" text-anchor="middle" class="hint">See also dive-into-llms/understanding-CoT.png</text>
+</svg>
